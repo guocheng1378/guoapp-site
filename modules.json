@@ -65,16 +65,16 @@
     {
       "id": "cloudfront",
       "name": "黄果旧版",
-      "version": "1.0.22",
-      "description": "短剧 · 上游对照版 + 4007 登录频控自愈 + 协议密钥轮换自愈（解密失败自动刷新协议重试一次）",
+      "version": "1.0.23",
+      "description": "短剧 · 黄果旧版 API · AES 加密参数 · 访客会话 · 官方前端探活取协议 · 多 API 域换线 · 防盗链直链拼装（1.0.21 加 4007 登录频控自愈；1.0.22 加协议密钥轮换自愈；1.0.23 加解密失败留痕：报错带密文字节数，空密文/错钥一眼可辨）",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.148",
+      "tag": "v2.0.149",
       "sha256": {
-        "manifest.json": "4836c943cb341c447bd01414d1c7d3a1b034de41371eb19b1860614b5810ae70",
-        "main.js": "6f570870718b356a7ab2c26f13beeaf39031f8455c251effba83d5d3c239487a"
+        "manifest.json": "38e8550187ab44f90173321d850f0408533705305ad3d2a02083880c1f0f537e",
+        "main.js": "42d5619c02553d356436e813839d485bfebfac492ce6618ce5abb09e8141c5e4"
       }
     },
     {
@@ -350,16 +350,16 @@
     {
       "id": "huangju",
       "name": "剧果",
-      "version": "1.0.5",
-      "description": "热门 · 最新 · 分类短剧",
+      "version": "1.0.6",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.144",
+      "tag": "v2.0.150",
       "sha256": {
-        "manifest.json": "340719006ab010ff0c37c765c480fd66572f8764a9d0e0b4dd8627e79a6f896f",
-        "main.js": "a95b34785f46e789c002c768b24a3f994dba8e1b9b341d5da8c1026589b000b3"
+        "manifest.json": "88e304f28255b87391e0d96d206d61752132f2207c3367feb44409d065b532d5",
+        "main.js": "58c826a78f64a92aa9ae0aa6133df488a12d85323add6c2b9316c50b6f77bbe9"
       }
     },
     {
