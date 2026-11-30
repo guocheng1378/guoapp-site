@@ -1,8 +1,8 @@
 {
  "android": {
   "tag": "v223.42.0",
-  "url": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-app.apk",
-  "mirror": "https://www.guangyapan.com/s/1969538409284141144_aeifWMx_SppFMkxJ",
+  "url": "https://ghfast.top/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-app.apk",
+  "mirror": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-app.apk",
   "size": "17775957",
   "sha256": "c46fb9a06ba35ee0794c1597aef10ce1dab82b22cda951f949fe19ced865a402",
   "notes": "## v223.42.0（2026-11-27）\n\n**键鼠镜像新增「共享」档**（11979d20、0253129c，issue#171「共享模式移动不到 pad」）：\n\n- 工作模式三态化：**镜像同步 / 跨屏独占 / 共享**。共享档与独占共用聚焦转发状态机，仅进入手势不同——**右缘滑过即切**（无需 250ms 驻留），像扩展屏一样自然；回拉 48px 切回电脑。\n- 配置键 `inputWorkMode`(int) 迁移旧 `inputCrossMode`(bool)，旧配置自动映射为跨屏独占；面板动作兼容旧名旧载荷。Linux 工作模式仍置灰。\n\n**摄像头支持前后切换**（a071ebf2，issue#171 反馈「只能后置没法切前置」）：\n\n- 面板摄像头卡新增**后置/前置选择器**；0x4E 档位载荷加可选 `facing` 字段（0 后置/1 前置），手机端落盘随重绑生效，无需重新授权。\n\n**慢网络延迟不再滚雪球**（3518e28c、6dd9a347，issue#171 ⑥）：\n\n- **手机上行视频流**：写队列 256 深只在队满才丢，慢网络下旧帧滚雪…",
@@ -11,8 +11,8 @@
  },
  "tv": {
   "tag": "v223.42.0",
-  "url": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-tv.apk",
-  "mirror": "https://www.guangyapan.com/s/1969538409284141144_aeifWMx_SppFMkxJ",
+  "url": "https://ghfast.top/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-tv.apk",
+  "mirror": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-tv.apk",
   "size": "1101251",
   "sha256": "",
   "notes": "## v223.42.0（2026-11-27）\n\n**键鼠镜像新增「共享」档**（11979d20、0253129c，issue#171「共享模式移动不到 pad」）：\n\n- 工作模式三态化：**镜像同步 / 跨屏独占 / 共享**。共享档与独占共用聚焦转发状态机，仅进入手势不同——**右缘滑过即切**（无需 250ms 驻留），像扩展屏一样自然；回拉 48px 切回电脑。\n- 配置键 `inputWorkMode`(int) 迁移旧 `inputCrossMode`(bool)，旧配置自动映射为跨屏独占；面板动作兼容旧名旧载荷。Linux 工作模式仍置灰。\n\n**摄像头支持前后切换**（a071ebf2，issue#171 反馈「只能后置没法切前置」）：\n\n- 面板摄像头卡新增**后置/前置选择器**；0x4E 档位载荷加可选 `facing` 字段（0 后置/1 前置），手机端落盘随重绑生效，无需重新授权。\n\n**慢网络延迟不再滚雪球**（3518e28c、6dd9a347，issue#171 ⑥）：\n\n- **手机上行视频流**：写队列 256 深只在队满才丢，慢网络下旧帧滚雪…",
@@ -21,8 +21,8 @@
  },
  "win": {
   "tag": "v223.42.0",
-  "url": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-Setup.exe",
-  "mirror": "https://www.guangyapan.com/s/1969538409284141144_aeifWMx_SppFMkxJ",
+  "url": "https://ghfast.top/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-Setup.exe",
+  "mirror": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-Setup.exe",
   "size": "8548366",
   "sha256": "",
   "notes": "## v223.42.0（2026-11-27）\n\n**键鼠镜像新增「共享」档**（11979d20、0253129c，issue#171「共享模式移动不到 pad」）：\n\n- 工作模式三态化：**镜像同步 / 跨屏独占 / 共享**。共享档与独占共用聚焦转发状态机，仅进入手势不同——**右缘滑过即切**（无需 250ms 驻留），像扩展屏一样自然；回拉 48px 切回电脑。\n- 配置键 `inputWorkMode`(int) 迁移旧 `inputCrossMode`(bool)，旧配置自动映射为跨屏独占；面板动作兼容旧名旧载荷。Linux 工作模式仍置灰。\n\n**摄像头支持前后切换**（a071ebf2，issue#171 反馈「只能后置没法切前置」）：\n\n- 面板摄像头卡新增**后置/前置选择器**；0x4E 档位载荷加可选 `facing` 字段（0 后置/1 前置），手机端落盘随重绑生效，无需重新授权。\n\n**慢网络延迟不再滚雪球**（3518e28c、6dd9a347，issue#171 ⑥）：\n\n- **手机上行视频流**：写队列 256 深只在队满才丢，慢网络下旧帧滚雪…",
@@ -31,8 +31,8 @@
  },
  "mac": {
   "tag": "v223.42.0",
-  "url": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-macos-arm64.zip",
-  "mirror": "https://www.guangyapan.com/s/1969538409284141144_aeifWMx_SppFMkxJ",
+  "url": "https://ghfast.top/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-macos-arm64.zip",
+  "mirror": "https://gh-proxy.com/https://github.com/guocheng1378/apx-android/releases/download/v223.42.0/AllPeriph-v223.42.0-macos-arm64.zip",
   "size": "2103524",
   "sha256": "07d72b4fe91d0a344911341fe15d883ae603b2bd23674bc75eef82e3f4671fcc",
   "notes": "## v223.42.0（2026-11-27）\n\n**键鼠镜像新增「共享」档**（11979d20、0253129c，issue#171「共享模式移动不到 pad」）：\n\n- 工作模式三态化：**镜像同步 / 跨屏独占 / 共享**。共享档与独占共用聚焦转发状态机，仅进入手势不同——**右缘滑过即切**（无需 250ms 驻留），像扩展屏一样自然；回拉 48px 切回电脑。\n- 配置键 `inputWorkMode`(int) 迁移旧 `inputCrossMode`(bool)，旧配置自动映射为跨屏独占；面板动作兼容旧名旧载荷。Linux 工作模式仍置灰。\n\n**摄像头支持前后切换**（a071ebf2，issue#171 反馈「只能后置没法切前置」）：\n\n- 面板摄像头卡新增**后置/前置选择器**；0x4E 档位载荷加可选 `facing` 字段（0 后置/1 前置），手机端落盘随重绑生效，无需重新授权。\n\n**慢网络延迟不再滚雪球**（3518e28c、6dd9a347，issue#171 ⑥）：\n\n- **手机上行视频流**：写队列 256 深只在队满才丢，慢网络下旧帧滚雪…",
@@ -41,8 +41,8 @@
  },
  "guoapp": {
   "tag": "v0.2.110-2358",
-  "url": "https://guoapp.dpdns.org/zhenguojian-0.2.110+2358-arm64-v8a.apk",
-  "mirror": "https://www.guangyapan.com/s/1969541504101662809_aeifWMx_SppFMkxJ",
+  "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110%2B2358-arm64-v8a.apk",
+  "mirror": "https://gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110%2B2358-arm64-v8a.apk",
   "size": "39112485",
   "sha256": "3b7d46e534a6c10d40702234e7eff89597d668794c4ccbeed697de7777ade4fc",
   "notes": "0.2.110+2358：剧果「未返回完整的媒体凭证」修复、黄果旧版重启后 4007 修复、模块不自动同步修复（内置地址换新域名）。",
