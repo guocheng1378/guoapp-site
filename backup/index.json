@@ -1,0 +1,21 @@
+{
+  "_说明": "备用模块区（手动安装）。与主仓库 modules/index.json 完全独立，不参与 App 在线仓库。",
+  "format": 1,
+  "modules": [
+    {
+      "id": "hongguo-108",
+      "name": "红果 1.0.9（修复版）",
+      "version": "1.0.9",
+      "description": "短剧 · 漫剧 · AI剧｜修复 Medusa 签名取流；弹幕从 0 秒起并按 30 秒窗口合并；移除听书/小说；分类归一",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "",
+      "tag": "20261127b",
+      "sha256": {
+        "manifest.json": "22d532a8c918afbcb93d66449d28cba2b810455357a0d8c0e432964729c5d5cb",
+        "main.js": "c185b34fb6e81b7aafcb37ca530d058961e09dc89607f4c767f42204141f7ddb"
+      }
+    }
+  ]
+}
