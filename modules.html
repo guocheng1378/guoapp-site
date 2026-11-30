@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>真果鉴 · 站源模块仓库</title>
+<meta property="og:title" content="真果鉴 · 站源模块仓库">
+<meta property="og:description" content="真果鉴 App 在线站源模块列表（网页版镜像），App 内「站源模块 → 在线仓库」一键安装。">
+<style>
+:root{color-scheme:light dark;--accent:#5e6ad2;--bg:#fcfcfd;--card:#fff;--ink:#1a1a1e;--sub:#6b6b76;--line:#e6e6ea;--chip:#f1f1f5}
+@media (prefers-color-scheme:dark){:root{--bg:#101014;--card:#18181d;--ink:#ececf1;--sub:#9a9aa5;--line:#2a2a31;--chip:#222229}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:24px 16px 48px}
+.wrap{max-width:880px;margin:0 auto}
+h1{font-size:26px;letter-spacing:.5px}
+h1 .dot{color:var(--accent)}
+.sub{color:var(--sub);margin:6px 0 18px;font-size:14px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--sub)}
+.info b{color:var(--ink);font-weight:600}
+.info code{background:var(--chip);border-radius:6px;padding:1px 7px;font-size:13px}
+#q{width:100%;margin:18px 0 6px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px;outline:none}
+#q:focus{border-color:var(--accent)}
+section{margin-top:26px}
+h2{font-size:18px;display:flex;align-items:center;gap:10px}
+h2 .n{font-size:12px;color:var(--sub);background:var(--chip);border-radius:999px;padding:2px 10px;font-weight:500}
+.badge{font-size:11px;color:#d0021b;background:rgba(208,2,27,.10);border-radius:6px;padding:1px 7px;font-weight:600}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+details[open]>summary .hint{display:none}
+.hint{font-size:12px;color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-top:14px}
+.mod{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 14px}
+.mod .nm{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:8px}
+.mod .ver{color:var(--accent);font-size:12px;font-weight:600;white-space:nowrap}
+.mod .ds{color:var(--sub);font-size:13px;margin-top:3px}
+.mod .id{color:var(--sub);font-size:11px;opacity:.7;margin-top:5px;font-family:ui-monospace,monospace}
+.mod .cp{margin-top:8px;font-size:12px;padding:3px 12px;border-radius:8px;border:1px solid var(--line);background:var(--chip);color:var(--accent);cursor:pointer}
+.mod .cp:active{transform:scale(.96)}
+.mod.hide{display:none}
+footer{margin-top:36px;color:var(--sub);font-size:12.5px;border-top:1px solid var(--line);padding-top:14px}
+footer a{color:var(--accent);text-decoration:none}
+.empty{color:var(--sub);font-size:13px;padding:8px 2px}
+@media (max-width:520px){.grid{grid-template-columns:1fr 1fr}}
+
+/* ==========================================================================
+   点阵屏风 · 覆盖层（追加，不改上方既有规则）
+   用色纪律：灰白为主，绿只给关键数字与通过态，警示小面积。
+   ========================================================================== */
+:root{
+  --dm-paper:#F3F2ED; --dm-grid:#D9D7CF;
+  --dm-card:#FFFFFF;  --dm-line:#E4E2DA; --dm-line2:#EFEDE6;
+  --dm-ink:#1F1F1C;   --dm-ink2:#4A4A44; --dm-mut:#8C8A80;
+  --dm-green:#3E9E4F; --dm-green-soft:#EEF5ED; --dm-green-line:#CFE3CB;
+  --dm-warn:#B8791F;  --dm-warn-soft:#FBF4E4; --dm-danger:#B4443C;
+    color-scheme:light !important;
+  /* accent 被版本号/复制按钮/标题圆点/页脚链接共用，
+     设成绿色会让它们全变绿，违反「绿只给数字与通过态」。
+     这里用深墨，绿色只留给关键计数（.dm-dot）。 */
+  --accent:#4A4A44 !important;
+  --bg:#F3F2ED !important;
+  --card:#FFFFFF !important;
+  --ink:#1F1F1C !important;
+  --sub:#8C8A80 !important;
+  --line:#E4E2DA !important;
+  --chip:#FCFCFA !important;
+}
+@font-face{
+  font-family:"DSEG7";
+  src:url(data:font/woff2;base64,d09GMgABAAAAABQMAA4AAAAAWgAAABOxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP0ZGVE0cGhwGYACCcggEEQgKuRilZguBEgABNgIkA4E2BCAF72YHgTIbw04jA8HGAQh5fv0iKknrCv5bAodjyObBNMtgGNKl1aJERCtDEAN6YJfqaNsT9d3q/ezF8seFeWpDMBEOphkj8Vx4ILvPN9jdgzn3T3TsTlVcJlVyVUq1cmlUUmceoGNfb+aHbkfQUiT4imzjgZ4dRtEBVtAB/4u1tYhIgubaqO6JkBmaWRSNGrWSyJ547Z+ufeb/zn2856WLLGzUibfAjA94uTAoXABTbnBklWIQ0AqZrNP9DzA+sPL+t6mWWcuk8/SF5FvZZBCxLkSYljJ+L5tN/+Osy0nbw4zhtXJqPXkp9z/GiOCNbbGSSZZI8f9/7fvU1W9C8IIWSwVtVuSQUTEirt+pc/bt/8+cX/MBa1UqwG+IO3Ch7qPq7gECGUlEamyMSRShzfIRDtjFZhVbpcJsu3dXJKpOCCGY4DUeYzK+yIp636sRm4opotWDMdHkFSnbjxAgAA/+L7wCcLv5Q4Gntz9XAABegmgggQAC6EQ0+pwUt7g3nmD/+pOI73qCBMktAfNTFT4+PeeNiziu2qnEH4zNgmY9VE2jOFNLjRrGsErF9L3UeoAfPwrEM8qMmbbDqcwQJ5tLrWmz00/efXh5uroYC446keY0kbhC5JlnQiXZn4GVxrHMJ/qx4AIBeZhQ5qb+pBclWVE13TAtG4As2Z1+EEZxkmZ5UVZ103b94Kyrb2hs4uh/uNnRm8bH7QAig4VRy4c/jCgBnGPA/UYXDZgRLL25YJMs1u8razQnUtim4rQsBO9GamyRI005nDrz7A19dLrtR3DsafK2YU+Fg6Cs3bkcOhTCj/AXWQuIOQDVkUQky4G568ubJPDkVu5+/ppuO9n/ufS0vPUQxfLYGuzx6gs/Kj8Plt31aFaZjze91TCfT1aZUfSEAuMZHETvUNLSI9TFAopMi2Gm5WiPkBBmu4yaEadtjDFkePHSfBanDY6B+sMpAxiWZ38IzwmBBkavASSJ84Ve8l56AOXfc09i9St+9wnGi3GPNxz+jM7kTpLpA0s5kYSB2VPbWkorvIustG1Nc98XtzxHOz6MDwec45POVHGKl0Qs9ykbnFdpVtnI855xQ3xreFSppzpT3HmnJ7GH19racPXr2tU/Jak88RmAtG8qfkaa/dMnf9JM65E7/PJrYkU4fhOW3k/rz9aLaHK8SI5iMmykoyaO5M/+/xMXGlpoGh1PwlONnDfEwd9fzI2u6Dp5tSu65INAxtU6eiyG4eBaJ9Krsk0Vd4lX5GtfHSe8jDzSuBQMJcCTOGbLZYpC1qUdC69F/DHcrq1HBjVRbdkuruoTpx9xtP/wRWfWKPvt8RE4tNEP/speTxxXSJPKvM9bJNK4XZL1POdrwmH2dH4rw852Og5JAi0e38xex36POnFGNgPp1zZfpWlUcYB8NOFDCR5+ujaxm7088780npG+OkjlWeOBY5Xv/LPsq9vrkxIZS44+0ukAOeMfAcvn3pd43PP3HoFBr59eS6zh1s86ghd/QoqK/zwKwOa34t3Ch3xWxT+i3m2Fni1zjvw8nBm4kVuCvIG54Upan9aH+Mbi5xMYVkE8QGwA3EJ1L1/wJP9fAPMH0L3rR8Lh5PBKtzQO4fzixV6Y3/nD2R9+ngAtDAebvjR++BoGAISFFNJtrT2hUvD2tpS0X6ViwmSpBYQzpcUrvCpt/tGvdJcQl5VeQuPZ0jtHooqlj4jB/ZMH8ho8QoJIugO7CJVChBul5OZbqUz4X2pJYX9pCQvXS1tC+FS6a4gJpRcT95XetR70vdJHweD4YAcKGzxgjjMVxMpICzUm6BNRPW/HSsCBl/XQC5bk9Tcvtgg6VTuGZnpZNrh15EiX87Dup1FTnVpCshIofn3rJT9Je7+zCX7u8JO9cMovLFvC0/oYZz8fu9FFH5m7H2atXZ0ol1AUztqzV1fQo8BSynMK9/n16k8/e19F0WNBq/h92lsvvqmbegtvUFfXrDI+jhMXKmcqp46XKwoal7/Fe9pd3cnk5BtOLqqz6mcAt1/cdKC42jdTFCtEKI8l6Fjt3KXiF3Hc9rg+vyyTM4ZvcU20M5tJ8+3PvHVnl/qlJizyfrl2bSBYqfiAbfb3eBy7vdtF5P+n9Tb9ur4ehMviGdLD4oZqu/vAzorngn42znZFaPh4RWGxwUR4W/DNaMYpoTxv7YlrBhag5FliuX7JvCK6Sj+diP1rBZ09O5qzYv37B7L5dzUANiWWNe+Tr7FOdmAJgom7wn7skGmp6ShpD4p4lEA2v/uCFoacoMDyF1BhojoqTmgJhInyQKWO89p/ipybBOwArhYfMn67VqAYsvYsL7AaAUEu1WJu7i13D5TdAnEa5ST+ZINM1ZQX1JW8+cjCiy+w+O+rFosgwzN/PJs/c2Fu07x7jN60tee5QZVu9RLig5OGGFli0vP/67Erop8c/Fh5du/bgy/Pw/kJ2mLZFWfoM1uXLZoJ2ZWwBsYZb1aZF40asjyS/E3QamnaIrCyvSabQSxhGRNr14IKCUItOOV1qEPHn2HTfxGnt0WDZjoaDBCWKUaG2v3oytJOAenSCvHYmVqORa2RC6kdqbrzJ1sjT97coJGHceLv4xGdBSko2J4Xri3tsNWU0wKWhFPYpJjVZgdxEMvaY6h7mkzj9MiaKv90pHrBFltMNGAuCNA65LRZ0j8VWh7sVHnNSZ5RtgQVQqMFw6lViKRFOuzgSGYbE82o68xRy0eaiEfrDo47pirSbBZeY5T3HtMaGDJrnspySlgQL04KL5LmCa6ia0wZGvFqYJI4MRwXgaAZhlsn0EFhTYDcIkjpvuIhuMCoywJL1rSWOjBDiIqma7WxDFaYOT0qFpB0Yjucq7ThRXVsLStEwsteJS23BUnLA8oyZMeQxY3P+OOQI5eGqRhtQK9OtqEF4VgQMdNMogiDtpmDql8Pb4qyyYAsJKp5h1vEmf5n5APOBMWGUrUh6WbrNPQV/XxA22LOQVCtOVIVGMB7SjydOSOm0CgdC7XqdyjzXzMqJXppIWAaf0Q9efbi3dy7jXcLc2vgd59lv/OhHbzjyKG6rqJWMu74GyUqaVjJQ+hLW/BWF+86RMyokn8o0VxpE9vRGKp3VWjasMjCRSWX5YclsA4h+pLZSDhkxhjMV3Low4AsJbZrgyLOdn/3yf3kgKbCah+rwZxhJxlokBU7cMk3BlynYIrcVY7IAwq2yCL2Chv1bzk6gvsg3OAHquqrTrT+8YAXyY5uVIEF5+vw+BB0V363wPwhq+lY9DvASEGvYZUZM8SU5YSxASayWuOIumxMVHSlUYcB23BepiJtlAXMUY+aZjxM3R6ooTZESYVqZ0EsNkyMOGtzWXCVoRXmKAT8KwzNAaJ/+p4nddIzBNZ7/rQvmC1mod1Wamc1kTKKoWHb1kfWMb45I04vzR/OCsCB8DXJLASNzgZMCyyeiDOQtC648/gSFqgbe9OVb+/W1o2hQX9XCYVWPTUM/cF0ZuSpxNLRCm4jAZkDS/iWjeMmRFBEITdADONx8qezRm7IrIkO2H4b2s2lj4LwQKHjvc7EQIvzNULqXF/CFVNOX/f3MGPoXrcYPLW0vUSSt7GwNSV9PACrQOcWV0rRSe8gDENjhAPG/NNQtwA4UUJzxCs1vzqLtFqsxnztmy/LHtdGK0kakJlGPYDWI4VyDJugUh2b320wPpHMuoq51U6VpWekVGDs1X38ZfYZ2zFTS6yHQKUYKAYV6veevJkgzS7hL8Qli5cDeufz+vp5Cob9WejcgD7UqfNAlsu1FduJGlnzDf8ve7yi17i3yp0vtht01kc6Is2LEQVc2MAsrdTzyTLzgVtHsgjNlmO0ZoxKktY6MZAj4tBoM2FrzJHr34UbMxyWC/k29PTmHbbuM4YOHgsWa1JDo7ObOccVM+sRRV1uX1/9MPC7DGGJJuLTBg2qLy5NmibxVD0boWt9aW6e7jBpiVobHN/2wJOGHQtDiQVE3LMlidB73ohH3ltUuRCVAq7RTcBRU4ZwOpichi+46TQ6t03SUmIdEs/Qice63WX0bS4xvy26rTlpxf4WBAjFNw27iJv5iBomE/A1Vqs39qteV3rzJqB6M9q7r0OGJj21nB1OO9j/wlbpSRcosEledgD4hhnnHZalqbgtiNwqOl4Q/Rx3kenjEh4K6NLzzphuaGqAqAanjV7NVuqi82R7M3uzYtFMKBiqMdnDZm+H9W2bO4vbXyc7vPBJiccDuT3Nwzbd3H330u/n7Jh58ZogYKNBQKzpHvMBUlboYtOeJ+2hsf36OMBtHptzP3tVRWEFRCyxDFQD/nmyXSVQ+OkayQfK/+LRKItWhMMc1CElTTv16bqfKwZtkAzVZFTiiVuoGKZRF2yqq42WbX5ui3rFAotMiKejQEqriYyVbRoXOn0O9WU7FX+uj4SyirirYvEoOipgBaEBP601JE1JT2CJxthACtWK1/w0JkgFCHpqNSFI0aKdfxQVjMccalUqrZcpKSMhBArIuFNuRtvE888NKlPQagaFtdJSB0PFuwXDpUWxKeSB2YxTxnNhxFZYC8TD6UGAEEOwVxS8DVyJtscSGP3cpGPJ7ZwOK5yNQ7iJ/mAZABpKMQxaQCGCVAUpSA2pC4+YJRFWXyNyfKHqi1UuCqgDl9iuIBnbpCUy7AogI/VANLAD30ar2poHq0+KiJTApRXBUGVH15U3YpKcgsyGgqIssizVKKVQ8dbUWEeEIc+CwKXnGgUggWEZhBw7bAGpldLZ8NeZmYC2P9C+u103HfC1k6uCO99FObBrvsgEhhmx3SoLWuibNtZ16sqBl7/b4X05fufuAWCPFQm2UPODhIMg1lmeejRb8JNK3645Vzj13gWD9ubznlXpHCr5IDfoKeHN/zWkSfz/a/5e3n+3/rLoAxydTFOFbBwbWYe3QoafJ9g6E6d4fM62JUrC/EL+ODBmpmUfGOrzA+oNoCKNF+c5cSf6UEyJE+HDZkbNPo7BZuLcroJftyeU3u3eW+wBLbgRfrDcCzaAiUEA0LDj0TN8hbm045liTD+Kp1v3AWfG6divKB0U7WUU7aJjk3xgcoBPIuBZlX+0L5iBVy1evlCxEGZKjoASJQY7C8QACj4pgZcVYn9QJ5550JUAl0IOiPlgnldueoJQo1zU29o0ofLDykeIqAqB9fFYakOMzkGxoba9JjjiGL7iiAX9naFggRqBVdN0F1geVhFLEG+B8EQTxLEfIYXp369TAygMB1wAJlnmdQfiEbDVcYFzxbckExOEUZOQC08GHKK5sudsX+aowHYWtKJDbEjQ+1nAWH5KrlsDuMV8efhdtpZ/p7oIa6VizsAbNNp0crof3tqn6Uq1zALlpIC7nBG/Mr44XxXtBDMIe4tUhVypqRX7pUINVDcC8Lssu6xIYXHZO9wHYrGAejhrQFa4Hmzap2UkwItA4vyjiHFVYZ56dKzOKszEqWI8DiVqADZfRHT+EWoVw0ePZjZJRwPld+9jgAU7B+JgVWF297HsVIARupkCF1H1Yi+3rIS82GVuDKK5ILP3sdxMy0vMiGGuVFm4LSQ6IMAp1VBEFEkrFLdDgTu4M3SdM55ODJccQIsmmEhCaUzxeMKkXacG6MbUhb/7JWYB+Kb7vFLOJwexBJs0mbC91hJ7iQOzae7r0xYsADDcpgeTCKlxroTUvPudyyTLP1ker0fDZeCaIUJ+KNYdjulqx8xC+A8DjxoXgbt4nTLyaoATEneiTF+aWGacy/isgMKbis404BPu3SALTt0H1VRurupglzHvBsBpAOmcRaCoQmZWb6ww24SwI7v7AvZRhcTzJIPt44LsOak/qFSn7QFIFw+MWwUQ0ooFRFh8iF4F4JlWQrZ9VsdUI5rHrgs+Oc8q+ne9h1WKjomtxaA/AWBRSPRUxxqfGmRVmJFqvGWlx0rSmeHM3RfvGS75tksNcIZzLp2eW4KqDOV6DbjaICSZZ4O0wIW9FkaQBRAJCnWURsVUKpeYRktiDopTTz4ejyrMCrbWWQVDaJB6qjn3nzcMLMVfMh2NQ3WXkbC84THRxVFxiC3EXSqxPf2clFoWpSAdNYlm3JWQ/wcMOnR02Dq4ekqHg5ecIUi6TMvBoQAApRERLaeHAVXFelFEMZnzROqyLFuDpio6aABL6c+7gF0mnluo2aYHS156tWyiKRYunlvCJthJAicER5CubdY23GtY4as7YaOT4lNCDR72XcXsxMeJdNWEXYN9kSpSz0/4VwG6Dvy6DC63+0Nlc7SjEj7UmQEFmiSeminr4Vt8A5JucUVlMBgRbAdj/pMnOw/wZeSSe57S01PgKY8Kl2kPeEEv/7VS6aevyrP8wGF5WbnJ3wepQ40q6r2tr5zF34DZrUgI6xdT389XzsjTMMNPdpWn8tWIApmKosbBB6oGsGaSVENQNGxBk6w39IxBXJWneFWZqIrxFDMu6usSPN1dMlJDQVQPlD9KqfTAFhUUDwJXVWRvEMdab90Xc9Pi5YVTOzFJNwjLzFivp6QfIB0R9TQ5MNTzt6sx15G2IENotht6Wd7rlt1jrfBx4At/dVt8yqB7UyAKgVMPGT1NdF4w8ZhbfJUBfqqxRd578H609HGNYnFy5SmTr8BPlX5BjVUIoypOAAmA/+l1Zk8LOvJBovnxFyhIsBChwoSLEClKtCTJUqRKky5DpizZjByuGNDOF1OoSLESpcqUq1Cp7uum42Ytm9u069Cp683Kr6VXn34DBg0ZNmLUmHETJu0GAAA=) format("woff2");
+  font-weight:700;font-style:normal;font-display:swap;
+}
+html{
+  background-color:var(--dm-paper) !important;
+  color-scheme:light !important;
+  scrollbar-color:var(--dm-line) transparent;
+}
+body{
+  background-color:var(--dm-paper) !important;
+  background-image:radial-gradient(circle,var(--dm-grid) 1px,transparent 1.2px) !important;
+  background-size:14px 14px !important;
+  background-attachment:fixed !important;
+  color:var(--dm-ink) !important;
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif !important;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:rgba(62,158,79,.18) !important}
+:where(a,button,input,textarea,select):focus-visible{outline:2px solid var(--dm-green) !important;outline-offset:2px}
+
+/* 卡片：白底、细描边、大圆角、几乎无阴影 */
+.card{
+  background:var(--dm-card) !important;
+  border:1px solid var(--dm-line) !important;
+  border-radius:18px !important;
+  box-shadow:0 1px 0 rgba(31,31,28,.03) !important;
+}
+/* 注意：本页的 .dot 是 <span class="dot"> · </span>，装的是文字符号，
+   不是背景圆点。这里【只改文字色】，绝不能加 background，
+   否则会染出一整块绿色方块（实测踩过）。 */
+h1 .dot{
+  color:var(--dm-mut) !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  width:auto !important;
+  height:auto !important;
+  border-radius:0 !important;
+}
+h1{color:var(--dm-ink) !important;font-weight:600 !important;letter-spacing:.01em !important}
+.sub{color:var(--dm-mut) !important}
+
+/* 输入控件 */
+input,textarea,select{
+  background:var(--dm-card) !important;
+  border:1px solid var(--dm-line) !important;
+  border-radius:12px !important;
+  color:var(--dm-ink) !important;
+}
+input:focus,textarea:focus,select:focus{
+  border-color:var(--dm-green) !important;
+  box-shadow:0 0 0 3px rgba(62,158,79,.10) !important;
+}
+input::placeholder,textarea::placeholder{color:var(--dm-mut) !important}
+
+/* 主按钮：深墨实心，绿留给数字与通过态 */
+button,.btn{
+  border-radius:12px !important;
+}
+button[type="submit"],.btn-primary,.primary{
+  background:var(--dm-ink) !important;
+  color:#fff !important;
+  border-color:var(--dm-ink) !important;
+}
+button[type="submit"]:hover,.btn-primary:hover{background:#33332D !important}
+
+/* 链接 */
+a{color:var(--dm-ink2) !important}
+a:hover{color:var(--dm-green) !important}
+
+/* 表格：细横线、无竖线、数字右对齐等宽 */
+table{border-collapse:collapse !important}
+th,td{border-left:0 !important;border-right:0 !important;border-bottom:1px solid var(--dm-line2) !important}
+th{font-size:10px !important;font-weight:500 !important;letter-spacing:.06em !important;color:var(--dm-mut) !important}
+tr:last-child td{border-bottom:0 !important}
+td.num,th.num{text-align:right !important;font-family:var(--mono,ui-monospace,monospace) !important;font-variant-numeric:tabular-nums !important}
+
+/* 等宽数字 */
+code,pre,kbd,samp,.num,.mono{
+  font-family:var(--mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace) !important;
+  font-variant-numeric:tabular-nums !important;
+}
+
+/* 提示 / 错误条：小面积暖黄或红 */
+.toast,.tip,.hint{
+  background:var(--dm-warn-soft) !important;
+  border:1px solid #EBDCC0 !important;
+  color:var(--dm-warn) !important;
+  border-radius:12px !important;
+}
+.err,.error{
+  background:#FBEDEC !important;
+  border-color:#E7C9C6 !important;
+  color:var(--dm-danger) !important;
+}
+
+/* 版本号：等宽灰，作为数据而非强调 */
+.mod .ver{
+  color:var(--dm-mut) !important;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace !important;
+  font-variant-numeric:tabular-nums !important;
+}
+/* 复制按钮：白底细边，hover 转绿边 */
+.mod .cp{
+  background:var(--dm-card) !important;
+  border:1px solid var(--dm-line) !important;
+  color:var(--dm-ink2) !important;
+  border-radius:10px !important;
+}
+.mod .cp:hover{border-color:var(--dm-green-line) !important;color:var(--dm-ink) !important}
+/* 模块分类计数徽标：等宽数字 */
+h2 .n{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace !important;
+  font-variant-numeric:tabular-nums !important;
+  background:var(--dm-card) !important;
+  border:1px solid var(--dm-line) !important;
+  color:var(--dm-ink2) !important;
+}
+/* 成人/受限标记：保持红色，但收敛为小面积描边 */
+.badge{
+  background:#FBEDEC !important;
+  color:var(--dm-danger) !important;
+  border:1px solid #E7C9C6 !important;
+  border-radius:8px !important;
+}
+
+/* 空状态 */
+.empty,.none{
+  border:1px dashed var(--dm-line) !important;
+  border-radius:14px !important;
+  padding:26px 16px !important;
+  text-align:center !important;
+  color:var(--dm-mut) !important;
+  background:rgba(255,255,255,.5) !important;
+}
+
+/* 状态点阵数字（关键计数） */
+.dm-dot{font-family:"DSEG7",ui-monospace,monospace !important;font-variant-numeric:tabular-nums;font-weight:700;color:var(--dm-green)}
+
+@media (max-width:430px){
+  body{background-size:12px 12px !important}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>真果鉴<span class="dot"> · </span>站源模块仓库</h1>
+<p class="sub">在线仓库网页版 · 共 <span id="cnt">50</span> 个模块 · <span id="src">正在拉取在线索引…</span></p>
+<div class="info">
+<b>如何在 App 里安装：</b>打开真果鉴 → <code>站源模块</code> → <code>在线仓库</code> → 选择分组「加载本组」→ 点「安装模块」，安装后自动启用。<br>
+模块为 JS 站源包（<code>manifest.json</code> + <code>main.js</code>），安装前逐文件 SHA256 校验；模块文件由本站经 Cloudflare 分发（上游仓库已转私有，仅作同步源，不对外公开），本页为只读镜像，更新以 App 在线仓库为准。
+</div>
+<input id="q" type="search" placeholder="搜索模块名称 / 描述 / ID…">
+<div id="root"></div>
+<footer>
+数据源 <a href="/modules/index.json">本站 modules/index.json</a> · 上游仓库私有，不对外公开 ·
+<a href="/" >guocheng1378.dpdns.org</a> · 真果鉴 = Flutter + Go 多端短剧/影视聚合播放器
+</footer>
+</div>
+<script id="mods" type="application/json">{"_说明": "站源模块索引（在线模块商店数据源）。modules 数组每项描述一个可在线安装的模块：id=模块标识（小写字母/数字/连字符，须与模块内 manifest.json 的 id 一致）；name=显示名；version=模块版本（三段式）；description=一句话说明；api=模块接口版本（当前必须为 1）；category=内容分类（必填，shortDrama=短剧 / video=视频 / adult=限制级，决定商店与站源菜单的分组）；adult=是否限制级（必填，模块页与商店会标注；黄果系等受限源为 true，分类仍是 shortDrama/video）；repo=模块文件所在仓库（拥有者/仓库名）；tag=发布标签（必须形如 v1.0.0）；sha256=两个文件的校验和（manifest.json 与 main.js 各 64 位小写十六进制）。内置模块（影视工厂等采集站）不在此列出——它们随安装包内置、版本更高时自动升级，商店里的内置条目由本地清单合并。发布新模块：把 manifest.json 与 main.js 提交到模块仓库、打 tag、把两个文件的 SHA256 填进这里。", "format": 1, "modules": [{"id": "360zy", "name": "360", "version": "1.0.2", "description": "360 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.79", "sha256": {"manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "aosika", "name": "奥斯卡", "version": "1.0.2", "description": "奥斯卡 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.80", "sha256": {"manifest.json": "c47650e7f3bac5f6d306a548c6172c53ad6e9d6c0f79de8858406a446afcf4d6", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "beabox", "name": "笔盒", "version": "1.0.4", "description": "分类视频 · 在线搜索", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v1.0.80", "sha256": {"manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f", "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"}}, {"id": "ckzy", "name": "CK", "version": "1.0.2", "description": "CK · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.81", "sha256": {"manifest.json": "cd4936b9b1e3aa5732e96544c79195da9f6eaeb41163ec59f858ed45e2e59ce0", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "cloudfront", "name": "黄果旧版", "version": "1.0.14", "description": "短剧 · 黄果旧版 API · AES 加密参数 · 访客会话 · 官方前端探活取协议 · 多 API 域换线 · 防盗链直链拼装（移植自果果 v1.0.0）", "api": 1, "adult": true, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.107", "sha256": {"manifest.json": "2333ddf540b4aad4412f8786d88e8f8b58aad2ed8384208ffdb39af7d505c14e", "main.js": "7cb1e3431c6dcb2371627b761ae1de4da87478f2d6cc0cf86098c77d4a1d94f0"}}, {"id": "danaizi", "name": "大奶子", "version": "1.0.2", "description": "大奶子 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.82", "sha256": {"manifest.json": "068eb201c62996584b95bcca4485b10ea51f1770c6bc521f6c12c91320b36882", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "didi", "name": "滴滴", "version": "1.0.2", "description": "滴滴 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.83", "sha256": {"manifest.json": "a994824c24725d5d4d04842dd93c24a95f4487b09fd56dc9c245ecd831b0ab79", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "doudou", "name": "豆豆", "version": "1.0.2", "description": "豆豆 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.84", "sha256": {"manifest.json": "e83434dd628c9afab5b4cb68487ab57c2251510098f14029d437144ea567f947", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "dytt", "name": "电影天堂", "version": "1.0.4", "description": "电影天堂 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.85", "sha256": {"manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f", "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"}}, {"id": "faguo", "name": "168影院", "version": "1.0.1", "description": "168影院 · 网页型影视采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.10", "sha256": {"manifest.json": "0dcadb96b1db533c64d3433ea61595e3527e505bd186ea4d5c2507ccd4923e4f", "main.js": "1fa21739002eda0f6d02d4e25e9d5ec05f71976c2f988e60a4d5faf4d2f47019"}}, {"id": "fanguo", "name": "饭果", "version": "1.0.1", "description": "短剧 · 分类搜索 · 直链分集", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.11", "sha256": {"manifest.json": "6071eff099c93ce5c487974bfb71ae84e137b48c5756e18814f2471a1104f75c", "main.js": "ad5fd3c907fe0f24555fdf961bfb83f2224d5b25af4895fe5e9298fc4b3dd646"}}, {"id": "fanhao", "name": "番号", "version": "1.0.3", "description": "番号 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.86", "sha256": {"manifest.json": "6a5358c645931d95f41d17c86f088de0b0e6489d1def32403e3907f65c1ee1ae", "main.js": "3d73cb872945e6aa5a50a184cb52b3085d5eb252b2c7bc8cbd83a30eaa3ef5f2"}}, {"id": "guipian", "name": "鬼片", "version": "1.0.2", "description": "鬼片 · 电视剧 · 动漫", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.13", "sha256": {"manifest.json": "5e0d14fce12d1abf2745f64c2de85895c854493f9d8ef4862f4b0e8cfa0ee7c0", "main.js": "63c43a0c808b915ea55952c3d4f6c6d9f2ed27155ae0486c2030edb80ffc1099"}}, {"id": "hanime1", "name": "Hanime1", "version": "1.0.2", "description": "分类视频 · 在线搜索 · 多清晰度 · 日本 IP 无法访问", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.14", "sha256": {"manifest.json": "42393042165e5469c9b55703ae3f2b6f605f514b17f4e9dad733a3f57b8aa420", "main.js": "f14bd4bffcfbc24cf259de527e7fb2e0da3aaaa86f75ae3eed0de5575a1a1dc1"}}, {"id": "hanxiaoquan", "name": "韩小圈", "version": "1.0.2", "description": "韩剧 · 韩国电影 · 综艺动漫", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.15", "sha256": {"manifest.json": "49897caf667b0402828279b70a0827bac5b90917259416f04357258e6128a878", "main.js": "fb5237db127315994456dac11bd392867cf3d24beab2cfc17f1d0b6cc2be6f05"}}, {"id": "heguo", "name": "河果", "version": "1.0.1", "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.16", "sha256": {"manifest.json": "e1131578ea125f23a468c334d4543ed2dc99304882e5ebcfebfb29641b3d5b67", "main.js": "43e60c387ee6fb70e35cf0744c619460077b69195ec0f806d978ef97b2c17fe3"}}, {"id": "heiliao", "name": "黑料", "version": "1.0.2", "description": "黑料 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.87", "sha256": {"manifest.json": "baac122ff8141cc232b999669f2e6eac49f9bc96d66f6b9d37c0c2ed8d251381", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "heitao", "name": "黑桃", "version": "1.0.2", "description": "分类短剧 · 在线搜索", "api": 1, "adult": true, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.18", "sha256": {"manifest.json": "b8add1d29b5cc4fbbb82018e94b95e2cd1dfd4adc025c6537dbe76b06bbcb341", "main.js": "5f59ad4e21da7d272ee1efd76fd21e18b9f640524006325a35f5d437147b75a1"}}, {"id": "hongniu", "name": "红牛", "version": "1.0.2", "description": "红牛 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.88", "sha256": {"manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "hsck", "name": "黄色仓库", "version": "1.0.2", "description": "黄色仓库 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.89", "sha256": {"manifest.json": "96d51c4af652e8ce714ecce60afd416badd1070e94817e42414c9c19b64b1f99", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "huaguo", "name": "花生", "version": "1.0.1", "description": "花生 · 网页型短剧采集站", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.21", "sha256": {"manifest.json": "fa57f59a69efb56731b5a12ce5ba3d21fa4c38259132c2f81afac9c5750275d8", "main.js": "1fa21739002eda0f6d02d4e25e9d5ec05f71976c2f988e60a4d5faf4d2f47019"}}, {"id": "huangguo-video", "name": "黄果视频", "version": "1.0.3", "description": "视频剧集", "api": 1, "adult": true, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.76", "sha256": {"manifest.json": "6213e32092927c634426b740f092ced209d424e4bab485d5b66e44f1c1440c00", "main.js": "986f8a18f1dbad8393f75f4e359ab558de4d125696ed7e09649368bff03c1542"}}, {"id": "huangguoai", "name": "黄果 AI", "version": "1.0.5", "description": "AI 短剧", "api": 1, "adult": true, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.77", "sha256": {"manifest.json": "d6c5bc82466301dbbe7baada003a55d38af1f9d3914fabe369ba8f5af6b401e6", "main.js": "03960cbb3decfb65497a8995dec1bb533086e7944c6cedddf526b85562a7b9b4"}}, {"id": "huangju", "name": "剧果", "version": "1.0.2", "description": "热门 · 最新 · 分类短剧", "api": 1, "adult": true, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.24", "sha256": {"manifest.json": "2e56a68c592e5705eb95f39667e3cc7eea7e3fa114d62b6489ed89b2468707db", "main.js": "33dd8316c42f3e0fb34b189c50a6414e983a4b7b4cbe05bbbc8f24d20d6bff5b"}}, {"id": "jinguoduanju", "name": "禁果短剧", "version": "1.0.2", "description": "推荐 · 分类短剧 · 在线搜索", "api": 1, "adult": true, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.25", "sha256": {"manifest.json": "c83758061d8b2739c9739be657b4c552f1396a0bace721a306e15050ac2bcf6d", "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371"}}, {"id": "jkun", "name": "jkun", "version": "1.0.2", "description": "jkun · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.90", "sha256": {"manifest.json": "31c80ab0c82cb8edfba7e4b79ef0eb2d1ff366f2ccb2365cfad44c8a6c0a9f5b", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "lebo", "name": "乐播", "version": "1.0.2", "description": "乐播 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.91", "sha256": {"manifest.json": "27bf89e3e76b551fa98a193eddba23168dacbf60d6932584b3993129405378ae", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "lsbzy", "name": "老色逼", "version": "1.0.2", "description": "老色逼 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.92", "sha256": {"manifest.json": "49aa75b208d625ca38d29ee7eb5e97fb3a42dfeb7d7a5c6d8a3aca3c11c067b8", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "maoguo", "name": "猫果", "version": "1.0.1", "description": "短剧 · 分类搜索 · 直链分集", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.29", "sha256": {"manifest.json": "ddbabe6645eb2a165461e2202323a643e8ef8ff8a18c3e8f3d79297f4ffa51e1", "main.js": "05180732ceadf3872e52de0c3018a8b2d342081a630c4b1ad4fa25982a5e4bfe"}}, {"id": "modu", "name": "魔都", "version": "1.0.2", "description": "魔都 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.93", "sha256": {"manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "niuniuzy", "name": "牛牛", "version": "1.0.2", "description": "牛牛 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.94", "sha256": {"manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "senlin", "name": "森林", "version": "1.0.2", "description": "森林 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.95", "sha256": {"manifest.json": "cfc235ae248989e4fa37d35fa65914efcba842cc8f2000246209060416613c3b", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "shandian", "name": "闪电", "version": "1.0.2", "description": "闪电 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.96", "sha256": {"manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "souav", "name": "souav", "version": "1.0.2", "description": "souav · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.97", "sha256": {"manifest.json": "d7079ecc0ecb4170f08886d2e060e2b4a4bc92e6390e5c5437eedca3e2f813f3", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "taohua", "name": "桃花", "version": "1.0.2", "description": "桃花 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.98", "sha256": {"manifest.json": "28b073d55e2200e387e1bcca45eeb875f7df3451f930c8e51f87f54cc6d2b9bb", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "wangguo", "name": "短剧网站", "version": "1.0.1", "description": "短剧网站 · 网页型短剧采集站", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.38", "sha256": {"manifest.json": "8b5566241a6501744018b45fa133415d79ab74005e93fe0b42327110eeca38c4", "main.js": "1fa21739002eda0f6d02d4e25e9d5ec05f71976c2f988e60a4d5faf4d2f47019"}}, {"id": "wsyzy", "name": "无水印", "version": "1.0.2", "description": "无水印 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.99", "sha256": {"manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "wuguo", "name": "五五", "version": "1.0.1", "description": "五五 · 网页型短剧采集站", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.40", "sha256": {"manifest.json": "83a389a1218b77591d1c07c75a28db9709670551a90140691775e64a9b3d01c1", "main.js": "1fa21739002eda0f6d02d4e25e9d5ec05f71976c2f988e60a4d5faf4d2f47019"}}, {"id": "xingguo", "name": "星果", "version": "1.0.1", "description": "短剧 · 分类搜索 · 直链分集", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.41", "sha256": {"manifest.json": "c37646c3ae255512394097c40a7af450244fded44cb3f36fc19add82c83ec889", "main.js": "4970f05e87456cedf17467c77eb25655d970ddff29f41f3b3050f4858f976497"}}, {"id": "yaguo", "name": "芽果", "version": "1.0.1", "description": "短剧 · 分类搜索 · 直链分集", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.42", "sha256": {"manifest.json": "2d60664bd23bf066fe79739ffca2683b2de08b02f36790f88e212649a743ef4b", "main.js": "10536dedd57a93f6b1484e8e3fe663c682ef38f92fc58914a50b4a730d2e3a2e"}}, {"id": "yeguo", "name": "野果", "version": "1.0.3", "description": "分类短剧 · 在线搜索", "api": 1, "adult": true, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v1.0.81", "sha256": {"manifest.json": "5b1f2d6bb20ad21677d50898e822d7bcfff427482be29e43a13065f021984cb2", "main.js": "ded996b7292a263f4fcd2e4136f956e7c0b967ea1211a9fca1de2ae880aa6e3a"}}, {"id": "yingshigongchang", "name": "影视工厂", "version": "1.0.3", "description": "影视工厂 · maccms 采集站", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.100", "sha256": {"manifest.json": "f0fa56a7b19211fbb45b572aee1184e92fdeded3ac97dd1b7f7da1b6d48b27e5", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "yunzhui", "name": "云追", "version": "1.0.1", "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名）", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.45", "sha256": {"manifest.json": "1ac8e54d684507792b47ebcecbe9c5cf1343ba68773f0c28640d495462667ec3", "main.js": "3ebcd0a71f9017431932995191989d134ab72a911fa5e3d153f59e2d8775b889"}}, {"id": "yutu", "name": "玉兔", "version": "1.0.2", "description": "玉兔 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.101", "sha256": {"manifest.json": "068a8e93c34ca21de0bd9cb5be6c1799703f2f9fa8bbf0efa7b03a338c39a9ee", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "zy155", "name": "155", "version": "1.0.2", "description": "155 · maccms 采集站", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.102", "sha256": {"manifest.json": "f0b1a5143c4828621199d2f97096f38eb419b68f2cb9460ebccefb0fcabe5ce8", "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"}}, {"id": "huangdou", "name": "黄豆", "version": "1.1.0", "description": "热门 · 分类 · 搜索（H5 站，自带域名回退；二进制直连 + 老版中转兜底）", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.74", "sha256": {"manifest.json": "283576bf7d4b94955555cc51564d0205d95bc8790c49b23f4e9925af451786cf", "main.js": "e2f32b690b26eaed81751c3e429c09ffd25605ed47f1218ec1482f1999ba8dc0"}}, {"id": "dongpiandi", "name": "真果·鉴", "version": "1.5.0", "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设）", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.75", "sha256": {"manifest.json": "1aca7772cd0725cb7c45f6673d7da4835a0df709a05dea175b749eee03a15772", "main.js": "b1215c288f63b32c954d5479e52a7e15f333e3c38dd613b272835a4cb827b0c4"}}, {"id": "hongguo", "name": "红果", "version": "1.0.32", "description": "短剧 · 漫剧 · AI 剧", "api": 1, "adult": false, "category": "shortDrama", "repo": "guocheng1378/guoapp-modules", "tag": "v1.0.70", "sha256": {"manifest.json": "4c41d7731a88ab21596e30c59c3fe17209abf8c65014a137cad9fbca0349b061", "main.js": "f39eac7ad51751e493e6ec72b7700d3f1afcefe458244f2e94c4a5ab6949c878"}}, {"id": "chaoliu", "name": "潮流AV", "version": "1.0.9", "description": "分类视频 · 在线搜索 · 1080P/720P", "api": 1, "adult": true, "category": "adult", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.58", "sha256": {"manifest.json": "c515430b6c0dd8adb80b275d86f78b4cf8f3b0a98d5fad3b887726e95bd810b1", "main.js": "5170db1d7c33875dd9db0239645111b6c17ed8e3b69ac1b4a150dea1e7e75d79"}}, {"id": "ikanbot", "name": "爱看机器人", "version": "1.0.5", "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换", "api": 1, "adult": false, "category": "video", "repo": "guocheng1378/guoapp-modules", "tag": "v2.0.59", "sha256": {"manifest.json": "ee4cc7ed52548bbfebaf8bb85871776ce665a645c7dedef1d0c93af01667bdaa", "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"}}]}</script>
+<script>
+const RAW = JSON.parse(document.getElementById('mods').textContent);
+// 数据源优先级：本地镜像优先。
+// 上游仓库已转私（2026-11-30）：jsDelivr 四个域、raw.githubusercontent、gh-proxy
+// 对私有仓库恒 404，留着只会让国内流量每个源等满超时（5 个 ≈ 30s）才落到下一个。
+// 只保留同源镜像：modules.json 与 modules/index.json 都由 watcher 从私有仓库同步到本站。
+const SOURCES = [
+  'modules.json',
+  '/modules/index.json'
+];
+function normalize(raw){
+  const ms = (raw && raw.modules) || [];
+  // 与 App 口径对齐（lib/models.dart）：黄果类按 id 名单判定，优先级高于内容类型。
+  const HUANGGUO = new Set(['huangguo-video','huangguoai','cloudfront',
+                            'huangdou','yeguo','huangju','jinguoduanju','heitao']);
+  const ADULT = new Set(['zy155','yutu','fanhao','lsbzy','hsck','danaizi','jkun','lebo',
+                         'senlin','doudou','didi','heiliao','taohua','souav','ckzy','aosika',
+                         'chaoliu','beabox','hanime1']);
+  const g = {drama:[], guo:[], video:[], adult:[], backup:[]};
+  for (const m of ms){
+    let k;
+    if (m.category === 'backup') k = 'backup';
+    else if (HUANGGUO.has(m.id)) k = 'guo';
+    else if (ADULT.has(m.id) || m.category === 'adult') k = 'adult';
+    else if (m.category === 'shortDrama') k = 'drama';
+    else k = 'video';
+    g[k].push(m);
+  }
+  for (const k in g) g[k].sort((a,b) => a.name.localeCompare(b.name, 'zh'));
+  return [
+    {id:'drama', title:'短剧类', items:g.drama, adult:false},
+    {id:'guo', title:'黄果类（受限）', items:g.guo, adult:true},
+    {id:'video', title:'视频类', items:g.video, adult:false},
+    {id:'adult', title:'成人类（18+）', items:g.adult, adult:true},
+    {id:'backup', title:'备用模块（手动安装）', items:g.backup, adult:false, backup:true}
+  ];
+}
+
+let DATA = normalize(RAW);
+const root = document.getElementById('root');
+const q = document.getElementById('q');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// 备用区用 backup/pkg/（明文 zip）：影室等旧宿主没有 GCM1 解密能力，
+// modules/zip 与 backup/zip 都会被服务端加密，只有 pkg/ 是原样下发。
+function zipUrl(id, backup){ return location.origin + (backup ? '/backup/pkg/' : '/modules/zip/') + encodeURIComponent(id) + '.zip'; }
+function render(filter){
+  let html = '';
+  for (const g of DATA){
+    const items = g.items.filter(m => !filter ||
+      (m.name + ' ' + m.description + ' ' + m.id).toLowerCase().includes(filter));
+    // 备用区即使为空也渲染（提示如何添加），其余分组空则跳过
+    if (!items.length && !g.backup) continue;
+    if (!items.length && g.backup && filter) continue;
+    const open = filter ? ' open' : '';
+    const inner = `<div class="grid">` + (items.length ? items.map(m =>
+      `<div class="mod"><div class="nm"><span>${esc(m.name)}</span><span class="ver">v${esc(m.version)}</span></div>`+
+      `<div class="ds">${esc(m.description)}</div><div class="id">${esc(m.id)} · ${esc(m.tag||'')}</div>`+
+      `<button class="cp" data-id="${esc(m.id)}" data-backup="1">复制安装直链</button></div>`
+    ).join('') : (g.backup ? `<p class="empty" style="grid-column:1/-1">暂无备用模块。把模块目录放到 <code>backup/&lt;id&gt;/</code> 并在 <code>backup/index.json</code> 登记即可。</p>` : '')) + `</div>`;
+    if (g.adult && !filter){
+      html += `<section id="${g.id}"><details${open}><summary><h2>${esc(g.title)} <span class="n">${g.items.length} 个</span> <span class="badge">18+</span> <span class="hint">（点击展开）</span></h2></summary>${inner}</details></section>`;
+    } else {
+      html += `<section id="${g.id}"><h2>${esc(g.title)} <span class="n">${g.items.length} 个</span>${g.adult?' <span class="badge">18+</span>':''}</h2>${inner}</section>`;
+    }
+  }
+  root.innerHTML = html || '<p class="empty">没有匹配的模块。</p>';
+}
+root.addEventListener('click', e => {
+  const b = e.target.closest('.cp'); if (!b) return;
+  const url = zipUrl(b.dataset.id, b.dataset.backup === '1');
+  (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject())
+    .then(() => { b.textContent = '已复制 ✓'; setTimeout(() => b.textContent = '复制安装直链', 1600); })
+    .catch(() => { window.prompt('安装直链（长按复制）', url); });
+});
+function renderAll(){
+  document.getElementById('cnt').textContent = DATA.reduce((s,g) => s + g.items.length, 0);
+  render(q.value.trim().toLowerCase() || null);
+}
+async function tryFetch(u){
+  const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 4000);
+  try {
+    const r = await fetch(u, {signal: ctl.signal, cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    const j = await r.json();
+    if (!j || !Array.isArray(j.modules)) throw new Error('bad');
+    return j;
+  } finally { clearTimeout(t); }
+}
+// 备用区数据源：与主仓库完全独立，失败不影响主列表
+async function loadBackup(){
+  try {
+    const j = await tryFetch('backup/index.json');
+    const ms = (j.modules || []).map(m => Object.assign({}, m, {category:'backup'}));
+    // 并入现有 DATA 的 backup 分组
+    for (const g of DATA){ if (g.id === 'backup'){ g.items = ms; break; } }
+  } catch (e) {
+    // 拉不到就保留内置（空）状态
+  }
+}
+async function load(){
+  let okMain = false;
+  for (const u of SOURCES){
+    try {
+      const j = await tryFetch(u);
+      DATA = normalize(j);
+      document.getElementById('src').textContent = '实时 · ' + new URL(u, location.href).host + ' ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
+      okMain = true; break;
+    } catch (e) {}
+  }
+  if (!okMain){
+    document.getElementById('src').textContent = '内置快照（2026-11-18）· 在线索引暂不可达';
+  }
+  await loadBackup();
+  renderAll();
+}
+renderAll();
+q.addEventListener('input', () => render(q.value.trim().toLowerCase() || null));
+load();
+</script>
+</body>
+</html>
