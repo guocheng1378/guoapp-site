@@ -12,7 +12,7 @@
         "enabled": true,
         "build": 2358,
         "version": "0.2.110-2358",
-        "url": "https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110%2B2358-arm64-v8a.apk",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.110-2358/zhenguojian-0.2.110%2B2358-arm64-v8a.apk",
         "notes": "0.2.110+2358：剧果「未返回完整的媒体凭证」修复、黄果旧版重启后 4007 修复、模块不自动同步修复（内置地址换新域名）。"
     },
     "sourceConfig": {
