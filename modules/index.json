@@ -65,16 +65,16 @@
     {
       "id": "cloudfront",
       "name": "黄果旧版",
-      "version": "1.0.23",
-      "description": "短剧 · 黄果旧版 API · AES 加密参数 · 访客会话 · 官方前端探活取协议 · 多 API 域换线 · 防盗链直链拼装（1.0.21 加 4007 登录频控自愈；1.0.22 加协议密钥轮换自愈；1.0.23 加解密失败留痕：报错带密文字节数，空密文/错钥一眼可辨）",
+      "version": "1.0.24",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.24 修登录解密必败：宿主已剥 PKCS7 填充，模块不再二次去填充（JS 模块化以来登录从未成功的根因）",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.149",
+      "tag": "v2.0.151",
       "sha256": {
-        "manifest.json": "38e8550187ab44f90173321d850f0408533705305ad3d2a02083880c1f0f537e",
-        "main.js": "42d5619c02553d356436e813839d485bfebfac492ce6618ce5abb09e8141c5e4"
+        "manifest.json": "ae9b29b2fe671e8f1156573580f81c95be9cdd502807884cbc6c503d30ded93e",
+        "main.js": "ca83c4624a29cd552b7cbe11b6ac5901bcd1f7d7a1fe212959f4f497c0c22cad"
       }
     },
     {
