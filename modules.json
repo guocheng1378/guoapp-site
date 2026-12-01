@@ -65,16 +65,16 @@
     {
       "id": "cloudfront",
       "name": "黄果旧版",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.24 修登录解密必败：宿主已剥 PKCS7 填充，模块不再二次去填充（JS 模块化以来登录从未成功的根因）",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.152",
+      "tag": "v2.0.153",
       "sha256": {
-        "manifest.json": "37956f8542389edb2ea9e32fb5ff0a1f236393cdd671492e981bb566814ad1db",
-        "main.js": "ca83c4624a29cd552b7cbe11b6ac5901bcd1f7d7a1fe212959f4f497c0c22cad"
+        "manifest.json": "1dff2909d79abe5fb6f9d149722611399c321ed5ea3f636d11c2b1a05ee9b6dc",
+        "main.js": "040ae1df7c7c2593f5e01bfd4b4e76d038a59b8b0f1c381d0199ed16ace64899"
       }
     },
     {
@@ -350,15 +350,15 @@
     {
       "id": "huangju",
       "name": "剧果",
-      "version": "1.0.6",
-      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）",
+      "version": "1.0.7",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.150",
+      "tag": "v2.0.154",
       "sha256": {
-        "manifest.json": "88e304f28255b87391e0d96d206d61752132f2207c3367feb44409d065b532d5",
+        "manifest.json": "924e524bd8573fca29d6e2a1e213047150d9afc39690fb9118d164b5967524f4",
         "main.js": "58c826a78f64a92aa9ae0aa6133df488a12d85323add6c2b9316c50b6f77bbe9"
       }
     },
