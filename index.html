@@ -101,8 +101,7 @@
     html.js .rv{opacity:0;transform:translateY(16px);
       transition:opacity .55s ease,transform .55s ease}
     html.js .rv.in{opacity:1;transform:none}
-      /* 2026-12-01：JS 未执行时也必须可见，否则整页空白 */
-      noscript~* .rv,noscript .rv{opacity:1;transform:none}
+
   }
   @layer components{
     .brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:600;font-size:14px}
@@ -509,6 +508,7 @@
 </style>
 </head>
 <body>
+<noscript><style>.rv{opacity:1 !important;transform:none !important}</style></noscript>
 
 <header class="nav">
   <div class="wrap navrow">
