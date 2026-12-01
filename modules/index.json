@@ -695,16 +695,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.3",
+      "version": "1.6.5",
       "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.133",
+      "tag": "v2.0.159",
       "sha256": {
-        "manifest.json": "b006517e90ba07f45a3081bc9fd8ce5bde9271d9b084d768418ee48578bf8f04",
-        "main.js": "d96a7ac13e3386eb85934d542553b3ae918e8847744099878e3e357283dbcd3d"
+        "manifest.json": "f90c3252ae35ccba6de495340cb15aca2b0a310fc34b4e488aa52ac8ef18612a",
+        "main.js": "41edaedebd0f17ee66cd705a0c6603fab917e4800bc1c903da2641abf99bc75b"
       }
     },
     {
