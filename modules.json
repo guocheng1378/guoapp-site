@@ -185,16 +185,16 @@
     {
       "id": "guipian",
       "name": "鬼片",
-      "version": "1.0.4",
-      "description": "鬼片 · 电视剧 · 动漫",
+      "version": "1.0.5",
+      "description": "鬼片 · 电视剧 · 动漫 · 多线路 · 播放瞬时重试",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.141",
+      "tag": "v2.0.156",
       "sha256": {
-        "manifest.json": "71efad2254205371b4771bd56cbfd20ddcfd46bd9983252223d424a4caf4872d",
-        "main.js": "57631fca1458a557e5adc633eadef42c6d8a231712abdcefa3174f50df1fb28a"
+        "manifest.json": "248f5d15e04595c38642ee3ddb7965cf9ee54a6871dcbb93d0c3e77211e4194f",
+        "main.js": "41306df3a347aa12573642b13bcdf3e8221703419e457b796e8951b7b2b12427"
       }
     },
     {
@@ -230,16 +230,16 @@
     {
       "id": "heguo",
       "name": "河果",
-      "version": "1.0.3",
-      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流",
+      "version": "1.0.4",
+      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.139",
+      "tag": "v2.0.155",
       "sha256": {
-        "manifest.json": "87dfe4d9a1f2f8fe8f7881866687ed9d0eb139870af7595b1e2d1856c9199558",
-        "main.js": "85e01322e31275fc8ae51c14e7ed2c27ee1eda035f57389b0d5e0ecd7800c394"
+        "manifest.json": "c7c9e4561666be758285066d85ffedecf621e8cd409563c8653c4dd35099812a",
+        "main.js": "0875e21e1798e7244a1d2f5eeac051b16656789ef59b36ce9f98a5e107b4d56b"
       }
     },
     {
@@ -680,16 +680,16 @@
     {
       "id": "huangdou",
       "name": "黄豆",
-      "version": "1.1.1",
-      "description": "热门 · 分类 · 搜索（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
+      "version": "1.2.0",
+      "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.110",
+      "tag": "v2.0.157",
       "sha256": {
-        "manifest.json": "98bc34ec5a91336340be3ad25ec8edc47d3d5be85cb3939501cf5eee9db898fd",
-        "main.js": "e2f32b690b26eaed81751c3e429c09ffd25605ed47f1218ec1482f1999ba8dc0"
+        "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
+        "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
       }
     },
     {
