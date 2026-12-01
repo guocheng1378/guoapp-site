@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2363,
-        "version": "0.2.115-2363",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.115-2363/zhenguojian-0.2.115%2B2363-arm64-v8a.apk",
-        "notes": "飞行层修复、细进度条移除、第五批倍速手势、海报信息层"
+        "build": 2364,
+        "version": "0.2.116-2364",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.116-2364/zhenguojian-0.2.116%2B2364-arm64-v8a.apk",
+        "notes": "个性化设置页、倍速胶囊联动修复、首页列表锚定、片尾预热下一集"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
