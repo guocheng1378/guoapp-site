@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2368,
-        "version": "0.2.120-2368",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.120-2368/zhenguojian-0.2.120%2B2368-arm64-v8a.apk",
-        "notes": "红果云端追剧：模块卡账号入口新增「云端追剧」，登录后可直接看官方追剧书架、点进详情继续观看；红果扫码登录上线；发码限流/过期改为可读提示并引导扫码。"
+        "build": 2369,
+        "version": "0.2.121-2369",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.121-2369/zhenguojian-0.2.121%2B2369-arm64-v8a.apk",
+        "notes": "扫码确认后未取到会话时补「正在获取登录会话」提示，不再静默空转；二维码过期自动换新码（60 秒无感续扫，连续 5 次转手动刷新）；站源账号三项体验改进——扫码源默认进扫码登录、账号菜单新增观看历史、登录态按钮改带边框文字；云端追剧书架下拉刷新保留旧列表；登录浮卡轮询防重入、倒计时按分钟显示；滑块拦截（1105）转可读提示并引导扫码；修复线路缓存键校验误拒致缓存静默丢失。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
