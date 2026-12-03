@@ -711,7 +711,7 @@
       "id": "hongguo",
       "name": "红果",
       "version": "1.0.38",
-      "description": "短剧 · 漫剧 · AI 剧",
+      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
