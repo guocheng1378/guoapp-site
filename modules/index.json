@@ -695,31 +695,31 @@
         {
             "id": "dongpiandi",
             "name": "真果·鉴",
-            "version": "1.6.13",
-            "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先）",
+            "version": "1.6.14",
+            "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先；云端追剧/观看历史会话保护与自动重登）",
             "api": 1,
             "adult": false,
             "category": "video",
             "repo": "guocheng1378/guoapp-modules",
-            "tag": "v2.0.167",
+            "tag": "v2.0.168",
             "sha256": {
-                "manifest.json": "eed0a8f2f95566541cbb161d317edc21a615e612d6d3921afc09c21d01a53904",
-                "main.js": "c929e0a7ab4c2bebbad58b417c343ff32ce347e3ed49193700f80893e19913ea"
+                "manifest.json": "607a41da7ea4ac623ae189db3399239784c2a29b7a7e103b8523b3f5a0a4584a",
+                "main.js": "6d98e39384b1c7795066c983d963c44f809971dd1dfc3c0a72301070ddb1302c"
             }
         },
         {
             "id": "hongguo",
             "name": "红果",
-            "version": "1.0.43",
-            "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录 · 扫码登录 · 云端追剧",
+            "version": "1.0.44",
+            "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录 · 扫码登录 · 云端追剧/观看历史（标题封面补全）",
             "api": 1,
             "adult": false,
             "category": "shortDrama",
             "repo": "guocheng1378/guoapp-modules",
-            "tag": "v1.0.89",
+            "tag": "v1.0.90",
             "sha256": {
-                "manifest.json": "26661f838ef1b817d0ea10ccc5ed9c5d19e377484033f5bc404024fa0dbe1b79",
-                "main.js": "12704241777797b183b318f365e0e439fe1daf4258b4ae11232281cd99486f7b"
+                "manifest.json": "82f0e975ac6a4b37743863232967d0dd80c761e15ed08029d40a2c33e3c2f432",
+                "main.js": "110dd20eee61a1610b4917fc05ad1b31f2a5efafc6465c33583142edad64e6aa"
             }
         },
         {
