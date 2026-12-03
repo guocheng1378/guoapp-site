@@ -710,16 +710,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.41",
+      "version": "1.0.39",
       "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录 · 扫码登录 · 云端追剧",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.87",
+      "tag": "v1.0.86",
       "sha256": {
-        "manifest.json": "2725c86f8727d2a0a608e47ea4e1664b9e6ff3d463c3cbaae7aa4404532786f2",
-        "main.js": "d7b1da675c510a696264e98c021c315ccb59a6871137f29af75cb80caff83fb0"
+        "manifest.json": "df55ce2ddd274d7deafd4233a1737d40110b21f5d74d3f463c712eb6431e0130",
+        "main.js": "248cef551e16eecebe6220657431759d0ae18fe4f4470d6a9413291b28047217"
       }
     },
     {
