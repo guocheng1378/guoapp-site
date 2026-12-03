@@ -695,23 +695,23 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.15",
-      "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先；云端追剧/观看历史会话保护与自动重登）",
+      "version": "1.6.16",
+      "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.169",
+      "tag": "v2.0.170",
       "sha256": {
-        "manifest.json": "0ba4f05d336f627ebeffbb34f16c94e6034efc524bae675fa9f236eccfa099e8",
-        "main.js": "af4de8417b5e8d988e1c606bbefa96e1be3bd65ab408e67db3fe5a0851bbdd12"
+        "manifest.json": "49a7dffb52617c1af32175475fba1ac8119840ecd9f0921b0df8231b6bf616fa",
+        "main.js": "d302c6dd09a38bc14861b0c2d9a03edb1256971a6243aa2c2979fc80a582b623"
       }
     },
     {
       "id": "hongguo",
       "name": "红果",
       "version": "1.0.45",
-      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全） · 待上线预约与关注主创",
+      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全 · 日期合理性门槛） · 待上线预约与关注主创",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
