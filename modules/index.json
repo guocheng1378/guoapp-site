@@ -695,16 +695,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.11",
-      "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 会话过期重试 + 登录起播官方线优先）",
+      "version": "1.6.12",
+      "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.165",
+      "tag": "v2.0.166",
       "sha256": {
-        "manifest.json": "183339483caa07e2d53d26fa28484bb2ce9b1434d2346c0d6297f1cb78a7b1c3",
-        "main.js": "81f97f3b90e238f245e7ef6185fc9fd8964efdc1e3ba328e610b93a2ec2a2884"
+        "manifest.json": "05a6cd2d567830a069afdd76edbe2309a90fa45db77cdfae3d0b0280546630f3",
+        "main.js": "7bace59213022239878146f3c3faecd761ded8c4881e45d28620c8daec46637f"
       }
     },
     {
