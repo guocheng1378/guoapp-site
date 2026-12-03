@@ -1,756 +1,756 @@
 {
-  "_说明": "站源模块索引（在线模块商店数据源）。modules 数组每项描述一个可在线安装的模块：id=模块标识（小写字母/数字/连字符，须与模块内 manifest.json 的 id 一致）；name=显示名；version=模块版本（三段式）；description=一句话说明；api=模块接口版本（当前必须为 1）；category=内容分类（必填，shortDrama=短剧 / video=视频 / adult=限制级，决定商店与站源菜单的分组）；adult=是否限制级（必填，模块页与商店会标注；黄果系等受限源为 true，分类仍是 shortDrama/video）；repo=模块文件所在仓库（拥有者/仓库名）；tag=发布标签（必须形如 v1.0.0）；sha256=两个文件的校验和（manifest.json 与 main.js 各 64 位小写十六进制）。内置模块（影视工厂等采集站）不在此列出——它们随安装包内置、版本更高时自动升级，商店里的内置条目由本地清单合并。发布新模块：把 manifest.json 与 main.js 提交到模块仓库、打 tag、把两个文件的 SHA256 填进这里。",
-  "format": 1,
-  "modules": [
-    {
-      "id": "360zy",
-      "name": "360",
-      "version": "1.0.2",
-      "description": "360 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.79",
-      "sha256": {
-        "manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "aosika",
-      "name": "奥斯卡",
-      "version": "1.0.2",
-      "description": "奥斯卡 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.80",
-      "sha256": {
-        "manifest.json": "c47650e7f3bac5f6d306a548c6172c53ad6e9d6c0f79de8858406a446afcf4d6",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "beabox",
-      "name": "笔盒",
-      "version": "1.0.4",
-      "description": "分类视频 · 在线搜索",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.80",
-      "sha256": {
-        "manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f",
-        "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"
-      }
-    },
-    {
-      "id": "ckzy",
-      "name": "CK",
-      "version": "1.0.2",
-      "description": "CK · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.81",
-      "sha256": {
-        "manifest.json": "cd4936b9b1e3aa5732e96544c79195da9f6eaeb41163ec59f858ed45e2e59ce0",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "cloudfront",
-      "name": "黄果旧版",
-      "version": "1.0.25",
-      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.24 修登录解密必败：宿主已剥 PKCS7 填充，模块不再二次去填充（JS 模块化以来登录从未成功的根因）",
-      "api": 1,
-      "adult": true,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.153",
-      "sha256": {
-        "manifest.json": "1dff2909d79abe5fb6f9d149722611399c321ed5ea3f636d11c2b1a05ee9b6dc",
-        "main.js": "040ae1df7c7c2593f5e01bfd4b4e76d038a59b8b0f1c381d0199ed16ace64899"
-      }
-    },
-    {
-      "id": "danaizi",
-      "name": "大奶子",
-      "version": "1.0.2",
-      "description": "大奶子 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.82",
-      "sha256": {
-        "manifest.json": "068eb201c62996584b95bcca4485b10ea51f1770c6bc521f6c12c91320b36882",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "didi",
-      "name": "滴滴",
-      "version": "1.0.2",
-      "description": "滴滴 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.83",
-      "sha256": {
-        "manifest.json": "a994824c24725d5d4d04842dd93c24a95f4487b09fd56dc9c245ecd831b0ab79",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "doudou",
-      "name": "豆豆",
-      "version": "1.0.2",
-      "description": "豆豆 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.84",
-      "sha256": {
-        "manifest.json": "e83434dd628c9afab5b4cb68487ab57c2251510098f14029d437144ea567f947",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "dytt",
-      "name": "电影天堂",
-      "version": "1.0.4",
-      "description": "电影天堂 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.85",
-      "sha256": {
-        "manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f",
-        "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"
-      }
-    },
-    {
-      "id": "faguo",
-      "name": "168影院",
-      "version": "1.0.3",
-      "description": "168影院 · 网页型影视采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.135",
-      "sha256": {
-        "manifest.json": "d949ba4adaa0c0601c34977e58312d4126811e2f1aee1642de1fe80fd60ca908",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
-      }
-    },
-    {
-      "id": "fanguo",
-      "name": "饭果",
-      "version": "1.0.1",
-      "description": "短剧 · 分类搜索 · 直链分集",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.11",
-      "sha256": {
-        "manifest.json": "6071eff099c93ce5c487974bfb71ae84e137b48c5756e18814f2471a1104f75c",
-        "main.js": "ad5fd3c907fe0f24555fdf961bfb83f2224d5b25af4895fe5e9298fc4b3dd646"
-      }
-    },
-    {
-      "id": "fanhao",
-      "name": "番号",
-      "version": "1.0.3",
-      "description": "番号 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.86",
-      "sha256": {
-        "manifest.json": "6a5358c645931d95f41d17c86f088de0b0e6489d1def32403e3907f65c1ee1ae",
-        "main.js": "3d73cb872945e6aa5a50a184cb52b3085d5eb252b2c7bc8cbd83a30eaa3ef5f2"
-      }
-    },
-    {
-      "id": "guipian",
-      "name": "鬼片",
-      "version": "1.0.5",
-      "description": "鬼片 · 电视剧 · 动漫 · 多线路 · 播放瞬时重试",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.156",
-      "sha256": {
-        "manifest.json": "248f5d15e04595c38642ee3ddb7965cf9ee54a6871dcbb93d0c3e77211e4194f",
-        "main.js": "41306df3a347aa12573642b13bcdf3e8221703419e457b796e8951b7b2b12427"
-      }
-    },
-    {
-      "id": "hanime1",
-      "name": "Hanime1",
-      "version": "1.0.4",
-      "description": "分类视频 · 在线搜索 · 多清晰度 · 日本 IP 无法访问",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.143",
-      "sha256": {
-        "manifest.json": "fdde39ab7a6a725da62f37f65e89e4377587be056b850dc7901513f2318ee7b0",
-        "main.js": "d27c7a13c64c7e5868027b02e149ef1d88c2a2ba45491fcd13b13c4d1d7fb7a0"
-      }
-    },
-    {
-      "id": "hanxiaoquan",
-      "name": "韩小圈",
-      "version": "1.0.4",
-      "description": "韩剧 · 韩国电影 · 综艺动漫",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.142",
-      "sha256": {
-        "manifest.json": "a6bed04c262ac828b20569953c235ff532b5f02158c9580ac7ea7a4b3c0ba024",
-        "main.js": "def9d7008f96ed8b9afe42b30588ebb0b5c17b01631bdc6333f8e5dbc7ad662a"
-      }
-    },
-    {
-      "id": "heguo",
-      "name": "河果",
-      "version": "1.0.4",
-      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.155",
-      "sha256": {
-        "manifest.json": "c7c9e4561666be758285066d85ffedecf621e8cd409563c8653c4dd35099812a",
-        "main.js": "0875e21e1798e7244a1d2f5eeac051b16656789ef59b36ce9f98a5e107b4d56b"
-      }
-    },
-    {
-      "id": "heiliao",
-      "name": "黑料",
-      "version": "1.0.2",
-      "description": "黑料 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.87",
-      "sha256": {
-        "manifest.json": "baac122ff8141cc232b999669f2e6eac49f9bc96d66f6b9d37c0c2ed8d251381",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "heitao",
-      "name": "黑桃",
-      "version": "1.0.4",
-      "description": "分类短剧 · 在线搜索",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.140",
-      "sha256": {
-        "manifest.json": "fdacf9b315ff1a321741f285f75220700ad6eada9e0fb30f2cda68bbbacb6608",
-        "main.js": "8299271def85b1388c6285d4f874cb56e540935d78e5fd981afa939d375fd46e"
-      }
-    },
-    {
-      "id": "hongniu",
-      "name": "红牛",
-      "version": "1.0.2",
-      "description": "红牛 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.88",
-      "sha256": {
-        "manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "hsck",
-      "name": "黄色仓库",
-      "version": "1.0.2",
-      "description": "黄色仓库 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.89",
-      "sha256": {
-        "manifest.json": "96d51c4af652e8ce714ecce60afd416badd1070e94817e42414c9c19b64b1f99",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "huaguo",
-      "name": "花生",
-      "version": "1.0.3",
-      "description": "花生 · 网页型短剧采集站",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.136",
-      "sha256": {
-        "manifest.json": "e25bd5a7844f9b50e3f757edfed33c5ebf623c426fc8aaf01888b314479e835b",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
-      }
-    },
-    {
-      "id": "huangguo-video",
-      "name": "黄果视频",
-      "version": "1.0.5",
-      "description": "视频剧集 · 上游对照版（实验）：同 v1.0.3 修复内容（基准域切国内可达镜像 huangguoai.fit，原域 mirrors 兜底；分集页抓取失败保留已解析地址）；版本号抬至 1.0.5 以覆盖已装 1.0.4 的设备",
-      "api": 1,
-      "adult": true,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.146",
-      "sha256": {
-        "manifest.json": "c743483f22af73c05cc6ec00ed69d42953c2d2017ad214e87babb417efe59bd7",
-        "main.js": "69bc59a6de0dae2b1c6c6b2a94d4e7b4ebdfb85d53d50976b48e9ac268e41c34"
-      }
-    },
-    {
-      "id": "huangguoai",
-      "name": "黄果 AI",
-      "version": "1.0.7",
-      "description": "AI 短剧",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.134",
-      "sha256": {
-        "manifest.json": "fbf270ab6cc011438a6a875d7b4c6fef22765a6f185dc53b273aa9c74b62412b",
-        "main.js": "a031dbb41cc11d735e95ef027a44f4438e83d77ff032cd060fca105b73c11610"
-      }
-    },
-    {
-      "id": "huangju",
-      "name": "剧果",
-      "version": "1.0.7",
-      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.154",
-      "sha256": {
-        "manifest.json": "924e524bd8573fca29d6e2a1e213047150d9afc39690fb9118d164b5967524f4",
-        "main.js": "58c826a78f64a92aa9ae0aa6133df488a12d85323add6c2b9316c50b6f77bbe9"
-      }
-    },
-    {
-      "id": "jinguoduanju",
-      "name": "禁果短剧",
-      "version": "1.0.2",
-      "description": "推荐 · 分类短剧 · 在线搜索",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.25",
-      "sha256": {
-        "manifest.json": "c83758061d8b2739c9739be657b4c552f1396a0bace721a306e15050ac2bcf6d",
-        "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371"
-      }
-    },
-    {
-      "id": "jkun",
-      "name": "jkun",
-      "version": "1.0.2",
-      "description": "jkun · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.90",
-      "sha256": {
-        "manifest.json": "31c80ab0c82cb8edfba7e4b79ef0eb2d1ff366f2ccb2365cfad44c8a6c0a9f5b",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "lebo",
-      "name": "乐播",
-      "version": "1.0.2",
-      "description": "乐播 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.91",
-      "sha256": {
-        "manifest.json": "27bf89e3e76b551fa98a193eddba23168dacbf60d6932584b3993129405378ae",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "lsbzy",
-      "name": "老色逼",
-      "version": "1.0.2",
-      "description": "老色逼 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.92",
-      "sha256": {
-        "manifest.json": "49aa75b208d625ca38d29ee7eb5e97fb3a42dfeb7d7a5c6d8a3aca3c11c067b8",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "maoguo",
-      "name": "猫果",
-      "version": "1.0.1",
-      "description": "短剧 · 分类搜索 · 直链分集",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.29",
-      "sha256": {
-        "manifest.json": "ddbabe6645eb2a165461e2202323a643e8ef8ff8a18c3e8f3d79297f4ffa51e1",
-        "main.js": "05180732ceadf3872e52de0c3018a8b2d342081a630c4b1ad4fa25982a5e4bfe"
-      }
-    },
-    {
-      "id": "modu",
-      "name": "魔都",
-      "version": "1.0.2",
-      "description": "魔都 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.93",
-      "sha256": {
-        "manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "niuniuzy",
-      "name": "牛牛",
-      "version": "1.0.2",
-      "description": "牛牛 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.94",
-      "sha256": {
-        "manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "senlin",
-      "name": "森林",
-      "version": "1.0.2",
-      "description": "森林 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.95",
-      "sha256": {
-        "manifest.json": "cfc235ae248989e4fa37d35fa65914efcba842cc8f2000246209060416613c3b",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "shandian",
-      "name": "闪电",
-      "version": "1.0.2",
-      "description": "闪电 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.96",
-      "sha256": {
-        "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "souav",
-      "name": "souav",
-      "version": "1.0.2",
-      "description": "souav · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.97",
-      "sha256": {
-        "manifest.json": "d7079ecc0ecb4170f08886d2e060e2b4a4bc92e6390e5c5437eedca3e2f813f3",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "taohua",
-      "name": "桃花",
-      "version": "1.0.2",
-      "description": "桃花 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.98",
-      "sha256": {
-        "manifest.json": "28b073d55e2200e387e1bcca45eeb875f7df3451f930c8e51f87f54cc6d2b9bb",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "wangguo",
-      "name": "短剧网站",
-      "version": "1.0.3",
-      "description": "短剧网站 · 网页型短剧采集站",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.137",
-      "sha256": {
-        "manifest.json": "45da4df77b5b4642a3a8b62930ea3c4d823432183ad534a4618546b42917c4f6",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
-      }
-    },
-    {
-      "id": "wsyzy",
-      "name": "无水印",
-      "version": "1.0.2",
-      "description": "无水印 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.99",
-      "sha256": {
-        "manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "wuguo",
-      "name": "五五",
-      "version": "1.0.3",
-      "description": "五五 · 网页型短剧采集站",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.138",
-      "sha256": {
-        "manifest.json": "28695e46f14f77e9a999fae2a928f9c3565a47d7faa6d13700d879b5eeaf686d",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
-      }
-    },
-    {
-      "id": "xingguo",
-      "name": "星果",
-      "version": "1.0.1",
-      "description": "短剧 · 分类搜索 · 直链分集",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.41",
-      "sha256": {
-        "manifest.json": "c37646c3ae255512394097c40a7af450244fded44cb3f36fc19add82c83ec889",
-        "main.js": "4970f05e87456cedf17467c77eb25655d970ddff29f41f3b3050f4858f976497"
-      }
-    },
-    {
-      "id": "yaguo",
-      "name": "芽果",
-      "version": "1.0.1",
-      "description": "短剧 · 分类搜索 · 直链分集",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.42",
-      "sha256": {
-        "manifest.json": "2d60664bd23bf066fe79739ffca2683b2de08b02f36790f88e212649a743ef4b",
-        "main.js": "10536dedd57a93f6b1484e8e3fe663c682ef38f92fc58914a50b4a730d2e3a2e"
-      }
-    },
-    {
-      "id": "yeguo",
-      "name": "野果",
-      "version": "1.0.3",
-      "description": "分类短剧 · 在线搜索",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.81",
-      "sha256": {
-        "manifest.json": "5b1f2d6bb20ad21677d50898e822d7bcfff427482be29e43a13065f021984cb2",
-        "main.js": "ded996b7292a263f4fcd2e4136f956e7c0b967ea1211a9fca1de2ae880aa6e3a"
-      }
-    },
-    {
-      "id": "yingshigongchang",
-      "name": "影视工厂",
-      "version": "1.0.3",
-      "description": "影视工厂 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.100",
-      "sha256": {
-        "manifest.json": "f0fa56a7b19211fbb45b572aee1184e92fdeded3ac97dd1b7f7da1b6d48b27e5",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "yunzhui",
-      "name": "云追",
-      "version": "1.0.1",
-      "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名）",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.45",
-      "sha256": {
-        "manifest.json": "1ac8e54d684507792b47ebcecbe9c5cf1343ba68773f0c28640d495462667ec3",
-        "main.js": "3ebcd0a71f9017431932995191989d134ab72a911fa5e3d153f59e2d8775b889"
-      }
-    },
-    {
-      "id": "yutu",
-      "name": "玉兔",
-      "version": "1.0.2",
-      "description": "玉兔 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.101",
-      "sha256": {
-        "manifest.json": "068a8e93c34ca21de0bd9cb5be6c1799703f2f9fa8bbf0efa7b03a338c39a9ee",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "zy155",
-      "name": "155",
-      "version": "1.0.2",
-      "description": "155 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.102",
-      "sha256": {
-        "manifest.json": "f0b1a5143c4828621199d2f97096f38eb419b68f2cb9460ebccefb0fcabe5ce8",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "huangdou",
-      "name": "黄豆",
-      "version": "1.2.0",
-      "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
-      "api": 1,
-      "adult": true,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.157",
-      "sha256": {
-        "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
-        "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
-      }
-    },
-    {
-      "id": "dongpiandi",
-      "name": "真果·鉴",
-      "version": "1.6.12",
-      "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先）",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.166",
-      "sha256": {
-        "manifest.json": "05a6cd2d567830a069afdd76edbe2309a90fa45db77cdfae3d0b0280546630f3",
-        "main.js": "7bace59213022239878146f3c3faecd761ded8c4881e45d28620c8daec46637f"
-      }
-    },
-    {
-      "id": "hongguo",
-      "name": "红果",
-      "version": "1.0.39",
-      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录",
-      "api": 1,
-      "adult": false,
-      "category": "shortDrama",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.86",
-      "sha256": {
-        "manifest.json": "df55ce2ddd274d7deafd4233a1737d40110b21f5d74d3f463c712eb6431e0130",
-        "main.js": "248cef551e16eecebe6220657431759d0ae18fe4f4470d6a9413291b28047217"
-      }
-    },
-    {
-      "id": "chaoliu",
-      "name": "潮流AV",
-      "version": "1.0.9",
-      "description": "分类视频 · 在线搜索 · 1080P/720P",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.58",
-      "sha256": {
-        "manifest.json": "c515430b6c0dd8adb80b275d86f78b4cf8f3b0a98d5fad3b887726e95bd810b1",
-        "main.js": "5170db1d7c33875dd9db0239645111b6c17ed8e3b69ac1b4a150dea1e7e75d79"
-      }
-    },
-    {
-      "id": "ikanbot",
-      "name": "爱看机器人",
-      "version": "1.0.6",
-      "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.109",
-      "sha256": {
-        "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
-        "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
-      }
-    }
-  ]
+ "_说明": "站源模块索引（在线模块商店数据源）。modules 数组每项描述一个可在线安装的模块：id=模块标识（小写字母/数字/连字符，须与模块内 manifest.json 的 id 一致）；name=显示名；version=模块版本（三段式）；description=一句话说明；api=模块接口版本（当前必须为 1）；category=内容分类（必填，shortDrama=短剧 / video=视频 / adult=限制级，决定商店与站源菜单的分组）；adult=是否限制级（必填，模块页与商店会标注；黄果系等受限源为 true，分类仍是 shortDrama/video）；repo=模块文件所在仓库（拥有者/仓库名）；tag=发布标签（必须形如 v1.0.0）；sha256=两个文件的校验和（manifest.json 与 main.js 各 64 位小写十六进制）。内置模块（影视工厂等采集站）不在此列出——它们随安装包内置、版本更高时自动升级，商店里的内置条目由本地清单合并。发布新模块：把 manifest.json 与 main.js 提交到模块仓库、打 tag、把两个文件的 SHA256 填进这里。",
+ "format": 1,
+ "modules": [
+  {
+   "id": "360zy",
+   "name": "360",
+   "version": "1.0.2",
+   "description": "360 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.79",
+   "sha256": {
+    "manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "aosika",
+   "name": "奥斯卡",
+   "version": "1.0.2",
+   "description": "奥斯卡 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.80",
+   "sha256": {
+    "manifest.json": "c47650e7f3bac5f6d306a548c6172c53ad6e9d6c0f79de8858406a446afcf4d6",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "beabox",
+   "name": "笔盒",
+   "version": "1.0.4",
+   "description": "分类视频 · 在线搜索",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v1.0.80",
+   "sha256": {
+    "manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f",
+    "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"
+   }
+  },
+  {
+   "id": "ckzy",
+   "name": "CK",
+   "version": "1.0.2",
+   "description": "CK · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.81",
+   "sha256": {
+    "manifest.json": "cd4936b9b1e3aa5732e96544c79195da9f6eaeb41163ec59f858ed45e2e59ce0",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "cloudfront",
+   "name": "黄果旧版",
+   "version": "1.0.25",
+   "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.24 修登录解密必败：宿主已剥 PKCS7 填充，模块不再二次去填充（JS 模块化以来登录从未成功的根因）",
+   "api": 1,
+   "adult": true,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.153",
+   "sha256": {
+    "manifest.json": "1dff2909d79abe5fb6f9d149722611399c321ed5ea3f636d11c2b1a05ee9b6dc",
+    "main.js": "040ae1df7c7c2593f5e01bfd4b4e76d038a59b8b0f1c381d0199ed16ace64899"
+   }
+  },
+  {
+   "id": "danaizi",
+   "name": "大奶子",
+   "version": "1.0.2",
+   "description": "大奶子 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.82",
+   "sha256": {
+    "manifest.json": "068eb201c62996584b95bcca4485b10ea51f1770c6bc521f6c12c91320b36882",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "didi",
+   "name": "滴滴",
+   "version": "1.0.2",
+   "description": "滴滴 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.83",
+   "sha256": {
+    "manifest.json": "a994824c24725d5d4d04842dd93c24a95f4487b09fd56dc9c245ecd831b0ab79",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "doudou",
+   "name": "豆豆",
+   "version": "1.0.2",
+   "description": "豆豆 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.84",
+   "sha256": {
+    "manifest.json": "e83434dd628c9afab5b4cb68487ab57c2251510098f14029d437144ea567f947",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "dytt",
+   "name": "电影天堂",
+   "version": "1.0.4",
+   "description": "电影天堂 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.85",
+   "sha256": {
+    "manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f",
+    "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"
+   }
+  },
+  {
+   "id": "faguo",
+   "name": "168影院",
+   "version": "1.0.3",
+   "description": "168影院 · 网页型影视采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.135",
+   "sha256": {
+    "manifest.json": "d949ba4adaa0c0601c34977e58312d4126811e2f1aee1642de1fe80fd60ca908",
+    "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+   }
+  },
+  {
+   "id": "fanguo",
+   "name": "饭果",
+   "version": "1.0.1",
+   "description": "短剧 · 分类搜索 · 直链分集",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.11",
+   "sha256": {
+    "manifest.json": "6071eff099c93ce5c487974bfb71ae84e137b48c5756e18814f2471a1104f75c",
+    "main.js": "ad5fd3c907fe0f24555fdf961bfb83f2224d5b25af4895fe5e9298fc4b3dd646"
+   }
+  },
+  {
+   "id": "fanhao",
+   "name": "番号",
+   "version": "1.0.3",
+   "description": "番号 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.86",
+   "sha256": {
+    "manifest.json": "6a5358c645931d95f41d17c86f088de0b0e6489d1def32403e3907f65c1ee1ae",
+    "main.js": "3d73cb872945e6aa5a50a184cb52b3085d5eb252b2c7bc8cbd83a30eaa3ef5f2"
+   }
+  },
+  {
+   "id": "guipian",
+   "name": "鬼片",
+   "version": "1.0.5",
+   "description": "鬼片 · 电视剧 · 动漫 · 多线路 · 播放瞬时重试",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.156",
+   "sha256": {
+    "manifest.json": "248f5d15e04595c38642ee3ddb7965cf9ee54a6871dcbb93d0c3e77211e4194f",
+    "main.js": "41306df3a347aa12573642b13bcdf3e8221703419e457b796e8951b7b2b12427"
+   }
+  },
+  {
+   "id": "hanime1",
+   "name": "Hanime1",
+   "version": "1.0.4",
+   "description": "分类视频 · 在线搜索 · 多清晰度 · 日本 IP 无法访问",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.143",
+   "sha256": {
+    "manifest.json": "fdde39ab7a6a725da62f37f65e89e4377587be056b850dc7901513f2318ee7b0",
+    "main.js": "d27c7a13c64c7e5868027b02e149ef1d88c2a2ba45491fcd13b13c4d1d7fb7a0"
+   }
+  },
+  {
+   "id": "hanxiaoquan",
+   "name": "韩小圈",
+   "version": "1.0.4",
+   "description": "韩剧 · 韩国电影 · 综艺动漫",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.142",
+   "sha256": {
+    "manifest.json": "a6bed04c262ac828b20569953c235ff532b5f02158c9580ac7ea7a4b3c0ba024",
+    "main.js": "def9d7008f96ed8b9afe42b30588ebb0b5c17b01631bdc6333f8e5dbc7ad662a"
+   }
+  },
+  {
+   "id": "heguo",
+   "name": "河果",
+   "version": "1.0.4",
+   "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.155",
+   "sha256": {
+    "manifest.json": "c7c9e4561666be758285066d85ffedecf621e8cd409563c8653c4dd35099812a",
+    "main.js": "0875e21e1798e7244a1d2f5eeac051b16656789ef59b36ce9f98a5e107b4d56b"
+   }
+  },
+  {
+   "id": "heiliao",
+   "name": "黑料",
+   "version": "1.0.2",
+   "description": "黑料 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.87",
+   "sha256": {
+    "manifest.json": "baac122ff8141cc232b999669f2e6eac49f9bc96d66f6b9d37c0c2ed8d251381",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "heitao",
+   "name": "黑桃",
+   "version": "1.0.4",
+   "description": "分类短剧 · 在线搜索",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.140",
+   "sha256": {
+    "manifest.json": "fdacf9b315ff1a321741f285f75220700ad6eada9e0fb30f2cda68bbbacb6608",
+    "main.js": "8299271def85b1388c6285d4f874cb56e540935d78e5fd981afa939d375fd46e"
+   }
+  },
+  {
+   "id": "hongniu",
+   "name": "红牛",
+   "version": "1.0.2",
+   "description": "红牛 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.88",
+   "sha256": {
+    "manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "hsck",
+   "name": "黄色仓库",
+   "version": "1.0.2",
+   "description": "黄色仓库 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.89",
+   "sha256": {
+    "manifest.json": "96d51c4af652e8ce714ecce60afd416badd1070e94817e42414c9c19b64b1f99",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "huaguo",
+   "name": "花生",
+   "version": "1.0.3",
+   "description": "花生 · 网页型短剧采集站",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.136",
+   "sha256": {
+    "manifest.json": "e25bd5a7844f9b50e3f757edfed33c5ebf623c426fc8aaf01888b314479e835b",
+    "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+   }
+  },
+  {
+   "id": "huangguo-video",
+   "name": "黄果视频",
+   "version": "1.0.5",
+   "description": "视频剧集 · 上游对照版（实验）：同 v1.0.3 修复内容（基准域切国内可达镜像 huangguoai.fit，原域 mirrors 兜底；分集页抓取失败保留已解析地址）；版本号抬至 1.0.5 以覆盖已装 1.0.4 的设备",
+   "api": 1,
+   "adult": true,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.146",
+   "sha256": {
+    "manifest.json": "c743483f22af73c05cc6ec00ed69d42953c2d2017ad214e87babb417efe59bd7",
+    "main.js": "69bc59a6de0dae2b1c6c6b2a94d4e7b4ebdfb85d53d50976b48e9ac268e41c34"
+   }
+  },
+  {
+   "id": "huangguoai",
+   "name": "黄果 AI",
+   "version": "1.0.7",
+   "description": "AI 短剧",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.134",
+   "sha256": {
+    "manifest.json": "fbf270ab6cc011438a6a875d7b4c6fef22765a6f185dc53b273aa9c74b62412b",
+    "main.js": "a031dbb41cc11d735e95ef027a44f4438e83d77ff032cd060fca105b73c11610"
+   }
+  },
+  {
+   "id": "huangju",
+   "name": "剧果",
+   "version": "1.0.7",
+   "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.154",
+   "sha256": {
+    "manifest.json": "924e524bd8573fca29d6e2a1e213047150d9afc39690fb9118d164b5967524f4",
+    "main.js": "58c826a78f64a92aa9ae0aa6133df488a12d85323add6c2b9316c50b6f77bbe9"
+   }
+  },
+  {
+   "id": "jinguoduanju",
+   "name": "禁果短剧",
+   "version": "1.0.2",
+   "description": "推荐 · 分类短剧 · 在线搜索",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.25",
+   "sha256": {
+    "manifest.json": "c83758061d8b2739c9739be657b4c552f1396a0bace721a306e15050ac2bcf6d",
+    "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371"
+   }
+  },
+  {
+   "id": "jkun",
+   "name": "jkun",
+   "version": "1.0.2",
+   "description": "jkun · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.90",
+   "sha256": {
+    "manifest.json": "31c80ab0c82cb8edfba7e4b79ef0eb2d1ff366f2ccb2365cfad44c8a6c0a9f5b",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "lebo",
+   "name": "乐播",
+   "version": "1.0.2",
+   "description": "乐播 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.91",
+   "sha256": {
+    "manifest.json": "27bf89e3e76b551fa98a193eddba23168dacbf60d6932584b3993129405378ae",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "lsbzy",
+   "name": "老色逼",
+   "version": "1.0.2",
+   "description": "老色逼 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.92",
+   "sha256": {
+    "manifest.json": "49aa75b208d625ca38d29ee7eb5e97fb3a42dfeb7d7a5c6d8a3aca3c11c067b8",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "maoguo",
+   "name": "猫果",
+   "version": "1.0.1",
+   "description": "短剧 · 分类搜索 · 直链分集",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.29",
+   "sha256": {
+    "manifest.json": "ddbabe6645eb2a165461e2202323a643e8ef8ff8a18c3e8f3d79297f4ffa51e1",
+    "main.js": "05180732ceadf3872e52de0c3018a8b2d342081a630c4b1ad4fa25982a5e4bfe"
+   }
+  },
+  {
+   "id": "modu",
+   "name": "魔都",
+   "version": "1.0.2",
+   "description": "魔都 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.93",
+   "sha256": {
+    "manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "niuniuzy",
+   "name": "牛牛",
+   "version": "1.0.2",
+   "description": "牛牛 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.94",
+   "sha256": {
+    "manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "senlin",
+   "name": "森林",
+   "version": "1.0.2",
+   "description": "森林 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.95",
+   "sha256": {
+    "manifest.json": "cfc235ae248989e4fa37d35fa65914efcba842cc8f2000246209060416613c3b",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "shandian",
+   "name": "闪电",
+   "version": "1.0.2",
+   "description": "闪电 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.96",
+   "sha256": {
+    "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "souav",
+   "name": "souav",
+   "version": "1.0.2",
+   "description": "souav · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.97",
+   "sha256": {
+    "manifest.json": "d7079ecc0ecb4170f08886d2e060e2b4a4bc92e6390e5c5437eedca3e2f813f3",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "taohua",
+   "name": "桃花",
+   "version": "1.0.2",
+   "description": "桃花 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.98",
+   "sha256": {
+    "manifest.json": "28b073d55e2200e387e1bcca45eeb875f7df3451f930c8e51f87f54cc6d2b9bb",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "wangguo",
+   "name": "短剧网站",
+   "version": "1.0.3",
+   "description": "短剧网站 · 网页型短剧采集站",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.137",
+   "sha256": {
+    "manifest.json": "45da4df77b5b4642a3a8b62930ea3c4d823432183ad534a4618546b42917c4f6",
+    "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+   }
+  },
+  {
+   "id": "wsyzy",
+   "name": "无水印",
+   "version": "1.0.2",
+   "description": "无水印 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.99",
+   "sha256": {
+    "manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "wuguo",
+   "name": "五五",
+   "version": "1.0.3",
+   "description": "五五 · 网页型短剧采集站",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.138",
+   "sha256": {
+    "manifest.json": "28695e46f14f77e9a999fae2a928f9c3565a47d7faa6d13700d879b5eeaf686d",
+    "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+   }
+  },
+  {
+   "id": "xingguo",
+   "name": "星果",
+   "version": "1.0.1",
+   "description": "短剧 · 分类搜索 · 直链分集",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.41",
+   "sha256": {
+    "manifest.json": "c37646c3ae255512394097c40a7af450244fded44cb3f36fc19add82c83ec889",
+    "main.js": "4970f05e87456cedf17467c77eb25655d970ddff29f41f3b3050f4858f976497"
+   }
+  },
+  {
+   "id": "yaguo",
+   "name": "芽果",
+   "version": "1.0.1",
+   "description": "短剧 · 分类搜索 · 直链分集",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.42",
+   "sha256": {
+    "manifest.json": "2d60664bd23bf066fe79739ffca2683b2de08b02f36790f88e212649a743ef4b",
+    "main.js": "10536dedd57a93f6b1484e8e3fe663c682ef38f92fc58914a50b4a730d2e3a2e"
+   }
+  },
+  {
+   "id": "yeguo",
+   "name": "野果",
+   "version": "1.0.3",
+   "description": "分类短剧 · 在线搜索",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v1.0.81",
+   "sha256": {
+    "manifest.json": "5b1f2d6bb20ad21677d50898e822d7bcfff427482be29e43a13065f021984cb2",
+    "main.js": "ded996b7292a263f4fcd2e4136f956e7c0b967ea1211a9fca1de2ae880aa6e3a"
+   }
+  },
+  {
+   "id": "yingshigongchang",
+   "name": "影视工厂",
+   "version": "1.0.3",
+   "description": "影视工厂 · maccms 采集站",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.100",
+   "sha256": {
+    "manifest.json": "f0fa56a7b19211fbb45b572aee1184e92fdeded3ac97dd1b7f7da1b6d48b27e5",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "yunzhui",
+   "name": "云追",
+   "version": "1.0.1",
+   "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名）",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.45",
+   "sha256": {
+    "manifest.json": "1ac8e54d684507792b47ebcecbe9c5cf1343ba68773f0c28640d495462667ec3",
+    "main.js": "3ebcd0a71f9017431932995191989d134ab72a911fa5e3d153f59e2d8775b889"
+   }
+  },
+  {
+   "id": "yutu",
+   "name": "玉兔",
+   "version": "1.0.2",
+   "description": "玉兔 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.101",
+   "sha256": {
+    "manifest.json": "068a8e93c34ca21de0bd9cb5be6c1799703f2f9fa8bbf0efa7b03a338c39a9ee",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "zy155",
+   "name": "155",
+   "version": "1.0.2",
+   "description": "155 · maccms 采集站",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.102",
+   "sha256": {
+    "manifest.json": "f0b1a5143c4828621199d2f97096f38eb419b68f2cb9460ebccefb0fcabe5ce8",
+    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "huangdou",
+   "name": "黄豆",
+   "version": "1.2.0",
+   "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.157",
+   "sha256": {
+    "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
+    "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
+   }
+  },
+  {
+   "id": "dongpiandi",
+   "name": "真果·鉴",
+   "version": "1.6.12",
+   "description": "短剧 · 官方票据线路 · HMAC 签名聚合站（JS 模块化移植，全功能含跳过预设；账号登录 + 注册入口引导 + 登录起播官方线优先）",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.166",
+   "sha256": {
+    "manifest.json": "05a6cd2d567830a069afdd76edbe2309a90fa45db77cdfae3d0b0280546630f3",
+    "main.js": "7bace59213022239878146f3c3faecd761ded8c4881e45d28620c8daec46637f"
+   }
+  },
+  {
+   "id": "hongguo",
+   "name": "红果",
+   "version": "1.0.41",
+   "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录 · 扫码登录 · 云端追剧",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v1.0.87",
+   "sha256": {
+    "manifest.json": "2725c86f8727d2a0a608e47ea4e1664b9e6ff3d463c3cbaae7aa4404532786f2",
+    "main.js": "d7b1da675c510a696264e98c021c315ccb59a6871137f29af75cb80caff83fb0"
+   }
+  },
+  {
+   "id": "chaoliu",
+   "name": "潮流AV",
+   "version": "1.0.9",
+   "description": "分类视频 · 在线搜索 · 1080P/720P",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.58",
+   "sha256": {
+    "manifest.json": "c515430b6c0dd8adb80b275d86f78b4cf8f3b0a98d5fad3b887726e95bd810b1",
+    "main.js": "5170db1d7c33875dd9db0239645111b6c17ed8e3b69ac1b4a150dea1e7e75d79"
+   }
+  },
+  {
+   "id": "ikanbot",
+   "name": "爱看机器人",
+   "version": "1.0.6",
+   "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.109",
+   "sha256": {
+    "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
+    "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
+   }
+  }
+ ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "hongguo",
+  "name": "红果",
+  "version": "1.0.41",
+  "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录 · 扫码登录 · 云端追剧",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "browserFingerprint": true,
+  "hosts": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com",
+    "api5-normal-sinfonlineb.fqnovel.com",
+    "api5-normal-sinfonlinea.fqnovel.com",
+    "api5-normal.fqnovel.com",
+    "reading.snssdk.com",
+    "log.snssdk.com",
+    "vas-lf-x.snssdk.com"
+  ],
+  "capabilities": [
+    "catalog",
+    "detail",
+    "media",
+    "search",
+    "suggestions",
+    "recommendations",
+    "danmaku",
+    "devices",
+    "rankings",
+    "seasons",
+    "cover",
+    "metadata",
+    "catalogState",
+    "account"
+  ],
+  "aliases": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com"
+  ],
+  "baseUrl": "https://hongguoduanju.com",
+  "continuousFeed": true,
+  "config": {
+    "sharedDevice": {
+      "deviceId": "3797027467306471",
+      "installId": "3797027467310567",
+      "cdid": "755929ef-d8d1-4354-8f08-cc6d2247e271",
+      "tag": "bundled"
+    }
+  }
+}
