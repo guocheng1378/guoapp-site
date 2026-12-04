@@ -695,16 +695,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.16",
-      "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看",
+      "version": "1.6.17",
+      "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看 · 线路按登录态拉取（4K 专享线） · 4K 最优先兑票 · 时评弹幕按登录态拉取",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.170",
+      "tag": "v2.0.171",
       "sha256": {
-        "manifest.json": "49a7dffb52617c1af32175475fba1ac8119840ecd9f0921b0df8231b6bf616fa",
-        "main.js": "d302c6dd09a38bc14861b0c2d9a03edb1256971a6243aa2c2979fc80a582b623"
+        "manifest.json": "4c283b5d4daab799500e511f78218cc2d841f04ea101538e9d5ee11aeef15af7",
+        "main.js": "ad48b237db51565515a22ee9d02161b141856bf02fe5aac71204ee7f8524e1e0"
       }
     },
     {
