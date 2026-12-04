@@ -1,0 +1,34 @@
+{
+  "id": "dongpiandi",
+  "name": "真果·鉴",
+  "version": "1.6.18",
+  "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看 · 线路列表按登录态拉取（4K 专享线） · 4K 最优先兑票 · 板块快照容错",
+  "runtime": "js",
+  "api": 1,
+  "main": "main.js",
+  "hosts": [
+    "dongpiandi.ai"
+  ],
+  "capabilities": [
+    "catalog",
+    "detail",
+    "search",
+    "media",
+    "suggestions",
+    "suggest",
+    "danmaku",
+    "routes",
+    "homefeed",
+    "calendar",
+    "skippreset",
+    "account"
+  ],
+  "adult": false,
+  "category": "video",
+  "aliases": [
+    "dongpiandi",
+    "真果·鉴",
+    "dongpiandi.ai"
+  ],
+  "requiresAllSources": false
+}
