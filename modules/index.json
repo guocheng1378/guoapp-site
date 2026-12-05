@@ -695,16 +695,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.20",
-      "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看 · 线路按登录态拉取（4K 专享线） · 4K 最优先兑票 · 官方线免 Referer（onewsvod 防盗链只认无来源） · 弹幕折叠与渐进全量翻页（对齐官方口径）",
+      "version": "1.6.22",
+      "description": "AI 聚合 · 云端追剧/观看历史（真实字段映射与毫秒时间戳 · 会话保护与 401 自动重登） · 官方线路兑票 · 免登录观看 · 线路按登录态拉取（4K 专享线） · 4K 最优先兑票 · 官方线免 Referer（onewsvod 防盗链只认无来源） · 弹幕折叠与渐进全量翻页（对齐官方口径） · 演员页直达（渐进扫目录） · 冷启动首页快照放宽（30 分钟）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.174",
+      "tag": "v2.0.176",
       "sha256": {
-        "manifest.json": "2941a41a25e95ef0d8d6706a522385eae9351b5fe80bef63d360f237a53db05e",
-        "main.js": "f6d796dc25f4dcbd26ea71a8e0a7ce097f2b4ccc9b04ac67153d9db923739828"
+        "manifest.json": "f938c9008a44a14232dca5004199aba291fbba7f08a00a2a9fc10cf674b161c7",
+        "main.js": "a8e74c4d1e124c02d768490c46db2bbe16204128e5dc5cf36926f45b982b14a6"
       }
     },
     {
