@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2386,
-        "version": "0.2.138-2386",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.138-2386/zhenguojian-0.2.138%2B2386-arm64-v8a.apk",
-        "notes": "启动动画移除：冷启动回纯色启动屏，顶部横条根除；采集站演员页直达：影视工厂/360/模都/电影天堂/红牛/CK/WSY 七站详情页可点演员名进演员页"
+        "build": 2387,
+        "version": "0.2.139-2387",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.139-2387/zhenguojian-0.2.139%2B2387-arm64-v8a.apk",
+        "notes": "底栏切换滑动过渡：按下是滑过去不是跳过去；滑动切换扩展到追剧/榜单/直播（主页内容区、榜单页、直播页均可左右滑动切换）；主页顶栏胶囊与吸顶分类条改自带磨砂，对齐榜单页质感"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
