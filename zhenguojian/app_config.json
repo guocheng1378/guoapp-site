@@ -1,27 +1,27 @@
 {
-    "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
-    "announcement": {
-        "enabled": true,
-        "title": "欢迎使用真果鉴",
-        "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
-        "button": "我知道了",
-        "link": "https://guoapp.dpdns.org/",
-        "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
-    },
-    "update": {
-        "enabled": true,
-        "build": 2389,
-        "version": "0.2.141-2389",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.141-2389/zhenguojian-0.2.141%2B2389-arm64-v8a.apk",
-        "notes": "本版更新\n\n播放修复\n- 跨域媒体 403 自动去 Referer 回退：部分 CDN 只认无来源请求，现在会自动重试并记住可用组合，新 CDN 不再需要逐个适配\n- 全屏播放切后台再回来，状态栏不再悄悄出现\n- 封面更新时不再闪跳\n\n界面动效\n- 分类条选中高亮液态流动：从旧位置流向新位置，途中拉长收缩回弹\n- 浅色主题适配：白色主题下流动高亮不再突兀（途中降浓度渐实、拉伸收档），深色主题不变"
-    },
-    "sourceConfig": {
-        "huangguoAIMirrors": [
-            "https://www.agdkczeyx.cc",
-            "https://thu.agdkczeyx.cc",
-            "https://pku.xxbgwypx.cc"
-        ],
-        "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
-        "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
-    }
+  "_说明": "真果鉴 启动弹窗远程配置：在 GitHub 网页编辑本文件并提交，即对全部装机下次启动生效（无需发版，改动经 CDN 同步约需 5 分钟）。announcement.enabled=true 时每次启动弹公告；image 为可选配图 URL（仅支持 http/https，留空或非法则不显示，加载失败自动隐藏）；update 仅当 build 大于用户当前安装包构建号时弹「发现新版本」；enabled=false 或整段删除即关闭对应弹窗；字符串字段都可留空；解析器忽略未知键。sourceConfig 为可选的站源热更配置（改后无需发版，用户启动时静默热更站源地址）：huangguoAIMirrors 为字符串数组（黄果AI 镜像表，http/https 根地址，去重后 1-8 个，尾斜杠自动规范化，任一项非法整段拒绝）；dongpiandiBaseURL 为字符串（真果·鉴根地址，http/https 根地址）；providerHosts 为对象映射（源站 id → http/https 根地址，仅限已注册站源，黄果剧/野果/豆瓣等不可覆盖，最多 32 条，任一条目非法整段拒绝，空对象为合法=清空覆盖回落内置地址）；任一字段非法则整段丢弃并保留当前生效值；保持空对象 {} 即不生效、不产生任何请求。sourceConfig 另有两个可选键（新版 App 支持，旧版 App 忽略；配置后置顶使用、仍保留原 jsDelivr/raw 兜底链）：moduleIndexUrl 为模块索引自建源完整 URL；appConfigUrl 为本配置文件的自建源地址（即热更换源入口）。",
+  "announcement": {
+    "enabled": true,
+    "title": "欢迎使用真果鉴",
+    "message": "感谢使用真果鉴！遇到问题或有建议，点右上角「⋯」→「设置与备份」→「反馈 Bug」即可提交反馈，或点下方「了解详情」前往网页反馈区。",
+    "button": "我知道了",
+    "link": "https://guoapp.dpdns.org/",
+    "image": "https://guoapp.dpdns.org/zhenguojian/notice_banner.png"
+  },
+  "update": {
+    "enabled": true,
+    "build": 2390,
+    "version": "0.2.142-2390",
+    "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.142-2390/zhenguojian-0.2.142%2B2390-arm64-v8a.apk",
+    "notes": "本版更新\n\n界面修复\n- 直播面板分组胶囊浅色模式吞字修复：浅色主题下未选胶囊不再变纯白、文字恢复可见（面板为固定深色浮层，胶囊按深色解析）\n\n追剧与预约\n- 待上线预约列表新增取消预约快捷钮：确认后直接取消，成功本地摘条目，待上线/已上线都适用\n\n同步补强（WebDAV）\n- 启动时静默拉取云端备份，自动合并追剧与观看历史（按剧去重、新者胜）\n- 上传前探测冲突（If-Match），两台设备同时备份不再互相覆盖\n- 坚果云兼容：非 ASCII 路径与 409 空备份场景修复\n\n解码与兼容\n- 封面解密补单字节 XOR 兜底：部分站源封面（固定密钥 XOR 与 AES 之外）不再加载失败"
+  },
+  "sourceConfig": {
+    "huangguoAIMirrors": [
+      "https://www.agdkczeyx.cc",
+      "https://thu.agdkczeyx.cc",
+      "https://pku.xxbgwypx.cc"
+    ],
+    "appConfigUrl": "https://guoapp.dpdns.org/zhenguojian/app_config.json",
+    "moduleIndexUrl": "https://guoapp.pages.dev/modules/index.json"
+  }
 }
