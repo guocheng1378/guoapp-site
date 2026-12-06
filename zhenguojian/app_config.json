@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2391,
-        "version": "0.2.143-2391",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.143-2391/zhenguojian-0.2.143%2B2391-arm64-v8a.apk",
-        "notes": "本版更新\n\n界面\n- 浏览网格行距收紧：单行标题与下一排封面之间的空白明显收窄\n- 分类副标题挪进封面底栏（显示为「分类 · 共 N 集」前缀），收藏库等带副标题的页面保持原样\n\n电视与播放\n- 遥控上下键直接切上一集/下一集（已是第一集/最后一集时提示），控制栏改按确认键唤出\n- 键盘上下键同步改切集，音量走系统键或 M 静音\n- 暂停时不再反复强制弹出控制栏\n\n找剧\n- 人名搜索联想点选直接进演员页（演员页渐进扫目录）\n\n内核升级\n- 下载/转码内核 ffmpeg_kit 升级到 3.0.0（大版本）\n- 网络与 JS 引擎依赖整批升级；建议真机过一遍站源搜索、详情、播放与下载转码"
+        "build": 2392,
+        "version": "0.2.144-2392",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.144-2392/zhenguojian-0.2.144%2B2392-arm64-v8a.apk",
+        "notes": "浏览网格按行自适应行高；电视直播分组条液态流动特效（手机端）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
