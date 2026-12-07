@@ -5,31 +5,31 @@
     {
       "id": "360zy",
       "name": "360",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "360 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.178",
+      "tag": "v2.0.79",
       "sha256": {
-        "manifest.json": "a1e3601f3e92ac6164e5f8341759389b6f1af150ce77cc6cd5ba885a6d026275",
-        "main.js": "09d3262a0872785702607f23b36380fe2cce6910d514d90385033d5b2caf8944"
+        "manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "aosika",
       "name": "奥斯卡",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "奥斯卡 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.179",
+      "tag": "v2.0.80",
       "sha256": {
-        "manifest.json": "c3905bdf251721ce36a3aef6d977ccf9373ed7362ad30ea51c868f019a8ad8bd",
-        "main.js": "9ba160309e2d959c8bc0d1de619ce43a95c63deaa50ca390b0e91eaa3670477c"
+        "manifest.json": "c47650e7f3bac5f6d306a548c6172c53ad6e9d6c0f79de8858406a446afcf4d6",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -50,16 +50,16 @@
     {
       "id": "ckzy",
       "name": "CK",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "CK · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.180",
+      "tag": "v2.0.81",
       "sha256": {
-        "manifest.json": "6f95b3618ead50a1aad963f26c569e1e0f94d53d4052ab2ff42af1ef3fdc09b0",
-        "main.js": "7d1ef691210063c6dcb73d37cbd2eee7305fe53d814ab230eea3bcdec6d97d29"
+        "manifest.json": "cd4936b9b1e3aa5732e96544c79195da9f6eaeb41163ec59f858ed45e2e59ce0",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -80,61 +80,61 @@
     {
       "id": "danaizi",
       "name": "大奶子",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "大奶子 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.181",
+      "tag": "v2.0.82",
       "sha256": {
-        "manifest.json": "a59d43906d1cde3c4ee011cffb4c01cb60fe2ba83f3ff47d8d460e5eee15749d",
-        "main.js": "1e374ef0ee8cf51890d43152b366b38a2a2f6387b19a4e6e36d8a29c6151ef4b"
+        "manifest.json": "068eb201c62996584b95bcca4485b10ea51f1770c6bc521f6c12c91320b36882",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "didi",
       "name": "滴滴",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "滴滴 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.182",
+      "tag": "v2.0.83",
       "sha256": {
-        "manifest.json": "5b5760561ea4dae5d6f094ef1e597651558eb0ea92553ec6726588a6e9e946c8",
-        "main.js": "6998180cd46ffd57fa91969dea08f003b962b142f77740d4a238e36e80d555e2"
+        "manifest.json": "a994824c24725d5d4d04842dd93c24a95f4487b09fd56dc9c245ecd831b0ab79",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "doudou",
       "name": "豆豆",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "豆豆 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.183",
+      "tag": "v2.0.84",
       "sha256": {
-        "manifest.json": "fe2e3a9f2f2d317b09f76a44abb6920b3f55825225b8158e6776d3ac6a8f2818",
-        "main.js": "7811351a22cfffe2d5d44ba15c7961a502587f29d7de0b273453f73f8420894e"
+        "manifest.json": "e83434dd628c9afab5b4cb68487ab57c2251510098f14029d437144ea567f947",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "dytt",
       "name": "电影天堂",
-      "version": "1.0.5",
+      "version": "1.0.4",
       "description": "电影天堂 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.184",
+      "tag": "v2.0.85",
       "sha256": {
-        "manifest.json": "353d327fdb5446f8b7fc92af828e11149a1ba536ad5a3f37af219a0cbdebff45",
-        "main.js": "6a747400e0988adcb514c28c396e35fc12d0b6c5c8840ba1f3f39153336dca60"
+        "manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f",
+        "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"
       }
     },
     {
@@ -170,16 +170,16 @@
     {
       "id": "fanhao",
       "name": "番号",
-      "version": "1.0.4",
+      "version": "1.0.3",
       "description": "番号 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.185",
+      "tag": "v2.0.86",
       "sha256": {
-        "manifest.json": "a68e25c32df2fad61be13be94071c4794957f431650a68095a62300bb4c3125d",
-        "main.js": "d72c587cb0890e3d769fd51b6c2f9dfc7dd3bb990dc24b4328e35c2ace9a89c8"
+        "manifest.json": "6a5358c645931d95f41d17c86f088de0b0e6489d1def32403e3907f65c1ee1ae",
+        "main.js": "3d73cb872945e6aa5a50a184cb52b3085d5eb252b2c7bc8cbd83a30eaa3ef5f2"
       }
     },
     {
@@ -245,16 +245,16 @@
     {
       "id": "heiliao",
       "name": "黑料",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "黑料 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.186",
+      "tag": "v2.0.87",
       "sha256": {
-        "manifest.json": "368f68d612c8ba636ac6bd7606feaf3c40104d6688219748a03b5047d0c1694b",
-        "main.js": "780406a7b0a59fcc36d0f15adbad5b5455342aa2462381e06959e7ba39a3e3bf"
+        "manifest.json": "baac122ff8141cc232b999669f2e6eac49f9bc96d66f6b9d37c0c2ed8d251381",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -275,31 +275,31 @@
     {
       "id": "hongniu",
       "name": "红牛",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "红牛 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.187",
+      "tag": "v2.0.88",
       "sha256": {
-        "manifest.json": "14689cd088628cf6d8b44a265fe938aba0e59e508ba1707df3029440dfbcdc92",
-        "main.js": "44378324a04d778d8ea4c42b869be18505b7efaf65717f99d013b6a74ea7a77f"
+        "manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "hsck",
       "name": "黄色仓库",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "黄色仓库 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.188",
+      "tag": "v2.0.89",
       "sha256": {
-        "manifest.json": "2a2789d74c728c1258e52ed2db1e6d5b3fb1b466a725cb90a15d176a9f221d0e",
-        "main.js": "9e972c6780e655d1d9d2844392ff12f34fe3d037d8a2a00502b0548c56941d46"
+        "manifest.json": "96d51c4af652e8ce714ecce60afd416badd1070e94817e42414c9c19b64b1f99",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -380,46 +380,46 @@
     {
       "id": "jkun",
       "name": "jkun",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "jkun · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.189",
+      "tag": "v2.0.90",
       "sha256": {
-        "manifest.json": "3a8cda7d2ed752ca537a85f14bc4283e26195a14a0f266095beb8a8f7ef51ceb",
-        "main.js": "bab4775b32f8ee3d7f521c4364e9de11df85825fb62f8cf16c4c1cb8fdb98460"
+        "manifest.json": "31c80ab0c82cb8edfba7e4b79ef0eb2d1ff366f2ccb2365cfad44c8a6c0a9f5b",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "lebo",
       "name": "乐播",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "乐播 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.190",
+      "tag": "v2.0.91",
       "sha256": {
-        "manifest.json": "f929f1c262e17a8709f28e535207eb34d08dd479e0c3f47f6ff077b1a80157b8",
-        "main.js": "c18a029c1ea7caba7d7d2afbfd64bbed6a95189bdfdb83c27e1520af8ee98115"
+        "manifest.json": "27bf89e3e76b551fa98a193eddba23168dacbf60d6932584b3993129405378ae",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "lsbzy",
       "name": "老色逼",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "老色逼 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.191",
+      "tag": "v2.0.92",
       "sha256": {
-        "manifest.json": "28c1e2de8effd23da087ba2e85a15ae0e63058396502aeb3a28a7c2ef3b3914a",
-        "main.js": "bcdf6db703d6f6cf1949cdddc32d6e5c5e2abb86bdf8cf01f2c57526c992542f"
+        "manifest.json": "49aa75b208d625ca38d29ee7eb5e97fb3a42dfeb7d7a5c6d8a3aca3c11c067b8",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -440,91 +440,91 @@
     {
       "id": "modu",
       "name": "魔都",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "魔都 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.192",
+      "tag": "v2.0.93",
       "sha256": {
-        "manifest.json": "2563ff00bc953103045512417559f6128b7bdcbaa23d268c9077ff331df00b3e",
-        "main.js": "02285aa3f2ac42531b5a52cc1d1ae588304e7ef8fed4ab601bd756f47eea3573"
+        "manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "niuniuzy",
       "name": "牛牛",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "牛牛 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.193",
+      "tag": "v2.0.94",
       "sha256": {
-        "manifest.json": "70b08f7071dd1db0ea8d4056c4a81aa5f0b48404c711f7fdc4e7ef7b1f62b0c3",
-        "main.js": "cd9fb89844bebe9a321316a0e754db1906b0184e14bc74722e935245bc24b0da"
+        "manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "senlin",
       "name": "森林",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "森林 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.194",
+      "tag": "v2.0.95",
       "sha256": {
-        "manifest.json": "087f6705e78784df865c370743a02932992a534bd3650fdb80aecbfd981473ec",
-        "main.js": "e4c538d9ec428594d5636dfac1e852b7503f1fa76fbda04a2a7a06ba36a929bb"
+        "manifest.json": "cfc235ae248989e4fa37d35fa65914efcba842cc8f2000246209060416613c3b",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "shandian",
       "name": "闪电",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "闪电 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.195",
+      "tag": "v2.0.96",
       "sha256": {
-        "manifest.json": "2f30bee187bc09a179624e11f02216b3f5ea77db99d94fcf11f20c341fb75aac",
-        "main.js": "c41e58621d31b0dc090b92475d3aa7dd22d34459b668d8e0c2440a7d9ef0f4bb"
+        "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "souav",
       "name": "souav",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "souav · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.196",
+      "tag": "v2.0.97",
       "sha256": {
-        "manifest.json": "4adfeea925eaf108a0c65e8f3a0a8e4e0fd1a8f14d114afce6cc98d5a209a931",
-        "main.js": "fe9ad104eb6907d6b63cfc144d949c1dd891e221b961f86900bc5091015403f9"
+        "manifest.json": "d7079ecc0ecb4170f08886d2e060e2b4a4bc92e6390e5c5437eedca3e2f813f3",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "taohua",
       "name": "桃花",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "桃花 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.197",
+      "tag": "v2.0.98",
       "sha256": {
-        "manifest.json": "84a45f9b21150ce46e6e42b288989d706c90d196c0aa74159f6dfbe87f563461",
-        "main.js": "f6ecbe27bb0eb78cbf3f9d0c310d2416feafbf4b580e41cf228cc0ee1fcd58d7"
+        "manifest.json": "28b073d55e2200e387e1bcca45eeb875f7df3451f930c8e51f87f54cc6d2b9bb",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -545,16 +545,16 @@
     {
       "id": "wsyzy",
       "name": "无水印",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "无水印 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.198",
+      "tag": "v2.0.99",
       "sha256": {
-        "manifest.json": "9e833798c599d7216546b3a2728452ff8d3ee3a023c5e6a9a8ffeefa51e13bb0",
-        "main.js": "3118c712d1f94c99c63fa818b3e969e2861bb80092c72cde987d181fe77135c0"
+        "manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -620,16 +620,16 @@
     {
       "id": "yingshigongchang",
       "name": "影视工厂",
-      "version": "1.0.4",
+      "version": "1.0.3",
       "description": "影视工厂 · maccms 采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.199",
+      "tag": "v2.0.100",
       "sha256": {
-        "manifest.json": "04a70a3f40162fcf51c1c5cc31f4886d0d53dcc1f2aa95ac9c9650e3fe47dcd8",
-        "main.js": "d8f6fa509a25ba6e274718ff530adbaf1e093ba0d0677be5481466ef5944e220"
+        "manifest.json": "f0fa56a7b19211fbb45b572aee1184e92fdeded3ac97dd1b7f7da1b6d48b27e5",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -650,31 +650,31 @@
     {
       "id": "yutu",
       "name": "玉兔",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "玉兔 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.200",
+      "tag": "v2.0.101",
       "sha256": {
-        "manifest.json": "f80a803c6cfe498b012599c55343c83c4808fbd7330d5daa273ee2a1aaedf1c9",
-        "main.js": "9572f57948e76ba2bd27b9b4bd5ad41448b1cfab290b2969e39104cb6df2b943"
+        "manifest.json": "068a8e93c34ca21de0bd9cb5be6c1799703f2f9fa8bbf0efa7b03a338c39a9ee",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
       "id": "zy155",
       "name": "155",
-      "version": "1.0.3",
+      "version": "1.0.2",
       "description": "155 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.201",
+      "tag": "v2.0.102",
       "sha256": {
-        "manifest.json": "c33187413ada3550a4759017492f357cc4d4a56c0f0b6d370f13eb8a425875b5",
-        "main.js": "69d9655356a1c57e76bf21fb39632352f45597642641e22839b6a5d631e0a55c"
+        "manifest.json": "f0b1a5143c4828621199d2f97096f38eb419b68f2cb9460ebccefb0fcabe5ce8",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
     {
@@ -750,21 +750,6 @@
       "sha256": {
         "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
         "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
-      }
-    },
-    {
-      "id": "sorani",
-      "name": "青空",
-      "version": "1.0.2",
-      "description": "番剧 · 剧场动画 · 特摄",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.35",
-      "sha256": {
-        "manifest.json": "22ec1fef8feee535c31726a09f2761ca063f0aba943a36f48b053c8ae87e27ec",
-        "main.js": "49bf3a7d519e11d351f16c1c629cb034ef381d6024b0aa3a769f99e35895564c"
       }
     }
   ]
