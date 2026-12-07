@@ -710,16 +710,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.50",
+      "version": "1.0.48",
       "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全） · 待上线预约与关注主创 · 预约/详情参数对齐官方协议（剧种区分 item_type，详情带 biz_param 与 content_type 回退） · 系列多季列表接口与预约取消（op_type 对齐官方） · 预约列表全量合并（在线+待上线各查一页，修预约后列表不显示）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.96",
+      "tag": "v1.0.94",
       "sha256": {
-        "manifest.json": "994def2539aef55f973015b8c1d473a68b1c3d79ddc0f5bd3d20de81e903b974",
-        "main.js": "c7c79e27fc7ddae59936b313bdf23d1a2fcda12411afdb0a8fe54c7fc2e57f68"
+        "manifest.json": "1aa2d383f4dcfbb3e76fcdd466732b0a8a8eca90bed6358ee9a4df22b3d96e04",
+        "main.js": "c707fb66ebc1064a2478c9cca8e40e33fcd736b1d63c94e622d5c31a6ae051fc"
       }
     },
     {
