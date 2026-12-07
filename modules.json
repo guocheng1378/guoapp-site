@@ -665,16 +665,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.51",
-      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全） · 待上线预约与关注主创 · 预约/详情参数对齐官方协议（剧种区分 item_type，详情带 biz_param 与 content_type 回退） · 系列多季列表接口与预约取消（op_type 对齐官方） · 演员页直达（名人接口参演作品） · 预约列表全量合并（在线+待上线各查一页；列表接口对齐上游 reading.snssdk.com /subscribe/list/v，修待上线预约仍不显示）",
+      "version": "1.0.52",
+      "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全） · 待上线预约与关注主创 · 预约/详情参数对齐官方协议（剧种区分 item_type，详情带 biz_param 与 content_type 回退） · 系列多季列表接口与预约取消（op_type 对齐官方） · 演员页直达（名人接口参演作品） · 预约列表全量合并（在线+待上线各查一页；v 通道查不到待上线时自动追加 fqnovel v0 老通道兜底，仍查不到时在预约页展示各通道服务端回执摘要，便于定位）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.97",
+      "tag": "v1.0.98",
       "sha256": {
-        "manifest.json": "8c2140d006d2edc4430402e025285168f1115650c67aafcf9679c96a096a9a4a",
-        "main.js": "118d5fdb07bffc6103961b37118ddbc691bd0b7680c9cb77e833129c574f0687"
+        "manifest.json": "75034624821dbb241927a7f1856450c150daa92e2bb985a1c6c0b1643807f13f",
+        "main.js": "6837f4ed40569b902baf344c62fa84489330707944e66a266c1d3e453a68a151"
       }
     },
     {
