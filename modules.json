@@ -393,21 +393,6 @@
       }
     },
     {
-      "id": "lebo",
-      "name": "乐播",
-      "version": "1.0.2",
-      "description": "乐播 · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.91",
-      "sha256": {
-        "manifest.json": "27bf89e3e76b551fa98a193eddba23168dacbf60d6932584b3993129405378ae",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
       "id": "lsbzy",
       "name": "老色逼",
       "version": "1.0.2",
@@ -494,21 +479,6 @@
       "tag": "v2.0.96",
       "sha256": {
         "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
-      "id": "souav",
-      "name": "souav",
-      "version": "1.0.2",
-      "description": "souav · maccms 采集站",
-      "api": 1,
-      "adult": true,
-      "category": "adult",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.97",
-      "sha256": {
-        "manifest.json": "d7079ecc0ecb4170f08886d2e060e2b4a4bc92e6390e5c5437eedca3e2f813f3",
         "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
       }
     },
