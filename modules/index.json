@@ -245,16 +245,16 @@
     {
       "id": "heitao",
       "name": "黑桃",
-      "version": "1.0.4",
-      "description": "分类短剧 · 在线搜索",
+      "version": "1.0.5",
+      "description": "分类短剧 · 在线搜索 · 播放瞬时重试 · 1.0.5 会员专享剧明确报错（站方 11-30 起对部分剧加会员墙，原报「未返回有效播放地址」误导）",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.140",
+      "tag": "v2.0.207",
       "sha256": {
-        "manifest.json": "fdacf9b315ff1a321741f285f75220700ad6eada9e0fb30f2cda68bbbacb6608",
-        "main.js": "8299271def85b1388c6285d4f874cb56e540935d78e5fd981afa939d375fd46e"
+        "manifest.json": "7b439601d9164a20109a8b07612ff187b3953498450ba6477e0b5ceb40db2d76",
+        "main.js": "56065217dfe90285901393e58b5540e7cf88bb0abeaa81e651f45d7991e60336"
       }
     },
     {
@@ -305,16 +305,16 @@
     {
       "id": "huangguo-video",
       "name": "黄果视频",
-      "version": "1.0.5",
-      "description": "视频剧集 · 上游对照版（实验）：同 v1.0.3 修复内容（基准域切国内可达镜像 huangguoai.fit，原域 mirrors 兜底；分集页抓取失败保留已解析地址）；版本号抬至 1.0.5 以覆盖已装 1.0.4 的设备",
+      "version": "1.0.6",
+      "description": "视频剧集 · 1.0.6 基准域切 huangguoai.world（fit 域现 301 至 world，少一跳重定向），fit 保留镜像兜底并补进清单声明",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.146",
+      "tag": "v2.0.208",
       "sha256": {
-        "manifest.json": "c743483f22af73c05cc6ec00ed69d42953c2d2017ad214e87babb417efe59bd7",
-        "main.js": "69bc59a6de0dae2b1c6c6b2a94d4e7b4ebdfb85d53d50976b48e9ac268e41c34"
+        "manifest.json": "d08d729f2b96549a25e9a977b67ea9060f0fc2ba7c2b854cbf9d10c09099d31d",
+        "main.js": "d0d1f4e1c4461bc447cc0dc121f863ee543c8b3c36cb6ad2d5b13cdc6175a519"
       }
     },
     {
@@ -560,16 +560,16 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.0.3",
-      "description": "分类短剧 · 在线搜索",
+      "version": "1.0.4",
+      "description": "分类短剧 · 在线搜索 · 1.0.4 适配站方换域：基准域与线路清单切 gfbyhxcr.cc 新域，旧域保留兜底",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v1.0.81",
+      "tag": "v2.0.206",
       "sha256": {
-        "manifest.json": "5b1f2d6bb20ad21677d50898e822d7bcfff427482be29e43a13065f021984cb2",
-        "main.js": "ded996b7292a263f4fcd2e4136f956e7c0b967ea1211a9fca1de2ae880aa6e3a"
+        "manifest.json": "a2f6a9a2cdfdcd7bbf2f58f047866bba9e9f63a50356af83638584df970869aa",
+        "main.js": "017e2ef8c5c34c3c0a6ee7db506044d5a6cb63481be4ccac3d1625cbc2059387"
       }
     },
     {
