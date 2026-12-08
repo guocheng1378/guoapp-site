@@ -320,16 +320,16 @@
     {
       "id": "huangguoai",
       "name": "黄果 AI",
-      "version": "1.0.7",
-      "description": "AI 短剧",
+      "version": "1.0.8",
+      "description": "AI 短剧 · 1.0.8 基准域切 analyze.agdkczeyx.cc（实测目录/详情/播放全链路可用且最快），镜像按健康度重排，旧基准域保留兜底",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.134",
+      "tag": "v2.0.209",
       "sha256": {
-        "manifest.json": "fbf270ab6cc011438a6a875d7b4c6fef22765a6f185dc53b273aa9c74b62412b",
-        "main.js": "a031dbb41cc11d735e95ef027a44f4438e83d77ff032cd060fca105b73c11610"
+        "manifest.json": "9e35d94adc9d71d49dd272f116b4021d33f9751d4457319ed044cf312bfbc45e",
+        "main.js": "d3b7e0d10c9909af0d14d231b1c0b0caaf636c7eb142c7346a648ce295fc5ccf"
       }
     },
     {
