@@ -139,16 +139,16 @@
     },
     {
       "id": "faguo",
-      "name": "影探4k",
-      "version": "1.0.8",
-      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 多线路",
+      "name": "168影院",
+      "version": "1.0.7",
+      "description": "168影院 · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 多线路",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.222",
+      "tag": "v2.0.221",
       "sha256": {
-        "manifest.json": "23a2a51145184d5568a7c93bf3b8fcc50efe7c68d6adaf5eea1cf174dffec52c",
+        "manifest.json": "2f6bca656a2e35c8f90e34c7ab2ffe1f942821ab471fb749a6aa52c725f76c95",
         "main.js": "ab8409173a4a4623c8adfc4b0bacfee0d97adbcfcd6be4405ce4c6f8a15bbaca"
       }
     },
