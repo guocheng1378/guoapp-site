@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "168影院",
-      "version": "1.0.5",
-      "description": "168影院 · 网页型影视采集站",
+      "version": "1.0.6",
+      "description": "168影院 · 影探4K融合源 · App型JSON接口 · 网页/4K双线路级联解析 · lvdou分集解密",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.216",
+      "tag": "v2.0.220",
       "sha256": {
-        "manifest.json": "865acc02ff10a3df6741679eee05944a0ce68639f23b9e86df08486e94a6b248",
-        "main.js": "a2f97f7eefcdfc4cfe027fb10133106bdec8e5c511a4ae852da0b56d38869f87"
+        "manifest.json": "2a4768b698f257eb2a09401b722ebdd9e848b5e86a07e1b853fa4e3161ecb4ce",
+        "main.js": "ec2db65858d537576fd9685f348d101f15cc25f3c2b165915eed454eb8fa6c59"
       }
     },
     {
