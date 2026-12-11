@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "168影院",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "168影院 · 网页型影视采集站",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.213",
+      "tag": "v2.0.216",
       "sha256": {
-        "manifest.json": "dd385685c884ed0450d0429d3dc29f0f2f79019936c84b3abaaec009e806d45c",
-        "main.js": "0a7f6767ff38c7957998a942249432863d185a2bcea5b7016f96e396a9d3a97d"
+        "manifest.json": "865acc02ff10a3df6741679eee05944a0ce68639f23b9e86df08486e94a6b248",
+        "main.js": "a2f97f7eefcdfc4cfe027fb10133106bdec8e5c511a4ae852da0b56d38869f87"
       }
     },
     {
@@ -290,16 +290,16 @@
     {
       "id": "huaguo",
       "name": "花生",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "花生 · 网页型短剧采集站",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.214",
+      "tag": "v2.0.217",
       "sha256": {
-        "manifest.json": "cbadff5b8b6528010b088382c01ceeb706284d77f6e46195ad5c1fc13ff42b02",
-        "main.js": "0a7f6767ff38c7957998a942249432863d185a2bcea5b7016f96e396a9d3a97d"
+        "manifest.json": "3713ada935430d0be9e218b48884ae6c9ec84bd8f19b02710b1c7431bb356b12",
+        "main.js": "a2f97f7eefcdfc4cfe027fb10133106bdec8e5c511a4ae852da0b56d38869f87"
       }
     },
     {
@@ -485,16 +485,16 @@
     {
       "id": "wangguo",
       "name": "短剧网站",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "短剧网站 · 网页型短剧采集站",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.137",
+      "tag": "v2.0.218",
       "sha256": {
-        "manifest.json": "45da4df77b5b4642a3a8b62930ea3c4d823432183ad534a4618546b42917c4f6",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+        "manifest.json": "a6a570b199e74093d4f4e02c2bcc48d89af2d5537bd16450b96aa40ed5d46925",
+        "main.js": "b248f957360d84288e9e163711553926b90e922e6e03578f1a11fccfefa60c74"
       }
     },
     {
@@ -515,16 +515,16 @@
     {
       "id": "wuguo",
       "name": "五五",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "五五 · 网页型短剧采集站",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.138",
+      "tag": "v2.0.219",
       "sha256": {
-        "manifest.json": "28695e46f14f77e9a999fae2a928f9c3565a47d7faa6d13700d879b5eeaf686d",
-        "main.js": "b9b91baeeead1b7fd637bc664e5fa7daa7ebc2358ac16ebfac40a850d0edff2e"
+        "manifest.json": "23a6707f53682973669c30e5dfadd5910af782887dd1a9aa63fd08748628b069",
+        "main.js": "b248f957360d84288e9e163711553926b90e922e6e03578f1a11fccfefa60c74"
       }
     },
     {
