@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "影探4k",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.224",
+      "tag": "v2.0.227",
       "sha256": {
-        "manifest.json": "a1196403113abaa071f858d2d295c8d58675effd9ed001a9339e049d8200bbf0",
-        "main.js": "ad433240826b422f754b6dabd1021b365b4f2347b29996278994b12ac59aa39d"
+        "manifest.json": "7b0d7f0170e31d2221ebdd0ec8e13b02b1f8aed9bcba1ad4af737c4fd6ef2f59",
+        "main.js": "6001ce3bc47d0fbbc98f3558980b8959d90afd9bee3cbf08001836d6398233e6"
       }
     },
     {
