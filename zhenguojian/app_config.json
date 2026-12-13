@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2409,
-        "version": "0.2.161-2409",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.161-2409/zhenguojian-0.2.161%2B2409-arm64-v8a.apk",
-        "notes": "云备份双修：大备份体不再被桥接门槛误杀报「请求格式无效」（webdav 上限放宽至 65 MiB）；WebDAV 403 不再被误报成存储权限问题，直接显示真实原因并补坚果云流量线索。"
+        "build": 2410,
+        "version": "0.2.162-2410",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.162-2410/zhenguojian-0.2.162%2B2410-arm64-v8a.apk",
+        "notes": "精简开播前串行等待：详情页取流解析与门户快照/转场并行，切集存进度与转场截图移出关键路径——切集不再等进度落盘与云端回写，详情页进播放解析提前并行。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
