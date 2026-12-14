@@ -560,16 +560,16 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.0.6",
-      "description": "分类短剧 · 在线搜索 · 1.0.6 换新域名族：站方轮换至 zdqswtdh.cc，中转页新下发的 .cc 站点先登记进宿主动态白名单再放行（修复新域名族被先过滤后登记卡死）",
+      "version": "1.0.7",
+      "description": "分类短剧 · 在线搜索 · 1.0.7 换现役域名族 gcyeyjtp.cc 并切 discovered 动态域名：旧族 301 到新族时宿主按导航源发现背书自动登记放行，站方再轮换域名无需发版；中转页兜底保留，脚本侧登记改为逐个补登",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.225",
+      "tag": "v2.0.229",
       "sha256": {
-        "manifest.json": "b635c798a2cb586431852f5bdb550ea43ec8e0141af752a171d1a3d165d9c53a",
-        "main.js": "6bb374949585d324c45e3d7173b208c1ed165fdaeaa9c217cb32c793864b31b0"
+        "manifest.json": "8d4d960d362ce2b8095cacfcb56e1aff0ec0a5d6a7801e3e3d0f720f63aecbb9",
+        "main.js": "497fd4dd7f9d0f16470bd70809782ba8abe06564f34a0f6195689787d6b4a925"
       }
     },
     {
