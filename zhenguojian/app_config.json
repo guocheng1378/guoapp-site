@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2416,
-        "version": "0.2.168-2416",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.168-2416/zhenguojian-0.2.168%2B2416-arm64-v8a.apk",
-        "notes": "修复弹幕消失：弹幕标识内置推导补红果分支（250ms 超时兜底此前对红果必然失败）；解析日志带发起方。"
+        "build": 2417,
+        "version": "0.2.169-2417",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.169-2417/zhenguojian-0.2.169%2B2417-arm64-v8a.apk",
+        "notes": "切集不再弹「暂时无法播放」（点播被预载取消连坐的残余路径修复）；搜索页新增剧种分类过滤（短剧/漫剧）；红果模块搜索修复随 1.0.59 生效。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
