@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2412,
-        "version": "0.2.164-2412",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.164-2412/zhenguojian-0.2.164%2B2412-arm64-v8a.apk",
-        "notes": "起播分段诊断打点：解析/取流/首帧全程耗时记入诊断日志，定位「快了但还是慢」的剩余瓶颈。黑桃报错透传、云备份目录地址自动补全、榜单角标兜底。"
+        "build": 2413,
+        "version": "0.2.165-2413",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.165-2413/zhenguojian-0.2.165%2B2413-arm64-v8a.apk",
+        "notes": "起播提速：进详情页即后台预热解析（继续观看/第一集），点播放直接命中缓存，红果冷起播从约 7.5 秒压到毫秒级；解析请求单飞去重。诊断日志新增预热命中打点。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
