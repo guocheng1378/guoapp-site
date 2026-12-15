@@ -560,15 +560,15 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.1.2",
-      "description": "分类短剧 · 在线搜索 · 1.1.2 发现提速：探测顺序改「上次可用配置 → 索引种子域名 → 中转页实时下发 → 硬编码种子」，轮换场景 1~2 秒命中；中转页 ygdj35.com 双源镜像；候选提取放开 .cc 限制；成功配置记 lastGoodSite 落盘 30 天",
+      "version": "1.1.3",
+      "description": "分类短剧 · 在线搜索 · 1.1.3 安装修复：补声明中转页 ygdj35.com 到 hosts（1.1.2 清单漏声明致安装被拒）；发现提速与 1.1.2 一致",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.231",
+      "tag": "v2.0.232",
       "sha256": {
-        "manifest.json": "111d21a571268df1ac39aabbf1ddb91a38d58ae4a3355e32ef7458c8aa4f7f63",
+        "manifest.json": "0495e7987b6969f9a2f82b634aa11867b3419c47b34999eee7bc61f829538722",
         "main.js": "9537a25686a6a618e902bca32d0b4f46e7f252ba63f9a0fed414ba51b8419c0e"
       },
       "seedHosts": [
