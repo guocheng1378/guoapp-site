@@ -1,0 +1,61 @@
+{
+  "id": "hongguo",
+  "name": "红果",
+  "version": "1.0.61",
+  "description": "短剧 · 漫剧 · AI 剧 · 目录分页重试 · 网页分类兜底重试与 API 原始错误透传 · 目录每页聚合 5 个上游分页 · 账号短信登录（滑块拦截如实报错） · 扫码登录（确认后会话接取修复） · 云端追剧/观看历史（标题封面经 multi-detail 补全） · 待上线预约与关注主创 · 预约/详情参数对齐官方协议（剧种区分 item_type，详情带 biz_param 与 content_type 回退） · 系列多季列表接口与预约取消（op_type 对齐官方） · 演员页直达（名人接口参演作品） · 预约列表全量合并（在线+待上线各查一页；v 通道查不到待上线时自动追加 fqnovel v0 老通道兜底，仍查不到时在预约页展示各通道服务端回执摘要，便于定位） · 弹幕分桶翻页修复（同窗多桶经游标续拉合并，单次最多 4 页；防环与串窗校验，续页失败降级返回已拉桶） · 榜单扩容（新增收藏/热搜/必看/新剧/臻果 5 榜，预约榜无数据、追更榜无网页路径不接） · 弹幕修复（跨窗游标误判串窗整体抛错致弹幕消失，改停止续拉保留本窗；包装层改单窗取数对齐宿主逐段续拉契约，修一次调用聚合整集被打看门狗判「执行卡死」停用） · 榜单名次修复（包装层改透传引擎跨页全局名次，修第 2 页起名次重新从 1 数起、UI 合并多页后榜单角标 1、2 重复成片） · 最快取流通道记忆延长到 3 天（失败自动重探，看过的剧回来再切不再逐路试探） · 榜单网页兜底（引擎通道对新榜失败或为空时自动回落网页端榜单，修臻果等 5 个新榜报「未知的红果榜单」）",
+  "runtime": "js",
+  "api": 1,
+  "adult": false,
+  "browserFingerprint": true,
+  "hosts": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com",
+    "api5-normal-sinfonlineb.fqnovel.com",
+    "api5-normal-sinfonlinea.fqnovel.com",
+    "api5-normal.fqnovel.com",
+    "reading.snssdk.com",
+    "log.snssdk.com",
+    "vas-lf-x.snssdk.com"
+  ],
+  "capabilities": [
+    "catalog",
+    "detail",
+    "media",
+    "search",
+    "suggestions",
+    "recommendations",
+    "danmaku",
+    "devices",
+    "rankings",
+    "seasons",
+    "cover",
+    "metadata",
+    "catalogState",
+    "account",
+    "person"
+  ],
+  "searchCategories": [
+    {
+      "id": "series",
+      "name": "短剧"
+    },
+    {
+      "id": "comic",
+      "name": "漫剧"
+    }
+  ],
+  "aliases": [
+    "hongguoduanju.com",
+    "www.hongguoduanju.com"
+  ],
+  "baseUrl": "https://hongguoduanju.com",
+  "continuousFeed": true,
+  "config": {
+    "sharedDevice": {
+      "deviceId": "3797027467306471",
+      "installId": "3797027467310567",
+      "cdid": "755929ef-d8d1-4354-8f08-cc6d2247e271",
+      "tag": "bundled"
+    }
+  }
+}
