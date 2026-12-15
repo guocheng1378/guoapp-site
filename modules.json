@@ -560,17 +560,22 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.1.1",
-      "description": "分类短剧 · 在线搜索 · 1.1.1 换现役域名族 rjwvdocx.cc（旧族 zdqswtdh.cc 全部挂起致探测超时且无法中断）；探测改镜像轮转每候选 8s 短超时，单域挂起不再拖垮整次调用；gcyeyjtp/vgbyziuz 旧族 301 兜底保留",
+      "version": "1.1.2",
+      "description": "分类短剧 · 在线搜索 · 1.1.2 发现提速：探测顺序改「上次可用配置 → 索引种子域名 → 中转页实时下发 → 硬编码种子」，轮换场景 1~2 秒命中；中转页 ygdj35.com 双源镜像；候选提取放开 .cc 限制；成功配置记 lastGoodSite 落盘 30 天",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.230",
+      "tag": "v2.0.231",
       "sha256": {
-        "manifest.json": "93c3c3ccbaabbe936ceefbd2c5fb24cbba4980a3a0bf14eec0b8469fb02178f5",
-        "main.js": "c6a008971091fc79f22116a3d7dbf21683253b1d4395c7f53899d06c0a658100"
-      }
+        "manifest.json": "111d21a571268df1ac39aabbf1ddb91a38d58ae4a3355e32ef7458c8aa4f7f63",
+        "main.js": "9537a25686a6a618e902bca32d0b4f46e7f252ba63f9a0fed414ba51b8419c0e"
+      },
+      "seedHosts": [
+        "*.rjwvdocx.cc",
+        "*.uhgfpmjw.cc",
+        "*.ldlmkzcq.cc"
+      ]
     },
     {
       "id": "yingshigongchang",
