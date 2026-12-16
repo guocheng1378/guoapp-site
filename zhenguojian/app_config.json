@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2430,
-        "version": "0.2.182-2430",
-        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.182-2430/zhenguojian-0.2.182%2B2430-arm64-v8a.apk",
-        "notes": "跳过片头片尾增强：预设档位一键套用、拖动自动采集、全局默认区间（单剧优先）。\n弹幕屏蔽词体系：屏蔽词管理（增删即时生效）+ 独立开关 + 已屏蔽计数。\n个性化补全：画面比例默认档（含分源覆盖）、解码方式、弹幕速度、默认倍速、画质增强入口、滑动手势自定义、双击快进步长、全局默认清晰度、全局预载开关、自动连播开关、桌面角标开关（含通知权限申请）、启动默认栏目。\n质感统一：设置页卡片化分组与图标托盘、提示条统一玻璃浮条、骨架屏、空状态、转场统一、底栏点击反馈玻璃化。\n修复：换源后首页残留旧源内容、封面 403 去 Referer 兜底、角标发送失败竞态、整组隐藏提示。"
+        "build": 2431,
+        "version": "0.2.183-2431",
+        "url": "https://ghfast.top/https://github.com/guocheng1378/guoapp/releases/download/v0.2.183-2431/zhenguojian-0.2.183%2B2431-arm64-v8a.apk",
+        "notes": "懂片帝面板拉取失败现在会记诊断日志，4K 消失可查原因；设置页滚动卡顿修复（关闭白烧性能的自磨砂）。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
