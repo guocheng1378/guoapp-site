@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.46",
-      "description": "懂片帝（1.6.46 修「不跳到 4K」：线路排序纳入画质偏好，偏好档排首位，不再被 ROUTE_LIMIT=5 截断挤出候选表）",
+      "version": "1.6.47",
+      "description": "懂片帝（1.6.47 修「面板不出 4K」与「起播不走 4K」：resolveMedia 改为线路表优先，不再因 chapter.videoUrl 有直链就短路跳过 variants 与画质偏好；详情直链降为兜底）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.255",
+      "tag": "v2.0.256",
       "sha256": {
-        "manifest.json": "e6af78690e64c2e70bf168db6d6146ed8e81477280ceb4ccba73c052e7d89c49",
-        "main.js": "338e205dfbe0036d300da1d2ea2882feadeaab4537515f7b1282231a96231e5a"
+        "manifest.json": "3ceadff4224add1ce01125ec7e48320f2fe7674a0cc17dc67a603d3fa8757e9c",
+        "main.js": "c1175c8fa499c35716e5587e13105cac8334c51dcdd76feacbca0c213bad3c2f"
       }
     },
     {
