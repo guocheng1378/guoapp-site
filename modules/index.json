@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.42",
-      "description": "懂片帝（1.6.42 限流自适应：429 退避按站方「请在 N 秒后重试」提示收窄，兑票遇 429 短等一次重试，修「检测未通过·HTTP 429」；1.6.41 的起播换线重试继续生效）",
+      "version": "1.6.43",
+      "description": "懂片帝（1.6.43 修 4K 播不出来：高画质线路在 variants 里预抓 playlist，避免播放器切 4K 时裸 m3u8 抓不到而黑屏；抓不到的线直接跳过）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.251",
+      "tag": "v2.0.252",
       "sha256": {
-        "manifest.json": "0957c059861bdf08909298663679eeefd44ed77f46d65cca9f104b02247e6db1",
-        "main.js": "0be1b9a631c5b53d1a999a1688746af1be0b7fedbe1100dbb130b94262faa3bd"
+        "manifest.json": "11c5c875a0c917edc0ece1f0646a8dd1ff0b93d5258cd67f0fef8afdd7df92d3",
+        "main.js": "61ba5e26669729c28fabfc4fecd8c94c8d48ad34e10cf79a5d10340599739178"
       }
     },
     {
