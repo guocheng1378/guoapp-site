@@ -170,31 +170,16 @@
     {
       "id": "fanhao",
       "name": "番号",
-      "version": "1.0.3",
-      "description": "番号 · maccms 采集站",
+      "version": "1.0.5",
+      "description": "番号 · maccms 采集站（1.0.5 修复超时：单请求 9s 超时 + http 优先；原 https 常 12~18s 撞模块调用上限，检测必失败）",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.86",
+      "tag": "v2.0.247",
       "sha256": {
-        "manifest.json": "6a5358c645931d95f41d17c86f088de0b0e6489d1def32403e3907f65c1ee1ae",
-        "main.js": "3d73cb872945e6aa5a50a184cb52b3085d5eb252b2c7bc8cbd83a30eaa3ef5f2"
-      }
-    },
-    {
-      "id": "guipian",
-      "name": "鬼片",
-      "version": "1.0.5",
-      "description": "鬼片 · 电视剧 · 动漫 · 多线路 · 播放瞬时重试",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.156",
-      "sha256": {
-        "manifest.json": "248f5d15e04595c38642ee3ddb7965cf9ee54a6871dcbb93d0c3e77211e4194f",
-        "main.js": "41306df3a347aa12573642b13bcdf3e8221703419e457b796e8951b7b2b12427"
+        "manifest.json": "e7b2a0e4aa7b73467170571b0091dd5d7531b3646e32c4fdfd2efd7179fe1865",
+        "main.js": "c7668de61ad933895ce6c7e6e7af90819625cb8d83ae24aaf50db869628dae41"
       }
     },
     {
