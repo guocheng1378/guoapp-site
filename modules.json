@@ -545,16 +545,16 @@
     {
       "id": "yaguo",
       "name": "芽果",
-      "version": "1.0.2",
-      "description": "短剧 · 分类搜索 · 直链分集（1.0.2 修复：写死的设备号已被站方禁用，改为首次随机生成并落盘复用）",
+      "version": "1.0.3",
+      "description": "短剧 · 分类搜索 · 直链分集（1.0.3 适配站方分类接口改版 data.list[]/da_class 结构；1.0.2 起设备号改为随机生成并落盘复用，修复写死设备号被站方禁用导致的「暂未返回剧集」）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.244",
+      "tag": "v2.0.246",
       "sha256": {
-        "manifest.json": "5aa7b8878122800e5138a8a285dbf1a7d0310a8cfc7f36acc64e42c2f38d3f30",
-        "main.js": "38286c7eb39467703488f9c41facbe799f6a6795baa5150af1d14ce17014428f"
+        "manifest.json": "be55e922d9be7218cb12567b9a766c302d5df980122526e81aad3786ff8b0c3f",
+        "main.js": "d75f58c21058dde271f4afd3a52862a8de4a51cea816aed5e60c6e1ae9c08015"
       }
     },
     {
