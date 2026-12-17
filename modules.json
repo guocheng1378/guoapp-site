@@ -563,21 +563,6 @@
       ]
     },
     {
-      "id": "yingshigongchang",
-      "name": "影视工厂",
-      "version": "1.0.3",
-      "description": "影视工厂 · maccms 采集站",
-      "api": 1,
-      "adult": false,
-      "category": "video",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.100",
-      "sha256": {
-        "manifest.json": "f0fa56a7b19211fbb45b572aee1184e92fdeded3ac97dd1b7f7da1b6d48b27e5",
-        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-      }
-    },
-    {
       "id": "yunzhui",
       "name": "云追",
       "version": "1.0.1",
