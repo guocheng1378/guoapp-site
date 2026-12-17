@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.47",
-      "description": "懂片帝（1.6.47 修「面板不出 4K」与「起播不走 4K」：resolveMedia 改为线路表优先，不再因 chapter.videoUrl 有直链就短路跳过 variants 与画质偏好；详情直链降为兜底）",
+      "version": "1.6.48",
+      "description": "懂片帝（1.6.48 修 4K 永不回升：画质偏好改为只升不降，4K 票兑失败不再把偏好改写成 1080；坏线冷却表让恒定 404 的「专享4K-Y」自动让行，不再每集白撞一次并吃掉兑票失败额度；4K 偏好下起播预算 3→4 张）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.256",
+      "tag": "v2.0.257",
       "sha256": {
-        "manifest.json": "3ceadff4224add1ce01125ec7e48320f2fe7674a0cc17dc67a603d3fa8757e9c",
-        "main.js": "c1175c8fa499c35716e5587e13105cac8334c51dcdd76feacbca0c213bad3c2f"
+        "manifest.json": "8b6586883e5660b2768acb0b0c8c5b7cbe8ddbd2569668418966d3e1b7317751",
+        "main.js": "5459215752166176b16ce5327ce3a73928aa9a7981b85a38f37118e6d7c0bcc3"
       }
     },
     {
