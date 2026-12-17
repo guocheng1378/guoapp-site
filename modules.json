@@ -290,16 +290,16 @@
     {
       "id": "huaguo",
       "name": "花生",
-      "version": "1.0.5",
-      "description": "花生 · 网页型短剧采集站",
+      "version": "1.0.6",
+      "description": "花生 · 网页型短剧采集站（1.0.6 适配站方 Xcdn 人机验证：自动解 PoW 并复用 Cookie；播放页补 iframe 内 m3u8 提取）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.217",
+      "tag": "v2.0.245",
       "sha256": {
-        "manifest.json": "3713ada935430d0be9e218b48884ae6c9ec84bd8f19b02710b1c7431bb356b12",
-        "main.js": "a2f97f7eefcdfc4cfe027fb10133106bdec8e5c511a4ae852da0b56d38869f87"
+        "manifest.json": "71381a12d92e2a6a90d7db6f440f698e8191e67331b50f51bdf4eebd81e0f41b",
+        "main.js": "4086420ecd7ccdc786b3d39cb3b361ae22542d18edf0dd07ee88e56ae18598a4"
       }
     },
     {
@@ -545,16 +545,16 @@
     {
       "id": "yaguo",
       "name": "芽果",
-      "version": "1.0.1",
-      "description": "短剧 · 分类搜索 · 直链分集",
+      "version": "1.0.2",
+      "description": "短剧 · 分类搜索 · 直链分集（1.0.2 修复：写死的设备号已被站方禁用，改为首次随机生成并落盘复用）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.42",
+      "tag": "v2.0.244",
       "sha256": {
-        "manifest.json": "2d60664bd23bf066fe79739ffca2683b2de08b02f36790f88e212649a743ef4b",
-        "main.js": "10536dedd57a93f6b1484e8e3fe663c682ef38f92fc58914a50b4a730d2e3a2e"
+        "manifest.json": "5aa7b8878122800e5138a8a285dbf1a7d0310a8cfc7f36acc64e42c2f38d3f30",
+        "main.js": "38286c7eb39467703488f9c41facbe799f6a6795baa5150af1d14ce17014428f"
       }
     },
     {
