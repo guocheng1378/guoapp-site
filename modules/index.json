@@ -640,16 +640,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.63",
-      "description": "红果短剧（1.0.63 取流提速：App 取流链路加 7s 总预算，三条通道按剩余时间收窄超时，慢通道快速失败交给网页兜底；修「进播放要等好几秒」）",
+      "version": "1.0.64",
+      "description": "红果短剧（1.0.64 目录提速：上游分页聚合从固定 5 页改按时间预算自适应，首屏 2 页先出、超 4.5s 收尾，修「更新时连接超时」；1.0.63 的 App 取流 7s 总预算继续生效）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.248",
+      "tag": "v2.0.250",
       "sha256": {
-        "manifest.json": "90932fe0ee8f5fc7265d20ee810803f4d63805322ea3f70ca18516b8c985ac90",
-        "main.js": "4080ea4e7e6f14d0cee4a9b6165af96f6a8384a26720f4199cfa1928bd712c36"
+        "manifest.json": "f6a8735e91923bbc0d1b6d7fe456c529a0c5b071f406981ee212f6e3b6aec0d6",
+        "main.js": "cff925c083b070c1fa82afc03abc0d027dabd3aa9842ad3c104a7ab57bb41140"
       }
     },
     {
