@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.43",
-      "description": "懂片帝（1.6.43 修 4K 播不出来：高画质线路在 variants 里预抓 playlist，避免播放器切 4K 时裸 m3u8 抓不到而黑屏；抓不到的线直接跳过）",
+      "version": "1.6.44",
+      "description": "懂片帝（1.6.44 修「登录切集仍走三方线」：起播兑票预算 1→2 给官方线兜底机会；新增选线诊断日志 pick=… 便于定位）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.252",
+      "tag": "v2.0.253",
       "sha256": {
-        "manifest.json": "11c5c875a0c917edc0ece1f0646a8dd1ff0b93d5258cd67f0fef8afdd7df92d3",
-        "main.js": "61ba5e26669729c28fabfc4fecd8c94c8d48ad34e10cf79a5d10340599739178"
+        "manifest.json": "150c52c2551934d4fb36c5792293d78f2512b3a22f390b62fe3d23de503075e3",
+        "main.js": "4b7ea0051a1745903a334c818726efd0d93b98a7891d1a6d2b14247e2ddcb704"
       }
     },
     {
