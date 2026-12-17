@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.45",
-      "description": "懂片帝（1.6.45 4K 偏好记忆·方案B：首次起播试兑 4K，成功后固化为偏好，此后按同档排票；兑不到则退回官方 1080 优先，不每集白试）",
+      "version": "1.6.46",
+      "description": "懂片帝（1.6.46 修「不跳到 4K」：线路排序纳入画质偏好，偏好档排首位，不再被 ROUTE_LIMIT=5 截断挤出候选表）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.254",
+      "tag": "v2.0.255",
       "sha256": {
-        "manifest.json": "d9af88fdcdc99afe98d9904b017b400e3e02335b7e1ddd1aaac09ba502d76fcf",
-        "main.js": "13d0720ba2b7c6b4639a89fc261200935933d367328331312349a5b2a30b0763"
+        "manifest.json": "e6af78690e64c2e70bf168db6d6146ed8e81477280ceb4ccba73c052e7d89c49",
+        "main.js": "338e205dfbe0036d300da1d2ea2882feadeaab4537515f7b1282231a96231e5a"
       }
     },
     {
