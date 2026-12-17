@@ -711,6 +711,21 @@
         "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
         "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
       }
+    },
+    {
+      "id": "souav",
+      "name": "souav",
+      "version": "1.0.4",
+      "description": "souav · maccms 采集站（1.0.4 域名迁移：api.souavzyw.net 已 NXDOMAIN，站方 301 到 souavzy.net）",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.243",
+      "sha256": {
+        "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
     }
   ]
 }
