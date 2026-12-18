@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2437,
-        "version": "0.2.189-2437",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.189-2437/zhenguojian-0.2.189%2B2437-arm64-v8a.apk",
-        "notes": "模块站源名称跟随 manifest（同 id 模块改名后主页分组同步换名，如 168 影院→影探4k）、播放器关闭链超时修复（退出播放不再被永久堵死，修 1.raster 线程常驻高占用）"
+        "build": 2438,
+        "version": "0.2.190-2438",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.190-2438/zhenguojian-0.2.190%2B2438-arm64-v8a.apk",
+        "notes": "封面底栏优化：总集数固定贴底栏右侧（有进度不被挤离、无进度不贴左）、播放人数下架、分类退出封面；左上角站源小标/VIP/角标按序让位；追剧状态条上移不再遮挡底栏；红果弹幕表情映射补齐 84 条（共 139 条，Go/Rust 双表同步）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
