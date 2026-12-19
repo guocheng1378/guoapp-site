@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2438,
-        "version": "0.2.190-2438",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.190-2438/zhenguojian-0.2.190%2B2438-arm64-v8a.apk",
-        "notes": "封面底栏优化：总集数固定贴底栏右侧（有进度不被挤离、无进度不贴左）、播放人数下架、分类退出封面；左上角站源小标/VIP/角标按序让位；追剧状态条上移不再遮挡底栏；红果弹幕表情映射补齐 84 条（共 139 条，Go/Rust 双表同步）"
+        "build": 2447,
+        "version": "0.2.192-2447",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.192-2447/zhenguojian-0.2.192%2B2447-arm64-v8a.apk",
+        "notes": "真果鉴 0.2.192+2447\n\n- 站源管理：失效源一键归档「已失效」分组，支持批量勾选卸载与移出恢复\n- DawnUI 收口：系统「减弱动画」时自动退场动效；主题切换平滑过渡；组件复查融合；修复电视首页空态面板与选集面板两处布局溢出\n- 播放内核升级：media_kit 锁上游 main 16ea556（内存泄漏修复 + Flutter 构建适配）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
