@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2448,
-        "version": "0.2.193-2448",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.193-2448/zhenguojian-0.2.193%2B2448-arm64-v8a.apk",
-        "notes": "## 本次更新（v0.2.193+2448）\n\n- **详情页剧集不更新修复**：站点更新了新集数、列表角标也变了，但详情页刷不出新剧集——原因是「更新剧集信息」刷新动作走了旧缓存。现在手动刷新会先清缓存再强制拉一次真实数据，进详情页的首载仍然秒开不受影响。\n- **封面 409 兜底**：部分站源封面经图片代理加载被拒（409）时，自动拆出代理里藏的真实图床地址重试一次，封面恢复显示。\n- **资源设置新增「快速模式」开关**：打开后目录请求间隔 100ms、并发 5，加载明显变快；代价是更容易被站方限流，默认关闭。\n- **电视滑块焦点修复**：遥控器焦点移到进度条、倍速等滑块后不再被困住——左右键调滑块、上下键继续走焦点。\n- **DawnUI 体验**：系统开启「减弱动画」时自动退回普通动效；主题切换加平滑过渡。\n- 清理 34 条历史遗留的静态检查告警，无功能变化。"
+        "build": 2449,
+        "version": "0.2.194-2449",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.194-2449/zhenguojian-0.2.194%2B2449-arm64-v8a.apk",
+        "notes": "0.2.194+2449"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
