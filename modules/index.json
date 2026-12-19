@@ -65,16 +65,16 @@
     {
       "id": "cloudfront",
       "name": "黄果旧版",
-      "version": "1.0.25",
-      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.24 修登录解密必败：宿主已剥 PKCS7 填充，模块不再二次去填充（JS 模块化以来登录从未成功的根因）",
+      "version": "1.0.26",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断；1.0.25 恢复推广识别与多 CDN 换线（1.0.20 重写时丢失）：站点下发的推广/兜底播放列表不再照单全收——bktadminup 特征 + 段数下限 + 跨集同段三重识别，识别到换下一条线路；全线路推广时换全新访客会话重扫；播放前反查最新详情换新鲜分集地址（防盗链轮换防御）；1.0.26 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.153",
+      "tag": "v2.0.269",
       "sha256": {
-        "manifest.json": "1dff2909d79abe5fb6f9d149722611399c321ed5ea3f636d11c2b1a05ee9b6dc",
-        "main.js": "040ae1df7c7c2593f5e01bfd4b4e76d038a59b8b0f1c381d0199ed16ace64899"
+        "manifest.json": "5d4372b1bef867903f5b921118c19fd1ba6b4cedfd2bca9a5c70ee5aa3b8833b",
+        "main.js": "283ca691a73eb5ae9d9e3789a83180e07914d87786f763be94aaad617f497c19"
       }
     },
     {
@@ -185,31 +185,31 @@
     {
       "id": "hanxiaoquan",
       "name": "韩小圈",
-      "version": "1.0.4",
-      "description": "韩剧 · 韩国电影 · 综艺动漫",
+      "version": "1.0.5",
+      "description": "韩剧 · 韩国电影 · 综艺动漫 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.142",
+      "tag": "v2.0.259",
       "sha256": {
-        "manifest.json": "a6bed04c262ac828b20569953c235ff532b5f02158c9580ac7ea7a4b3c0ba024",
-        "main.js": "def9d7008f96ed8b9afe42b30588ebb0b5c17b01631bdc6333f8e5dbc7ad662a"
+        "manifest.json": "bf27ab519565b1215761e230bb28df51168f16ba66bfeaaa716a4f193ecd3058",
+        "main.js": "7dae6797cea2840212ab44b7b4587af91e496325d4d42c0fe3b7bf625c1bdfba"
       }
     },
     {
       "id": "heguo",
       "name": "河果",
-      "version": "1.0.4",
-      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试",
+      "version": "1.0.5",
+      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.155",
+      "tag": "v2.0.260",
       "sha256": {
-        "manifest.json": "c7c9e4561666be758285066d85ffedecf621e8cd409563c8653c4dd35099812a",
-        "main.js": "0875e21e1798e7244a1d2f5eeac051b16656789ef59b36ce9f98a5e107b4d56b"
+        "manifest.json": "407e4ebe8f33c37e0bf953ce13cbbdcf26aed2d7a2b244b30d95bb92cc917b8e",
+        "main.js": "2df540cacfb6ab49647a24de7d7d55b27bc9fd9688f7d68dcf7730948fcd7a4e"
       }
     },
     {
@@ -230,16 +230,16 @@
     {
       "id": "heitao",
       "name": "黑桃",
-      "version": "1.0.5",
-      "description": "分类短剧 · 在线搜索 · 播放瞬时重试 · 1.0.5 会员专享剧明确报错（站方 11-30 起对部分剧加会员墙，原报「未返回有效播放地址」误导）",
+      "version": "1.0.6",
+      "description": "分类短剧 · 在线搜索 · 播放瞬时重试 · 1.0.5 会员专享剧明确报错（站方 11-30 起对部分剧加会员墙，原报「未返回有效播放地址」误导）；1.0.6 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.207",
+      "tag": "v2.0.261",
       "sha256": {
-        "manifest.json": "7b439601d9164a20109a8b07612ff187b3953498450ba6477e0b5ceb40db2d76",
-        "main.js": "56065217dfe90285901393e58b5540e7cf88bb0abeaa81e651f45d7991e60336"
+        "manifest.json": "174db13c88d53d5718b6ae79b6a8939a9bacd58220d81665ecd08d61e08fa1da",
+        "main.js": "59d55a09ae58658a8660d69344ca8d38dbd88a6568d63ec676f0a80c13d6ef3a"
       }
     },
     {
@@ -275,16 +275,16 @@
     {
       "id": "huaguo",
       "name": "花生",
-      "version": "1.0.6",
-      "description": "花生 · 网页型短剧采集站（1.0.6 适配站方 Xcdn 人机验证：自动解 PoW 并复用 Cookie；播放页补 iframe 内 m3u8 提取）",
+      "version": "1.0.7",
+      "description": "花生 · 网页型短剧采集站（1.0.6 适配站方 Xcdn 人机验证：自动解 PoW 并复用 Cookie；播放页补 iframe 内 m3u8 提取）；1.0.7 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.245",
+      "tag": "v2.0.262",
       "sha256": {
-        "manifest.json": "71381a12d92e2a6a90d7db6f440f698e8191e67331b50f51bdf4eebd81e0f41b",
-        "main.js": "4086420ecd7ccdc786b3d39cb3b361ae22542d18edf0dd07ee88e56ae18598a4"
+        "manifest.json": "5521071a8a0b2fd19be142debc5a818a7cb8b9a77619748784258b62ed1903dc",
+        "main.js": "5592edc5070d34c0740e545ef3bcf029d63683d652e9cf808679ab36b2ef68a9"
       }
     },
     {
@@ -305,31 +305,31 @@
     {
       "id": "huangguoai",
       "name": "黄果 AI",
-      "version": "1.0.9",
-      "description": "AI 短剧 · 1.0.9 域名族轮换至 qxeylvrkf.cc（旧族 agdkczeyx.cc 502、其余三族解析失效），基准域切 analyze.qxeylvrkf.cc，实测目录/详情/搜索/榜单/播放全链路可用，旧族后缀保留兜底",
+      "version": "1.0.10",
+      "description": "AI 短剧 · 1.0.9 域名族轮换至 qxeylvrkf.cc（旧族 agdkczeyx.cc 502、其余三族解析失效），基准域切 analyze.qxeylvrkf.cc，实测目录/详情/搜索/榜单/播放全链路可用，旧族后缀保留兜底；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.226",
+      "tag": "v2.0.263",
       "sha256": {
-        "manifest.json": "7bab7e35124cc7df45edb9687b051137d314e8c7c029ece62f8cfbbdbcb4c728",
-        "main.js": "20e1d08e578cfe262a0bcf3c60df91b322b8a4741822952b12e3bcdf55ec2ccf"
+        "manifest.json": "cd7eb96748d4d7721562f400faf3fbd73cf753376f2c2e536165a63b805b0bb3",
+        "main.js": "a60380080a17a03cbda8221cb76afbbd5d74081ab5df15722aee50c8dd4ce5a7"
       }
     },
     {
       "id": "huangju",
       "name": "剧果",
-      "version": "1.0.7",
-      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」",
+      "version": "1.0.8",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」；1.0.8 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.154",
+      "tag": "v2.0.264",
       "sha256": {
-        "manifest.json": "924e524bd8573fca29d6e2a1e213047150d9afc39690fb9118d164b5967524f4",
-        "main.js": "58c826a78f64a92aa9ae0aa6133df488a12d85323add6c2b9316c50b6f77bbe9"
+        "manifest.json": "50b6e52aa75c7536aee786550ec22fe14f936e57748329acc27c3308d57aead0",
+        "main.js": "4d89dc7f13bedc2f9a4cab2bf620ba7da84a8358f1308b16840b7ec6949bd79d"
       }
     },
     {
@@ -470,16 +470,16 @@
     {
       "id": "wangguo",
       "name": "短剧网站",
-      "version": "1.0.4",
-      "description": "短剧网站 · 网页型短剧采集站",
+      "version": "1.0.5",
+      "description": "短剧网站 · 网页型短剧采集站 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.218",
+      "tag": "v2.0.265",
       "sha256": {
-        "manifest.json": "a6a570b199e74093d4f4e02c2bcc48d89af2d5537bd16450b96aa40ed5d46925",
-        "main.js": "b248f957360d84288e9e163711553926b90e922e6e03578f1a11fccfefa60c74"
+        "manifest.json": "d7a4b6b7d090b36ecf25f2f90c2b0a2b03fa1479161b40cebe0afa88fe1f62df",
+        "main.js": "2f48c0b5f53a8bb12f98d9f67c866a207bb3427ad9bf04a546122187a431b00f"
       }
     },
     {
@@ -500,16 +500,16 @@
     {
       "id": "wuguo",
       "name": "五五",
-      "version": "1.0.4",
-      "description": "五五 · 网页型短剧采集站",
+      "version": "1.0.5",
+      "description": "五五 · 网页型短剧采集站 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.219",
+      "tag": "v2.0.266",
       "sha256": {
-        "manifest.json": "23a6707f53682973669c30e5dfadd5910af782887dd1a9aa63fd08748628b069",
-        "main.js": "b248f957360d84288e9e163711553926b90e922e6e03578f1a11fccfefa60c74"
+        "manifest.json": "9ce4661be55aef0014cd63e890fb680bab6b627d7d4a1d4c82d689800c138bc3",
+        "main.js": "2f48c0b5f53a8bb12f98d9f67c866a207bb3427ad9bf04a546122187a431b00f"
       }
     },
     {
@@ -545,16 +545,16 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.1.3",
-      "description": "分类短剧 · 在线搜索 · 1.1.3 安装修复：补声明中转页 ygdj35.com 到 hosts（1.1.2 清单漏声明致安装被拒）；发现提速与 1.1.2 一致",
+      "version": "1.1.4",
+      "description": "分类短剧 · 1.1.3 安装修复：1.1.2 清单漏声明中转页 ygdj35.com 到 hosts（dynamicHosts.sources 校验拒绝安装），补齐声明；发现提速逻辑与 1.1.2 一致；1.1.4 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.232",
+      "tag": "v2.0.268",
       "sha256": {
-        "manifest.json": "0495e7987b6969f9a2f82b634aa11867b3419c47b34999eee7bc61f829538722",
-        "main.js": "9537a25686a6a618e902bca32d0b4f46e7f252ba63f9a0fed414ba51b8419c0e"
+        "manifest.json": "935563a48b2e2e42e7c0b4df22f66e02fe228c1110352b686834657f461b48f5",
+        "main.js": "d0bc2db3a6c127009076dca6f03b4fbdd123647c12e66f54b404af119b6de532"
       },
       "seedHosts": [
         "*.rjwvdocx.cc",
@@ -625,16 +625,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.48",
-      "description": "懂片帝（1.6.48 修 4K 永不回升：画质偏好改为只升不降，4K 票兑失败不再把偏好改写成 1080；坏线冷却表让恒定 404 的「专享4K-Y」自动让行，不再每集白撞一次并吃掉兑票失败额度；4K 偏好下起播预算 3→4 张）",
+      "version": "1.6.49",
+      "description": "懂片帝（1.6.48 修 4K 永不回升：画质偏好改为只升不降，4K 票兑失败不再把偏好改写成 1080；坏线冷却表让恒定 404 的「专享4K-Y」自动让行，不再每集白撞一次并吃掉兑票失败额度；4K 偏好下起播预算 3→4 张）；1.6.49 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.257",
+      "tag": "v2.0.267",
       "sha256": {
-        "manifest.json": "8b6586883e5660b2768acb0b0c8c5b7cbe8ddbd2569668418966d3e1b7317751",
-        "main.js": "5459215752166176b16ce5327ce3a73928aa9a7981b85a38f37118e6d7c0bcc3"
+        "manifest.json": "5f8eef2e1ce6c23e23ba1da0c802a83b24d36b890baa0b67007be9f2a04b412f",
+        "main.js": "9948da6c076a51a034a6c9f8318bd5cd55a33160c9bd35d37d7e28015581fd1a"
       }
     },
     {
@@ -655,16 +655,16 @@
     {
       "id": "chaoliu",
       "name": "潮流AV",
-      "version": "1.0.9",
-      "description": "分类视频 · 在线搜索 · 1080P/720P",
+      "version": "1.0.10",
+      "description": "分类视频 · 在线搜索 · 1080P/720P；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.58",
+      "tag": "v2.0.270",
       "sha256": {
-        "manifest.json": "c515430b6c0dd8adb80b275d86f78b4cf8f3b0a98d5fad3b887726e95bd810b1",
-        "main.js": "5170db1d7c33875dd9db0239645111b6c17ed8e3b69ac1b4a150dea1e7e75d79"
+        "manifest.json": "4298ee74ffb4babcb4af480233437fdd01e266565695450738ad6eb176e98d0a",
+        "main.js": "43a1ff3a14960508d60ff1010e337371a963288c05e25c5f447bb7b6e8267ff2"
       }
     },
     {
