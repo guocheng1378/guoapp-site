@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "影探4k",
-      "version": "1.0.12",
-      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路",
+      "version": "1.0.13",
+      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.13 上层取消短路不再误报；全线路失败文案带原因）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.228",
+      "tag": "v2.0.274",
       "sha256": {
-        "manifest.json": "fc8d1fd129a6203639d89cf5353090e2a5aeffd110925efc85bf8a4dbc5e680a",
-        "main.js": "eab1f3ceb57bb3c82494bce047086258b29f146f9a24b30f48f4d12eea9250c4"
+        "manifest.json": "22f7c4655e2975c8afef2b6c5a0b91ba4c888cc31799929a6680f7a4bf100eb7",
+        "main.js": "338925be1d15d041fae105d5c044fcc9a1d4be2ac74d247410538dd01f866248"
       }
     },
     {
@@ -290,16 +290,16 @@
     {
       "id": "huangguo-video",
       "name": "黄果视频",
-      "version": "1.0.6",
-      "description": "视频剧集 · 1.0.6 基准域切 huangguoai.world（fit 域现 301 至 world，少一跳重定向），fit 保留镜像兜底并补进清单声明",
+      "version": "1.0.7",
+      "description": "视频剧集 · 1.0.7 空地址修复：detail 无直链且分集页无 data-hls 时按剧集 ID 重取详情，仍空则明确报错（原报笼统的「模块未返回播放地址」）",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.208",
+      "tag": "v2.0.273",
       "sha256": {
-        "manifest.json": "d08d729f2b96549a25e9a977b67ea9060f0fc2ba7c2b854cbf9d10c09099d31d",
-        "main.js": "d0d1f4e1c4461bc447cc0dc121f863ee543c8b3c36cb6ad2d5b13cdc6175a519"
+        "manifest.json": "4f2a7190fbc1d93dc42bd4d4de3fa0952e296fbb0a5ea670c509102c734e7d7e",
+        "main.js": "22c37f5b983e632ded517a637753779a863dbb0d858d8467d0162f5de21d431b"
       }
     },
     {
@@ -625,31 +625,31 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.49",
-      "description": "懂片帝（1.6.48 修 4K 永不回升：画质偏好改为只升不降，4K 票兑失败不再把偏好改写成 1080；坏线冷却表让恒定 404 的「专享4K-Y」自动让行，不再每集白撞一次并吃掉兑票失败额度；4K 偏好下起播预算 3→4 张）；1.6.49 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "version": "1.6.50",
+      "description": "懂片帝（1.6.50 4K 分段 403 冷却：高画质线起播前探测首段，分段 403 记 30 分钟冷却并自动换线，不再每集都交付必黑屏的「专享4K-Y」；1.6.49 取流取消不再误报继续生效）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.267",
+      "tag": "v2.0.272",
       "sha256": {
-        "manifest.json": "5f8eef2e1ce6c23e23ba1da0c802a83b24d36b890baa0b67007be9f2a04b412f",
-        "main.js": "9948da6c076a51a034a6c9f8318bd5cd55a33160c9bd35d37d7e28015581fd1a"
+        "manifest.json": "3fe2f4254d186a6dc43085c025dd5e1513398faa9a1b66e2d2be3040bbc23fcc",
+        "main.js": "7f7625480f83efe43e9555c9bebaed224ec7e4c731726ad8ee6d393c824f748a"
       }
     },
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.65",
-      "description": "红果短剧（1.0.65 取流取消不再误报：上层取消 context（预加载被暂停/切集抢占）时不再当成「红果 App 取流失败」逐通道重试，立即上抛「取流已取消（上层取消，非站点故障）」；1.0.64 目录提速与 7s 取流预算继续生效）",
+      "version": "1.0.66",
+      "description": "红果短剧（1.0.66 详情封面修复：series_cover 的带签名 novel-pic HEIC 统一重写为 p3-novel.byteimg.com 的 shrink JPEG，详情页封面不再空白；1.0.65 取流取消不再误报继续生效）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.258",
+      "tag": "v2.0.271",
       "sha256": {
-        "manifest.json": "e26bf15b44b94af57e9facea886c6116550d2194cf830edcdb870e5243ed108c",
-        "main.js": "f50b4ca0760042992037fd5995b890d67b7235edd6e6ae9bb95a0908e8021c4d"
+        "manifest.json": "7fe732b6cca7cbf77ce93810d7d59d83134b851f057bd481b81ef21862ac18fe",
+        "main.js": "5583758d9a1a6fb8fdd210bcc4dd8321ef1b2ff22b372a4f753f1fb1dce785c2"
       }
     },
     {
