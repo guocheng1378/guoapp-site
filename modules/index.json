@@ -640,16 +640,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.64",
-      "description": "红果短剧（1.0.64 目录提速：上游分页聚合从固定 5 页改按时间预算自适应，首屏 2 页先出、超 4.5s 收尾，修「更新时连接超时」；1.0.63 的 App 取流 7s 总预算继续生效）",
+      "version": "1.0.65",
+      "description": "红果短剧（1.0.65 取流取消不再误报：上层取消 context（预加载被暂停/切集抢占）时不再当成「红果 App 取流失败」逐通道重试，立即上抛「取流已取消（上层取消，非站点故障）」；1.0.64 目录提速与 7s 取流预算继续生效）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.250",
+      "tag": "v2.0.258",
       "sha256": {
-        "manifest.json": "f6a8735e91923bbc0d1b6d7fe456c529a0c5b071f406981ee212f6e3b6aec0d6",
-        "main.js": "cff925c083b070c1fa82afc03abc0d027dabd3aa9842ad3c104a7ab57bb41140"
+        "manifest.json": "e26bf15b44b94af57e9facea886c6116550d2194cf830edcdb870e5243ed108c",
+        "main.js": "f50b4ca0760042992037fd5995b890d67b7235edd6e6ae9bb95a0908e8021c4d"
       }
     },
     {
