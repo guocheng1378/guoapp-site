@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "影探4k",
-      "version": "1.0.13",
-      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.13 上层取消短路不再误报；全线路失败文案带原因）",
+      "version": "1.0.14",
+      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.14 线路表缓存过期时自动重取详情刷新后再换线，修「该集全部线路取流失败」连续报错）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.274",
+      "tag": "v2.0.275",
       "sha256": {
-        "manifest.json": "22f7c4655e2975c8afef2b6c5a0b91ba4c888cc31799929a6680f7a4bf100eb7",
-        "main.js": "338925be1d15d041fae105d5c044fcc9a1d4be2ac74d247410538dd01f866248"
+        "manifest.json": "c9e46924b1667ac5f240c8a8b2f50a76414cf343b302a41d28bff90791ca5a33",
+        "main.js": "b36a3e30d7894f7c56f149592ffb6bd09366f471bdf5d2e1fd19ec3c0b854dfc"
       }
     },
     {
