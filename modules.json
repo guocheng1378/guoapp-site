@@ -155,16 +155,16 @@
   {
    "id": "fanguo",
    "name": "饭果",
-   "version": "1.0.1",
-   "description": "短剧 · 分类搜索 · 直链分集",
+   "version": "1.0.2",
+   "description": "饭果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：站点搜索接口 offset 是死参数，改为关键词轮转翻页，分类从 7 个扩到 22 个；目录从 20 部提升到 229 部）",
    "api": 1,
    "adult": false,
    "category": "shortDrama",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.11",
+   "tag": "v2.0.280",
    "sha256": {
-    "manifest.json": "6071eff099c93ce5c487974bfb71ae84e137b48c5756e18814f2471a1104f75c",
-    "main.js": "ad5fd3c907fe0f24555fdf961bfb83f2224d5b25af4895fe5e9298fc4b3dd646"
+    "manifest.json": "bf11d2d08f605edc5f8bde2fbca17435e9af4b7084ac3f0bfc137f1aae830a48",
+    "main.js": "a6c864ec34a84ebda96529c45c2ba8258e17338472e8ae978b8a43bbe34a2031"
    }
   },
   {
@@ -380,16 +380,16 @@
   {
    "id": "maoguo",
    "name": "猫果",
-   "version": "1.0.1",
-   "description": "短剧 · 分类搜索 · 直链分集",
+   "version": "1.0.2",
+   "description": "猫果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：改用站点 next_id 游标链翻页，旧实现把页码当游标且首页写死 hasMore:false，只能拉到 73 部；现可连翻 30+ 页）",
    "api": 1,
    "adult": false,
    "category": "shortDrama",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.29",
+   "tag": "v2.0.281",
    "sha256": {
-    "manifest.json": "ddbabe6645eb2a165461e2202323a643e8ef8ff8a18c3e8f3d79297f4ffa51e1",
-    "main.js": "05180732ceadf3872e52de0c3018a8b2d342081a630c4b1ad4fa25982a5e4bfe"
+    "manifest.json": "363053c04c25f4ea92dc6f93e329f6f6393122c41a564ca5e31a8541cc12596b",
+    "main.js": "ca96d05c4e72f7575ef0c9e8525ccafcebe9c43f8c5a2532252d183b92d15587"
    }
   },
   {
@@ -515,16 +515,16 @@
   {
    "id": "xingguo",
    "name": "星果",
-   "version": "1.0.1",
-   "description": "短剧 · 分类搜索 · 直链分集",
+   "version": "1.0.2",
+   "description": "星果 · 短剧 · 分类搜索（1.0.2 修目录翻页：旧实现用「本页是否满 10 条」判断 hasMore，而该站每页常只回 7~9 条，第 1 页就被判成没有更多，只能拿到 30 部、拿不全 totalCount=44；现改为按 data.page.totalCount 推算，缺失时退回「本页非空」保守继续）",
    "api": 1,
    "adult": false,
    "category": "shortDrama",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.41",
+   "tag": "v2.0.282",
    "sha256": {
-    "manifest.json": "c37646c3ae255512394097c40a7af450244fded44cb3f36fc19add82c83ec889",
-    "main.js": "4970f05e87456cedf17467c77eb25655d970ddff29f41f3b3050f4858f976497"
+    "manifest.json": "5d382b061536bf8e676c69bc7b957e5a493d6f1ac3d9ae296620bae15ed0963c",
+    "main.js": "7783b16e2d4971e0a796cab1a68a18916edacf6e825a47fbfd5987e704536c44"
    }
   },
   {
