@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2450,
-        "version": "0.2.195-2450",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.195-2450/zhenguojian-0.2.195%2B2450-arm64-v8a.apk",
-        "notes": "0.2.195+2450（仅后端修复，无 UI 改动）\n\n- 修复切后台发烫掉电：HLS 分片预读在会话取消后空转打满 CPU（05f67ea）\n- 预载取消不再记成取流失败、不占重试名额（3445cf3）\n- 指纹通道失败文案不再写死「黄果」（2d4f814）"
+        "build": 2451,
+        "version": "0.2.196-2451",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.196-2451/zhenguojian-0.2.196%2B2451-arm64-v8a.apk",
+        "notes": "## 更新内容\n\n- **修复慢 CDN 拖死起播**：模块现在可以为网页媒体准备阶段传入超时时长（timeoutMs），慢速 CDN 不再把起播卡死，超时后按失败快速处理。\n- **弹幕诊断增强**：弹幕 episodeId 改写前后都会记录到诊断日志，便于排查弹幕不匹配类问题。\n\n## 安装包\n\n| 文件 | 适用 |\n| --- | --- |\n| zhenguojian-0.2.196+2451-arm64-v8a.apk | 绝大多数现代手机 |\n| zhenguojian-0.2.196+2451-armeabi-v7a.apk | 较老设备 |\n| zhenguojian-0.2.196+2451-x86_64.apk | 模拟器 / x86 设备 |\n\n校验文件：SHA256SUMS.txt"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
