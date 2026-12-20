@@ -500,16 +500,16 @@
     {
       "id": "wuguo",
       "name": "五五",
-      "version": "1.0.7",
-      "description": "五五 · 网页型短剧采集站；1.0.7 修复「连接被站点重置」：站点 4 条 A 记录实测只有 1 条可用（其余 TCP 通但 TLS 被 reset），走系统 DNS 有约 75% 概率落到坏 IP。原 fetchWithRetry 的瞬时判定用 Number(status)===0，而传输层错误 status 是 undefined（NaN），被误判为不可重试直接抛出。现在把无 status 的传输层错误也归为瞬时错误，重试从 3 次提到 5 次、间隔压短；另含 FlexCDN fl_ua_p 浏览器校验的纯算术求解（1.0.6），目录/详情/播放页统一走该通道",
+      "version": "1.0.8",
+      "description": "五五 · 网页型短剧采集站；1.0.8 修复目录剧少：原目录入口是站点首页（仅 32 部且无翻页链接），改走「短剧」分类页（type id 1，分页格式 /index.php/vod/type/id/1/page/{page}.html，实测 2653 页、约 6.3 万部）；另修 pagepath 空分类翻页不前进的通用缺陷，空分类分页 404 时优雅结束不报错。1.0.7 修复「连接被站点重置」：站点 4 条 A 记录实测只有 1 条可用（其余 TCP 通但 TLS 被 reset），走系统 DNS 有约 75% 概率落到坏 IP。原 fetchWithRetry 的瞬时判定用 Number(status)===0，而传输层错误 status 是 undefined（NaN），被误判为不可重试直接抛出。现在把无 status 的传输层错误也归为瞬时错误，重试从 3 次提到 5 次、间隔压短；另含 FlexCDN fl_ua_p 浏览器校验的纯算术求解（1.0.6），目录/详情/播放页统一走该通道",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.277",
+      "tag": "v2.0.278",
       "sha256": {
-        "manifest.json": "cc4d4b72572dd4778a8e939bc28b8fc4528e5c13b3336269bec5fd5a98be741e",
-        "main.js": "2abacca57a2ef977d6774200a6565b1244b824771172d5ab379fdc548d18dc7a"
+        "manifest.json": "c55ee37ecf04da0cafc03545eb81fcdf9eca270e87ce95d879f3a75d78bb0540",
+        "main.js": "a1f3c052df0f64621a6a3ef7dfa7d060efb36ff0605d88c7349a8b5c3b6f7852"
       }
     },
     {
