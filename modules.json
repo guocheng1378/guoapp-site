@@ -65,16 +65,16 @@
     {
       "id": "cloudfront",
       "name": "黄果旧版",
-      "version": "1.0.26",
+      "version": "1.0.27",
       "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断；1.0.25 恢复推广识别与多 CDN 换线（1.0.20 重写时丢失）：站点下发的推广/兜底播放列表不再照单全收——bktadminup 特征 + 段数下限 + 跨集同段三重识别，识别到换下一条线路；全线路推广时换全新访客会话重扫；播放前反查最新详情换新鲜分集地址（防盗链轮换防御）；1.0.26 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
       "api": 1,
       "adult": true,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.269",
+      "tag": "v2.0.276",
       "sha256": {
-        "manifest.json": "5d4372b1bef867903f5b921118c19fd1ba6b4cedfd2bca9a5c70ee5aa3b8833b",
-        "main.js": "283ca691a73eb5ae9d9e3789a83180e07914d87786f763be94aaad617f497c19"
+        "manifest.json": "d1e467f1027b2031219676f59e958aeebaae3a403129e0f2b8047ad7f4e4227b",
+        "main.js": "0ded4f92cd0cbb729d693c4d96cc5865b53211debb794ab4e03c76256934b81d"
       }
     },
     {
