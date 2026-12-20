@@ -230,16 +230,16 @@
   {
    "id": "heitao",
    "name": "黑桃",
-   "version": "1.0.6",
-   "description": "分类短剧 · 在线搜索 · 播放瞬时重试 · 1.0.5 会员专享剧明确报错（站方 11-30 起对部分剧加会员墙，原报「未返回有效播放地址」误导）；1.0.6 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+   "version": "1.0.7",
+   "description": "分类短剧 · 在线搜索 · 免费专区入口（站方 12 月起把主目录大部分剧设成会员专享，全部免费的剧收进独立分区 /vod/free，1.0.7 把它作为首个分类暴露，可直接翻页浏览 725 部；卡片与详情按站点 pw-badge-free 角标下发 vip，用户点开前就能区分免费与会员／试看；会员报错文案带上集数——仅第 1 集试看的剧不会再被说成整部废掉；详情剧名不再被标题里的「免费」角标污染）",
    "api": 1,
    "adult": true,
    "category": "shortDrama",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.261",
+   "tag": "v2.0.283",
    "sha256": {
-    "manifest.json": "174db13c88d53d5718b6ae79b6a8939a9bacd58220d81665ecd08d61e08fa1da",
-    "main.js": "59d55a09ae58658a8660d69344ca8d38dbd88a6568d63ec676f0a80c13d6ef3a"
+    "manifest.json": "8b7aca4b7d01b00235007de7f3f966836d2dda7d4fbbff5e529d82a20439325e",
+    "main.js": "e125c9fd329a93ee3670bcbb0985025566929769959f2a5d45c72de80b0c99bc"
    }
   },
   {
