@@ -500,16 +500,16 @@
     {
       "id": "wuguo",
       "name": "五五",
-      "version": "1.0.5",
-      "description": "五五 · 网页型短剧采集站 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "version": "1.0.7",
+      "description": "五五 · 网页型短剧采集站；1.0.7 修复「连接被站点重置」：站点 4 条 A 记录实测只有 1 条可用（其余 TCP 通但 TLS 被 reset），走系统 DNS 有约 75% 概率落到坏 IP。原 fetchWithRetry 的瞬时判定用 Number(status)===0，而传输层错误 status 是 undefined（NaN），被误判为不可重试直接抛出。现在把无 status 的传输层错误也归为瞬时错误，重试从 3 次提到 5 次、间隔压短；另含 FlexCDN fl_ua_p 浏览器校验的纯算术求解（1.0.6），目录/详情/播放页统一走该通道",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.266",
+      "tag": "v2.0.277",
       "sha256": {
-        "manifest.json": "9ce4661be55aef0014cd63e890fb680bab6b627d7d4a1d4c82d689800c138bc3",
-        "main.js": "2f48c0b5f53a8bb12f98d9f67c866a207bb3427ad9bf04a546122187a431b00f"
+        "manifest.json": "cc4d4b72572dd4778a8e939bc28b8fc4528e5c13b3336269bec5fd5a98be741e",
+        "main.js": "2abacca57a2ef977d6774200a6565b1244b824771172d5ab379fdc548d18dc7a"
       }
     },
     {
