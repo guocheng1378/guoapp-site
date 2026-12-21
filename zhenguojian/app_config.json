@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2458,
-        "version": "0.2.203-2458",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.203-2458/0.2.203-2458-arm64-v8a.apk",
-        "notes": "## 0.2.203+2458 更新内容\n\n- 听歌：多音源并发竞速，取歌更快；音质 12 档可选\n- 直播 EPG：台名识别补「中央N套」系列写法（中央一套~中央十七套、中央五套加）\n- 稳定性：修复主页音乐快捷条 build 期重建报错等 3 处问题\n\n## 安装包适用表\n\n| 文件 | 适用设备 |\n|---|---|\n| 0.2.203-2458-arm64-v8a.apk | 近年主流手机（64 位 ARM） |\n| 0.2.203-2458-armeabi-v7a.apk | 较老手机（32 位 ARM） |\n| 0.2.203-2458-x86_64.apk | 模拟器 / x86 设备 |\n\n校验：见 SHA256SUMS.txt（sha256sum -c SHA256SUMS.txt）"
+        "build": 2459,
+        "version": "0.2.204-2459",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.204-2459/0.2.204-2459-arm64-v8a.apk",
+        "notes": "## 真果鉴 v0.2.204-2459\n\n### 新特性\n- **系统媒体通知上线**：听歌时通知栏与锁屏出现系统样式的播放卡片——封面、歌名、播放/暂停、上一首/下一首，耳机按键同样可控；走系统前台服务后，后台播放更稳。\n- **去除顶部音乐快捷条**：播放时主页顶部不再压一条横条，进听歌页仍走长按分类入口（或主页顶栏音乐岛）。\n\n### 稳定性\n- 修复音源切换测试适配与编译问题；全量测试 1237 例通过。\n\n### 安装包\n| 文件 | 适用设备 |\n| --- | --- |\n| 0.2.204-2459-arm64-v8a.apk | 近 8 年主流手机（推荐） |\n| 0.2.204-2459-armeabi-v7a.apk | 32 位老手机 |\n| 0.2.204-2459-x86_64.apk | 模拟器 / 平板 |\n\n安装前可用 SHA256SUMS.txt 校验文件完整性。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
