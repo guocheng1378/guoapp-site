@@ -702,16 +702,16 @@
   {
    "id": "livetv-pub",
    "name": "直播聚合",
-   "version": "2.1.0",
-   "description": "电视直播聚合（2026-12-21 全量重测重建）。默认源 best-fan/iptv-sources：实测 243/385 可用（63%），央视 CCTV1~17 全通、卫视 34 个全通；备选 vbskycn（204/329，强项地方台 175 个）与 Guovin 兜底。已下架实测可用率 0~2% 的 ChinaIPTV / iptv-org / YueChan；统一走 jsDelivr（raw.githubusercontent 实测超时 35s）。运营商专线源（电信/联通/移动）实测全部 0%——它们是内网组播与专网地址，只有对应省份运营商的宽带用户可达，公网不可播，故不内置。同频道多线路按「https 优先、带 key/token 次之、裸 IP 最后」择优保留 6 条。",
+   "version": "2.2.0",
+   "description": "电视直播聚合（2026-12-22 更新）。默认源 best-fan/iptv-sources（实测 243/385=63%，央视 CCTV1~17 全通、卫视 34 全通）；备选 vbskycn（204/329=62%，地方台 175）与新增 akiralereal 海外直播（34/41=83%）；Guovin 作兜底。统一走 jsDelivr（raw.githubusercontent 实测超时 35s）。同频道多线路按 https 优先、带 key/token 次之、裸 IP 最后，择优保留 6 条。纯音频的电台/电视伴音请用独立的「电台广播」模块（radiopub）。",
    "api": 2,
    "adult": false,
    "category": "live",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.297",
+   "tag": "v2.0.298",
    "sha256": {
-    "manifest.json": "19ec63500c943805fff61ebf4935485da02d355fc2975b88dc009e3602f120d9",
-    "main.js": "f7e0525600ee5cc88c0bb332ee4da39b91c61b1964b0eafa0c15057a84838ffd"
+    "manifest.json": "4342ead76b3b7016a8c324dca556e35a8c5441e368c6824afcb2ea2f039e6ddb",
+    "main.js": "d5979f80e21d7a2e66cd41e9590dd6d0a70f37f8d38e765b0e51db051889f570"
    },
    "capabilities": [
     "live"
@@ -788,6 +788,132 @@
    "capabilities": [
     "music"
    ]
+  },
+  {
+   "id": "radiopub",
+   "name": "电台广播",
+   "version": "1.0.0",
+   "description": "电台广播聚合（非 IPTV）：中文电台（fanmingming 301 台，实测综合广播 61% / 音乐广播 56% 可用）+ 电视伴音（CCTV 与卫视伴音 59 台，实测 100% 可用）+ 国际电台（deroverda 470 台，抽测 85% 可用）。纯音频 HLS 流，与电视直播模块 livetv-pub 分开——那边会剔除纯音频流。统一走 jsDelivr 镜像（gh-proxy 兜底）。",
+   "api": 2,
+   "adult": false,
+   "category": "live",
+   "capabilities": [
+    "live"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.299",
+   "sha256": {
+    "manifest.json": "482653964615b3b818e8aabe43d89fd3cb9bf218a56403afc587fc3e4eef2239",
+    "main.js": "48d7ad8c52d2d21e3bed318f21da5dca0c345564fbf2fa9848b1039b6a5f9fd7"
+   }
+  },
+  {
+   "id": "lx-doubao",
+   "name": "豆包聚合音源",
+   "version": "11.11.0",
+   "description": "豆包定制聚合音源 v11.11 接口满编版。五平台（网易/QQ/酷我/酷狗/咪咕），酷我 128k 五路兜底、多链路自动回退；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.300",
+   "sha256": {
+    "manifest.json": "042597cc304c5b079db936bcdfb2942282ef67e3cadb2ac4f9be2f18864bfc3a",
+    "main.js": "bf7123e9ae65bce8a84bd88ed047fa8c28faf23bcb67c6e8b09c21860fd24478"
+   }
+  },
+  {
+   "id": "lx-xinghai",
+   "name": "星海音乐源",
+   "version": "3.2.23",
+   "description": "星海音乐源 v3.2.23。六平台（网易/QQ/酷狗/酷我/咪咕/汽水），全平台支持 24bit FLAC；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.301",
+   "sha256": {
+    "manifest.json": "7d4be2c508f6e811695be38ae0c830dcd6af70abbf4c029f49d730d756166f27",
+    "main.js": "35f886fe9dc792b4a1b081767699d18286aa77f9dd96ddf70ba7e54e00bac211"
+   }
+  },
+  {
+   "id": "lx-xinglan",
+   "name": "星澜聚合音源",
+   "version": "4.0.2",
+   "description": "星澜聚合音源（StellarWave）v4.0.2，与墨澜融合版：落月 QQ 主线路 + 云记/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.302",
+   "sha256": {
+    "manifest.json": "0a789d141324d0f4ef6bb6006002b1c1b114c25efbae7d1cd47f002f4ebc3188",
+    "main.js": "f60058575a9d0aab675a69dd4cdd5426c6e30dc771131d6681454a5ac61316c5"
+   }
+  },
+  {
+   "id": "lx-jiexiang",
+   "name": "杰翔聚合音源",
+   "version": "2.4.8",
+   "description": "杰翔聚合音源 2.4.8。全平台支持 flac，wy/qq/kg 支持母带；kw 仅保留官方后端（最高 320k mp3）；kw/wy 直链自动 https 并带后端熔断。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.303",
+   "sha256": {
+    "manifest.json": "37242540a52aa63354f58733b5597e0b4875940a06dc01b54ca6bdcee6fdd758",
+    "main.js": "2230f658fe55fe2dada996151707531927b3264f5bd79800ff7107ced68bd45e"
+   }
+  },
+  {
+   "id": "lx-qdy",
+   "name": "全豆要聚合音源",
+   "version": "9.7.0",
+   "description": "全豆要聚合音源 9.7。聚合星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.304",
+   "sha256": {
+    "manifest.json": "5534581116763c39c8e24dc9b1483e998fec7095934bf87c9d764c233b5ca6ac",
+    "main.js": "e6afeda64d9457929a526cfac610afc93fce105a099dd8cb94ae9fa62067839b"
+   }
+  },
+  {
+   "id": "lx-fish",
+   "name": "fish音乐源",
+   "version": "1.10.0",
+   "description": "fish_music 1.10.0。五平台（酷我/网易/酷狗/QQ/咪咕）聚合；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.305",
+   "sha256": {
+    "manifest.json": "d88a52e443e38955267d261c0ba4ae037729f6d9e6e0ad99a2a136fafd77b7a7",
+    "main.js": "a19025edb15385328518fe16f7471a6820592cb019be10a7bcb3088657777c6c"
+   }
   }
  ]
 }
