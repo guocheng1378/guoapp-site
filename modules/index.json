@@ -702,16 +702,16 @@
     {
       "id": "livetv-pub",
       "name": "直播聚合",
-      "version": "2.0.0",
-      "description": "电视直播聚合（2026-12-21 全量重测后重建）。当前上游：vbskycn 综合（实测 204/329 可用，央视 14 台、卫视 20 台、地方 175 台）+ Guovin 测速兜底。此前依赖的 ChinaIPTV、iptv-org、YueChan 实测可用率已跌到 0~2%，全部下架；统一改走 jsDelivr，不再用 raw.githubusercontent（实测超时 35s）。按分组归一（央视/卫视/地方/影视/纪录/体育/少儿/音乐/新闻/教育），自动去重、剔除购物、点播伪直播、纯音频流与上游时间戳元数据行。",
+      "version": "2.1.0",
+      "description": "电视直播聚合（2026-12-21 全量重测重建）。默认源 best-fan/iptv-sources：实测 243/385 可用（63%），央视 CCTV1~17 全通、卫视 34 个全通；备选 vbskycn（204/329，强项地方台 175 个）与 Guovin 兜底。已下架实测可用率 0~2% 的 ChinaIPTV / iptv-org / YueChan；统一走 jsDelivr（raw.githubusercontent 实测超时 35s）。运营商专线源（电信/联通/移动）实测全部 0%——它们是内网组播与专网地址，只有对应省份运营商的宽带用户可达，公网不可播，故不内置。同频道多线路按「https 优先、带 key/token 次之、裸 IP 最后」择优保留 6 条。",
       "api": 2,
       "adult": false,
       "category": "live",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.296",
+      "tag": "v2.0.297",
       "sha256": {
-        "manifest.json": "36c8b3e7396e4eaab71a63cbb8aa0725ec29c47cc034dd4134aa37aed7a8ed4c",
-        "main.js": "d6471402ad3ae17234b2e7a8d3a0809897a1b541e3e2113ff6d744e780cd0462"
+        "manifest.json": "19ec63500c943805fff61ebf4935485da02d355fc2975b88dc009e3602f120d9",
+        "main.js": "f7e0525600ee5cc88c0bb332ee4da39b91c61b1964b0eafa0c15057a84838ffd"
       }
     },
     {
