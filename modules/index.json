@@ -1,778 +1,778 @@
 {
- "_说明": "站源模块索引（在线模块商店数据源）。modules 数组每项描述一个可在线安装的模块：id=模块标识（小写字母/数字/连字符，须与模块内 manifest.json 的 id 一致）；name=显示名；version=模块版本（三段式）；description=一句话说明；api=模块接口版本（当前必须为 1）；category=内容分类（必填，shortDrama=短剧 / video=视频 / adult=限制级，决定商店与站源菜单的分组）；adult=是否限制级（必填，模块页与商店会标注；黄果系等受限源为 true，分类仍是 shortDrama/video）；repo=模块文件所在仓库（拥有者/仓库名）；tag=发布标签（必须形如 v1.0.0）；sha256=两个文件的校验和（manifest.json 与 main.js 各 64 位小写十六进制）。内置模块（影视工厂等采集站）不在此列出——它们随安装包内置、版本更高时自动升级，商店里的内置条目由本地清单合并。发布新模块：把 manifest.json 与 main.js 提交到模块仓库、打 tag、把两个文件的 SHA256 填进这里。",
- "format": 1,
- "modules": [
-  {
-   "id": "360zy",
-   "name": "360",
-   "version": "1.0.2",
-   "description": "360 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.79",
-   "sha256": {
-    "manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "aosika",
-   "name": "奥斯卡",
-   "version": "1.0.3",
-   "description": "奥斯卡 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.179",
-   "sha256": {
-    "manifest.json": "8ce7307c1e08362929aa42c84adb23aa9d615443129a58d9360035fdead31865",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "beabox",
-   "name": "笔盒",
-   "version": "1.0.4",
-   "description": "分类视频 · 在线搜索",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v1.0.80",
-   "sha256": {
-    "manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f",
-    "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"
-   }
-  },
-  {
-   "id": "ckzy",
-   "name": "CK",
-   "version": "1.0.3",
-   "description": "CK · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.180",
-   "sha256": {
-    "manifest.json": "70ab9566dc4f694e3beaece28122ee28c8a282e1dee792ee15430f9ff50c8ed4",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "cloudfront",
-   "name": "黄果旧版",
-   "version": "1.0.27",
-   "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断；1.0.25 恢复推广识别与多 CDN 换线（1.0.20 重写时丢失）：站点下发的推广/兜底播放列表不再照单全收——bktadminup 特征 + 段数下限 + 跨集同段三重识别，识别到换下一条线路；全线路推广时换全新访客会话重扫；播放前反查最新详情换新鲜分集地址（防盗链轮换防御）；1.0.26 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": true,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.276",
-   "sha256": {
-    "manifest.json": "d1e467f1027b2031219676f59e958aeebaae3a403129e0f2b8047ad7f4e4227b",
-    "main.js": "0ded4f92cd0cbb729d693c4d96cc5865b53211debb794ab4e03c76256934b81d"
-   }
-  },
-  {
-   "id": "danaizi",
-   "name": "大奶子",
-   "version": "1.0.3",
-   "description": "大奶子 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.181",
-   "sha256": {
-    "manifest.json": "422751edb16d175e5f73e393862791821f677cc7ca32708fc3c135416b6591db",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "didi",
-   "name": "滴滴",
-   "version": "1.0.3",
-   "description": "滴滴 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.182",
-   "sha256": {
-    "manifest.json": "911bc3a144cfc8ea52748880e8a88e172619008e011f68e3a65acc04cf9efd63",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "doudou",
-   "name": "豆豆",
-   "version": "1.0.3",
-   "description": "豆豆 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.183",
-   "sha256": {
-    "manifest.json": "b06da8752d96a8e2e6d98663852149abef3243b0ff3ba8780b5064f048979432",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "dytt",
-   "name": "电影天堂",
-   "version": "1.0.4",
-   "description": "电影天堂 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.85",
-   "sha256": {
-    "manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f",
-    "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"
-   }
-  },
-  {
-   "id": "faguo",
-   "name": "影探4k",
-   "version": "1.0.15",
-   "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.15 取流失败文案按原因分类，不再一律说「站方解析接口未下发地址」：实测《流浪地球3上》只有 1 条 qq 线路、站方给的源是腾讯封面页（该片未上映无正片），外部解析器明确回 code=100「请先检查链接是否能够正常访问或播放」，旧文案会让用户误以为临时故障反复重试。现区分三种：解析方有明确回复→引它的话；站方只回 parserId 不给地址→「站方未给这一集提供可用源（多为预告/花絮或尚未上线）」；多线路混合失败→保留可重试措辞。另核对《云初令》11 条线路 8 条取流成功，模块对正常剧无问题）",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.285",
-   "sha256": {
-    "manifest.json": "c71fc53138fc9d799cc4ec8a46f4abf4885e9ffc1943165adeab6c5808ba51be",
-    "main.js": "44cdce9c4a161da5a2856a521081e65a2c5db74c01089522087cd08e01dd400b"
-   }
-  },
-  {
-   "id": "fanguo",
-   "name": "饭果",
-   "version": "1.0.2",
-   "description": "饭果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：站点搜索接口 offset 是死参数，改为关键词轮转翻页，分类从 7 个扩到 22 个；目录从 20 部提升到 229 部）",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.280",
-   "sha256": {
-    "manifest.json": "bf11d2d08f605edc5f8bde2fbca17435e9af4b7084ac3f0bfc137f1aae830a48",
-    "main.js": "a6c864ec34a84ebda96529c45c2ba8258e17338472e8ae978b8a43bbe34a2031"
-   }
-  },
-  {
-   "id": "fanhao",
-   "name": "番号",
-   "version": "1.0.5",
-   "description": "番号 · maccms 采集站（1.0.5 修复超时：单请求 9s 超时 + http 优先；原 https 常 12~18s 撞模块调用上限，检测必失败）",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.247",
-   "sha256": {
-    "manifest.json": "e7b2a0e4aa7b73467170571b0091dd5d7531b3646e32c4fdfd2efd7179fe1865",
-    "main.js": "c7668de61ad933895ce6c7e6e7af90819625cb8d83ae24aaf50db869628dae41"
-   }
-  },
-  {
-   "id": "hanxiaoquan",
-   "name": "韩小圈",
-   "version": "1.0.5",
-   "description": "韩剧 · 韩国电影 · 综艺动漫 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.259",
-   "sha256": {
-    "manifest.json": "bf27ab519565b1215761e230bb28df51168f16ba66bfeaaa716a4f193ecd3058",
-    "main.js": "7dae6797cea2840212ab44b7b4587af91e496325d4d42c0fe3b7bf625c1bdfba"
-   }
-  },
-  {
-   "id": "heguo",
-   "name": "河果",
-   "version": "1.0.5",
-   "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.260",
-   "sha256": {
-    "manifest.json": "407e4ebe8f33c37e0bf953ce13cbbdcf26aed2d7a2b244b30d95bb92cc917b8e",
-    "main.js": "2df540cacfb6ab49647a24de7d7d55b27bc9fd9688f7d68dcf7730948fcd7a4e"
-   }
-  },
-  {
-   "id": "heiliao",
-   "name": "黑料",
-   "version": "1.0.3",
-   "description": "黑料 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.186",
-   "sha256": {
-    "manifest.json": "22d8d8629dfebf3875a64ebcfbf038bb33a81150d0fe50f551d5b7e83016818d",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "heitao",
-   "name": "黑桃",
-   "version": "1.0.7",
-   "description": "分类短剧 · 在线搜索 · 免费专区入口（站方 12 月起把主目录大部分剧设成会员专享，全部免费的剧收进独立分区 /vod/free，1.0.7 把它作为首个分类暴露，可直接翻页浏览 725 部；卡片与详情按站点 pw-badge-free 角标下发 vip，用户点开前就能区分免费与会员／试看；会员报错文案带上集数——仅第 1 集试看的剧不会再被说成整部废掉；详情剧名不再被标题里的「免费」角标污染）",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.283",
-   "sha256": {
-    "manifest.json": "8b7aca4b7d01b00235007de7f3f966836d2dda7d4fbbff5e529d82a20439325e",
-    "main.js": "e125c9fd329a93ee3670bcbb0985025566929769959f2a5d45c72de80b0c99bc"
-   }
-  },
-  {
-   "id": "hongniu",
-   "name": "红牛",
-   "version": "1.0.2",
-   "description": "红牛 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.88",
-   "sha256": {
-    "manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "hsck",
-   "name": "黄色仓库",
-   "version": "1.0.3",
-   "description": "黄色仓库 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.188",
-   "sha256": {
-    "manifest.json": "70c97ed4d4a233dec6da5b51442f63471c2ae7b68804d503191530f8d477297c",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "huaguo",
-   "name": "花生",
-   "version": "1.0.7",
-   "description": "花生 · 网页型短剧采集站（1.0.6 适配站方 Xcdn 人机验证：自动解 PoW 并复用 Cookie；播放页补 iframe 内 m3u8 提取）；1.0.7 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.262",
-   "sha256": {
-    "manifest.json": "5521071a8a0b2fd19be142debc5a818a7cb8b9a77619748784258b62ed1903dc",
-    "main.js": "5592edc5070d34c0740e545ef3bcf029d63683d652e9cf808679ab36b2ef68a9"
-   }
-  },
-  {
-   "id": "huangguo-video",
-   "name": "黄果视频",
-   "version": "1.0.7",
-   "description": "视频剧集 · 1.0.7 空地址修复：detail 无直链且分集页无 data-hls 时按剧集 ID 重取详情，仍空则明确报错（原报笼统的「模块未返回播放地址」）",
-   "api": 1,
-   "adult": true,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.273",
-   "sha256": {
-    "manifest.json": "4f2a7190fbc1d93dc42bd4d4de3fa0952e296fbb0a5ea670c509102c734e7d7e",
-    "main.js": "22c37f5b983e632ded517a637753779a863dbb0d858d8467d0162f5de21d431b"
-   }
-  },
-  {
-   "id": "huangguoai",
-   "name": "黄果 AI",
-   "version": "1.0.10",
-   "description": "AI 短剧 · 1.0.9 域名族轮换至 qxeylvrkf.cc（旧族 agdkczeyx.cc 502、其余三族解析失效），基准域切 analyze.qxeylvrkf.cc，实测目录/详情/搜索/榜单/播放全链路可用，旧族后缀保留兜底；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.263",
-   "sha256": {
-    "manifest.json": "cd7eb96748d4d7721562f400faf3fbd73cf753376f2c2e536165a63b805b0bb3",
-    "main.js": "a60380080a17a03cbda8221cb76afbbd5d74081ab5df15722aee50c8dd4ce5a7"
-   }
-  },
-  {
-   "id": "huangju",
-   "name": "剧果",
-   "version": "1.0.8",
-   "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」；1.0.8 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.264",
-   "sha256": {
-    "manifest.json": "50b6e52aa75c7536aee786550ec22fe14f936e57748329acc27c3308d57aead0",
-    "main.js": "4d89dc7f13bedc2f9a4cab2bf620ba7da84a8358f1308b16840b7ec6949bd79d"
-   }
-  },
-  {
-   "id": "jinguoduanju",
-   "name": "禁果短剧",
-   "version": "1.0.2",
-   "description": "推荐 · 分类短剧 · 在线搜索",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.25",
-   "sha256": {
-    "manifest.json": "c83758061d8b2739c9739be657b4c552f1396a0bace721a306e15050ac2bcf6d",
-    "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371"
-   }
-  },
-  {
-   "id": "jkun",
-   "name": "jkun",
-   "version": "1.0.3",
-   "description": "jkun · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.189",
-   "sha256": {
-    "manifest.json": "9185f7039a3f69467eb3eac0bc1a60aa6b4603aa854ff693a514de20ba553035",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "lsbzy",
-   "name": "老色逼",
-   "version": "1.0.3",
-   "description": "老色逼 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.191",
-   "sha256": {
-    "manifest.json": "93b38cb74c73dbbc6639cbacd27cde69c4387ecd89a0187f5c6e19cbe9339f32",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "maoguo",
-   "name": "猫果",
-   "version": "1.0.2",
-   "description": "猫果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：改用站点 next_id 游标链翻页，旧实现把页码当游标且首页写死 hasMore:false，只能拉到 73 部；现可连翻 30+ 页）",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.281",
-   "sha256": {
-    "manifest.json": "363053c04c25f4ea92dc6f93e329f6f6393122c41a564ca5e31a8541cc12596b",
-    "main.js": "ca96d05c4e72f7575ef0c9e8525ccafcebe9c43f8c5a2532252d183b92d15587"
-   }
-  },
-  {
-   "id": "modu",
-   "name": "魔都",
-   "version": "1.0.2",
-   "description": "魔都 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.93",
-   "sha256": {
-    "manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "niuniuzy",
-   "name": "牛牛",
-   "version": "1.0.2",
-   "description": "牛牛 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.94",
-   "sha256": {
-    "manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "senlin",
-   "name": "森林",
-   "version": "1.0.3",
-   "description": "森林 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.194",
-   "sha256": {
-    "manifest.json": "baadb331e5d5410af5c7b231e364d5f23ab2fd23a2642b9bbe15ff13b6d40803",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "shandian",
-   "name": "闪电",
-   "version": "1.0.2",
-   "description": "闪电 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.96",
-   "sha256": {
-    "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "taohua",
-   "name": "桃花",
-   "version": "1.0.3",
-   "description": "桃花 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.197",
-   "sha256": {
-    "manifest.json": "ab9498086b97226317074b086031bd1709949dd68753640ae220f4a89fe3c0a6",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "wangguo",
-   "name": "短剧网站",
-   "version": "1.0.5",
-   "description": "短剧网站 · 网页型短剧采集站 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.265",
-   "sha256": {
-    "manifest.json": "d7a4b6b7d090b36ecf25f2f90c2b0a2b03fa1479161b40cebe0afa88fe1f62df",
-    "main.js": "2f48c0b5f53a8bb12f98d9f67c866a207bb3427ad9bf04a546122187a431b00f"
-   }
-  },
-  {
-   "id": "wsyzy",
-   "name": "无水印",
-   "version": "1.0.2",
-   "description": "无水印 · maccms 采集站",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.99",
-   "sha256": {
-    "manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7",
-    "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
-   }
-  },
-  {
-   "id": "wuguo",
-   "name": "五五",
-   "version": "1.0.9",
-   "description": "五五 · 网页型短剧采集站；1.0.9 修复「内容分类无效」：1.0.8 的分类 id 含 / 被宿主分类校验拒绝，改为纯数字 type id，pagepath 新增分类页模板（categoryTemplate/categoryPageTemplate），空分类回退 defaultCategory 走真实分页。1.0.8 已修复目录剧少：入口从首页（32 部无翻页）改走短剧分类页（type id 1，实测 2653 页约 6.3 万部）。",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.279",
-   "sha256": {
-    "manifest.json": "8b92b904840bc21a39b33633a1040fb63647aab9e246aad375e70167eeec388d",
-    "main.js": "519846c598e6e48cc59c180d0bc6e638c932070158fe296a452bb048954babe0"
-   }
-  },
-  {
-   "id": "xingguo",
-   "name": "星果",
-   "version": "1.0.2",
-   "description": "星果 · 短剧 · 分类搜索（1.0.2 修目录翻页：旧实现用「本页是否满 10 条」判断 hasMore，而该站每页常只回 7~9 条，第 1 页就被判成没有更多，只能拿到 30 部、拿不全 totalCount=44；现改为按 data.page.totalCount 推算，缺失时退回「本页非空」保守继续）",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.282",
-   "sha256": {
-    "manifest.json": "5d382b061536bf8e676c69bc7b957e5a493d6f1ac3d9ae296620bae15ed0963c",
-    "main.js": "7783b16e2d4971e0a796cab1a68a18916edacf6e825a47fbfd5987e704536c44"
-   }
-  },
-  {
-   "id": "yaguo",
-   "name": "芽果",
-   "version": "1.0.3",
-   "description": "短剧 · 分类搜索 · 直链分集（1.0.3 适配站方分类接口改版 data.list[]/da_class 结构；1.0.2 起设备号改为随机生成并落盘复用，修复写死设备号被站方禁用导致的「暂未返回剧集」）",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.246",
-   "sha256": {
-    "manifest.json": "be55e922d9be7218cb12567b9a766c302d5df980122526e81aad3786ff8b0c3f",
-    "main.js": "d75f58c21058dde271f4afd3a52862a8de4a51cea816aed5e60c6e1ae9c08015"
-   }
-  },
-  {
-   "id": "yeguo",
-   "name": "野果",
-   "version": "1.1.5",
-   "description": "分类短剧 · 1.1.5 线路发现修复：站方 12-21 换族到 ahjwvonq.cc / twsqcgml.cc，且把线路地址从 HTML 挪进了 /js/transit-portal.js 的 lineAry/backupLine，只扫 HTML 一个候选都提不到，模块只能退回早已整族失联的硬编码域名（rjwvdocx.cc 等 TCP 通但不回包），每个死域吃满 30s 导致「catalogPage 超时且无法中断，已停用该模块直到重启应用」。本版：扫描中转页引用的同源脚本提取线路、探测请求改用 host.fetch+timeoutMs(8s)、同族域名一旦失联直接跳过、冷启动优先吃中转页实时线路。实测冷启动 135s → 12.7s，即使硬编码域名与 seed 全失效也能自动发现活线；目录 1985 部、详情、取流全通",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.284",
-   "sha256": {
-    "manifest.json": "164bae0e24cc0a2e83e75f3260d7aeebe7c7f6eb26dd3cb9859ef85c259eca3f",
-    "main.js": "7b63fa393dd085e2ceaf8a8ccf7eb78561076daa8f7febcdec2ca68f6b65fd77"
-   },
-   "seedHosts": [
-    "*.ahjwvonq.cc",
-    "*.twsqcgml.cc",
-    "*.rjwvdocx.cc",
-    "*.uhgfpmjw.cc",
-    "*.ldlmkzcq.cc"
-   ]
-  },
-  {
-   "id": "yunzhui",
-   "name": "云追",
-   "version": "1.0.1",
-   "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名）",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.45",
-   "sha256": {
-    "manifest.json": "1ac8e54d684507792b47ebcecbe9c5cf1343ba68773f0c28640d495462667ec3",
-    "main.js": "3ebcd0a71f9017431932995191989d134ab72a911fa5e3d153f59e2d8775b889"
-   }
-  },
-  {
-   "id": "yutu",
-   "name": "玉兔",
-   "version": "1.0.3",
-   "description": "玉兔 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.200",
-   "sha256": {
-    "manifest.json": "db336c076a6f9f532a8e823009f201696a46c32d9e25ce41891c3efc5659c5b1",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "zy155",
-   "name": "155",
-   "version": "1.0.3",
-   "description": "155 · maccms 采集站",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.201",
-   "sha256": {
-    "manifest.json": "ca3bb305f625453e370d0e5e2677d2ec519213e87ce71077d02ccc4599e3340e",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "huangdou",
-   "name": "黄豆",
-   "version": "1.2.0",
-   "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.157",
-   "sha256": {
-    "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
-    "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
-   }
-  },
-  {
-   "id": "dongpiandi",
-   "name": "真果·鉴",
-   "version": "1.6.50",
-   "description": "懂片帝（1.6.50 4K 分段 403 冷却：高画质线起播前探测首段，分段 403 记 30 分钟冷却并自动换线，不再每集都交付必黑屏的「专享4K-Y」；1.6.49 取流取消不再误报继续生效）",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.272",
-   "sha256": {
-    "manifest.json": "3fe2f4254d186a6dc43085c025dd5e1513398faa9a1b66e2d2be3040bbc23fcc",
-    "main.js": "7f7625480f83efe43e9555c9bebaed224ec7e4c731726ad8ee6d393c824f748a"
-   }
-  },
-  {
-   "id": "hongguo",
-   "name": "红果",
-   "version": "1.0.66",
-   "description": "红果短剧（1.0.66 详情封面修复：series_cover 的带签名 novel-pic HEIC 统一重写为 p3-novel.byteimg.com 的 shrink JPEG，详情页封面不再空白；1.0.65 取流取消不再误报继续生效）",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.271",
-   "sha256": {
-    "manifest.json": "7fe732b6cca7cbf77ce93810d7d59d83134b851f057bd481b81ef21862ac18fe",
-    "main.js": "5583758d9a1a6fb8fdd210bcc4dd8321ef1b2ff22b372a4f753f1fb1dce785c2"
-   }
-  },
-  {
-   "id": "chaoliu",
-   "name": "潮流AV",
-   "version": "1.0.10",
-   "description": "分类视频 · 在线搜索 · 1080P/720P；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.270",
-   "sha256": {
-    "manifest.json": "4298ee74ffb4babcb4af480233437fdd01e266565695450738ad6eb176e98d0a",
-    "main.js": "43a1ff3a14960508d60ff1010e337371a963288c05e25c5f447bb7b6e8267ff2"
-   }
-  },
-  {
-   "id": "ikanbot",
-   "name": "爱看机器人",
-   "version": "1.0.6",
-   "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.109",
-   "sha256": {
-    "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
-    "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
-   }
-  },
-  {
-   "id": "souav",
-   "name": "souav",
-   "version": "1.0.4",
-   "description": "souav · maccms 采集站（1.0.4 域名迁移：api.souavzyw.net 已 NXDOMAIN，站方 301 到 souavzy.net）",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.243",
-   "sha256": {
-    "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "livetv-pub",
-   "name": "直播聚合",
-   "version": "2.0.0",
-   "description": "电视直播聚合（2026-12-21 全量重测后重建）。当前上游：vbskycn 综合（实测 204/329 可用，央视 14 台、卫视 20 台、地方 175 台）+ Guovin 测速兜底。此前依赖的 ChinaIPTV、iptv-org、YueChan 实测可用率已跌到 0~2%，全部下架；统一改走 jsDelivr，不再用 raw.githubusercontent（实测超时 35s）。按分组归一（央视/卫视/地方/影视/纪录/体育/少儿/音乐/新闻/教育），自动去重、剔除购物、点播伪直播、纯音频流与上游时间戳元数据行。",
-   "api": 2,
-   "adult": false,
-   "category": "live",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.296",
-   "sha256": {
-    "manifest.json": "36c8b3e7396e4eaab71a63cbb8aa0725ec29c47cc034dd4134aa37aed7a8ed4c",
-    "main.js": "d6471402ad3ae17234b2e7a8d3a0809897a1b541e3e2113ff6d744e780cd0462"
-   }
-  },
-  {
-   "id": "lx-qingliang",
-   "name": "轻量音源",
-   "version": "2.1.0",
-   "description": "四平台多源并行取链，QQ/网易/酷狗/酷我多线路并发，谁先通过音频头校验用谁（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.292",
-   "sha256": {
-    "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
-    "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
-   }
-  },
-  {
-   "id": "lx-xingchen",
-   "name": "星尘音乐源",
-   "version": "1.1.0",
-   "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.293",
-   "sha256": {
-    "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
-    "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
-   }
-  },
-  {
-   "id": "lx-kh",
-   "name": "K×H音源",
-   "version": "1.7.17",
-   "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.294",
-   "sha256": {
-    "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
-    "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
-   }
-  },
-  {
-   "id": "lx-dialen",
-   "name": "Diale音源",
-   "version": "1.0.11",
-   "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.295",
-   "sha256": {
-    "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
-    "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
-   }
-  }
- ]
+  "_说明": "站源模块索引（在线模块商店数据源）。modules 数组每项描述一个可在线安装的模块：id=模块标识（小写字母/数字/连字符，须与模块内 manifest.json 的 id 一致）；name=显示名；version=模块版本（三段式）；description=一句话说明；api=模块接口版本（当前必须为 1）；category=内容分类（必填，shortDrama=短剧 / video=视频 / adult=限制级，决定商店与站源菜单的分组）；adult=是否限制级（必填，模块页与商店会标注；黄果系等受限源为 true，分类仍是 shortDrama/video）；repo=模块文件所在仓库（拥有者/仓库名）；tag=发布标签（必须形如 v1.0.0）；sha256=两个文件的校验和（manifest.json 与 main.js 各 64 位小写十六进制）。内置模块（影视工厂等采集站）不在此列出——它们随安装包内置、版本更高时自动升级，商店里的内置条目由本地清单合并。发布新模块：把 manifest.json 与 main.js 提交到模块仓库、打 tag、把两个文件的 SHA256 填进这里。",
+  "format": 1,
+  "modules": [
+    {
+      "id": "360zy",
+      "name": "360",
+      "version": "1.0.2",
+      "description": "360 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.79",
+      "sha256": {
+        "manifest.json": "5cd7131e04232237850815a388db3c182fd38a9c48d9a72be7cb586b02fb7922",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "aosika",
+      "name": "奥斯卡",
+      "version": "1.0.3",
+      "description": "奥斯卡 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.179",
+      "sha256": {
+        "manifest.json": "8ce7307c1e08362929aa42c84adb23aa9d615443129a58d9360035fdead31865",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "beabox",
+      "name": "笔盒",
+      "version": "1.0.4",
+      "description": "分类视频 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v1.0.80",
+      "sha256": {
+        "manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f",
+        "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"
+      }
+    },
+    {
+      "id": "ckzy",
+      "name": "CK",
+      "version": "1.0.3",
+      "description": "CK · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.180",
+      "sha256": {
+        "manifest.json": "70ab9566dc4f694e3beaece28122ee28c8a282e1dee792ee15430f9ff50c8ed4",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "cloudfront",
+      "name": "黄果旧版",
+      "version": "1.0.27",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断；1.0.25 恢复推广识别与多 CDN 换线（1.0.20 重写时丢失）：站点下发的推广/兜底播放列表不再照单全收——bktadminup 特征 + 段数下限 + 跨集同段三重识别，识别到换下一条线路；全线路推广时换全新访客会话重扫；播放前反查最新详情换新鲜分集地址（防盗链轮换防御）；1.0.26 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": true,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.276",
+      "sha256": {
+        "manifest.json": "d1e467f1027b2031219676f59e958aeebaae3a403129e0f2b8047ad7f4e4227b",
+        "main.js": "0ded4f92cd0cbb729d693c4d96cc5865b53211debb794ab4e03c76256934b81d"
+      }
+    },
+    {
+      "id": "danaizi",
+      "name": "大奶子",
+      "version": "1.0.3",
+      "description": "大奶子 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.181",
+      "sha256": {
+        "manifest.json": "422751edb16d175e5f73e393862791821f677cc7ca32708fc3c135416b6591db",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "didi",
+      "name": "滴滴",
+      "version": "1.0.3",
+      "description": "滴滴 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.182",
+      "sha256": {
+        "manifest.json": "911bc3a144cfc8ea52748880e8a88e172619008e011f68e3a65acc04cf9efd63",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "doudou",
+      "name": "豆豆",
+      "version": "1.0.3",
+      "description": "豆豆 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.183",
+      "sha256": {
+        "manifest.json": "b06da8752d96a8e2e6d98663852149abef3243b0ff3ba8780b5064f048979432",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "dytt",
+      "name": "电影天堂",
+      "version": "1.0.4",
+      "description": "电影天堂 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.85",
+      "sha256": {
+        "manifest.json": "fcf838339d0ddf98c88c4a4cbc5368afdc129db1449d2cc99771435c8462a05f",
+        "main.js": "0cbc042d842ddbdadaeb35b4cb5801c88bc3433e1948722ab03b2e06968d38e0"
+      }
+    },
+    {
+      "id": "faguo",
+      "name": "影探4k",
+      "version": "1.0.15",
+      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.15 取流失败文案按原因分类，不再一律说「站方解析接口未下发地址」：实测《流浪地球3上》只有 1 条 qq 线路、站方给的源是腾讯封面页（该片未上映无正片），外部解析器明确回 code=100「请先检查链接是否能够正常访问或播放」，旧文案会让用户误以为临时故障反复重试。现区分三种：解析方有明确回复→引它的话；站方只回 parserId 不给地址→「站方未给这一集提供可用源（多为预告/花絮或尚未上线）」；多线路混合失败→保留可重试措辞。另核对《云初令》11 条线路 8 条取流成功，模块对正常剧无问题）",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.285",
+      "sha256": {
+        "manifest.json": "c71fc53138fc9d799cc4ec8a46f4abf4885e9ffc1943165adeab6c5808ba51be",
+        "main.js": "44cdce9c4a161da5a2856a521081e65a2c5db74c01089522087cd08e01dd400b"
+      }
+    },
+    {
+      "id": "fanguo",
+      "name": "饭果",
+      "version": "1.0.2",
+      "description": "饭果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：站点搜索接口 offset 是死参数，改为关键词轮转翻页，分类从 7 个扩到 22 个；目录从 20 部提升到 229 部）",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.280",
+      "sha256": {
+        "manifest.json": "bf11d2d08f605edc5f8bde2fbca17435e9af4b7084ac3f0bfc137f1aae830a48",
+        "main.js": "a6c864ec34a84ebda96529c45c2ba8258e17338472e8ae978b8a43bbe34a2031"
+      }
+    },
+    {
+      "id": "fanhao",
+      "name": "番号",
+      "version": "1.0.5",
+      "description": "番号 · maccms 采集站（1.0.5 修复超时：单请求 9s 超时 + http 优先；原 https 常 12~18s 撞模块调用上限，检测必失败）",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.247",
+      "sha256": {
+        "manifest.json": "e7b2a0e4aa7b73467170571b0091dd5d7531b3646e32c4fdfd2efd7179fe1865",
+        "main.js": "c7668de61ad933895ce6c7e6e7af90819625cb8d83ae24aaf50db869628dae41"
+      }
+    },
+    {
+      "id": "hanxiaoquan",
+      "name": "韩小圈",
+      "version": "1.0.5",
+      "description": "韩剧 · 韩国电影 · 综艺动漫 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.259",
+      "sha256": {
+        "manifest.json": "bf27ab519565b1215761e230bb28df51168f16ba66bfeaaa716a4f193ecd3058",
+        "main.js": "7dae6797cea2840212ab44b7b4587af91e496325d4d42c0fe3b7bf625c1bdfba"
+      }
+    },
+    {
+      "id": "heguo",
+      "name": "河果",
+      "version": "1.0.5",
+      "description": "短剧 · Next.js 页面解析 · 分类搜索 · 分集取流 · 多线路 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.260",
+      "sha256": {
+        "manifest.json": "407e4ebe8f33c37e0bf953ce13cbbdcf26aed2d7a2b244b30d95bb92cc917b8e",
+        "main.js": "2df540cacfb6ab49647a24de7d7d55b27bc9fd9688f7d68dcf7730948fcd7a4e"
+      }
+    },
+    {
+      "id": "heiliao",
+      "name": "黑料",
+      "version": "1.0.3",
+      "description": "黑料 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.186",
+      "sha256": {
+        "manifest.json": "22d8d8629dfebf3875a64ebcfbf038bb33a81150d0fe50f551d5b7e83016818d",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "heitao",
+      "name": "黑桃",
+      "version": "1.0.7",
+      "description": "分类短剧 · 在线搜索 · 免费专区入口（站方 12 月起把主目录大部分剧设成会员专享，全部免费的剧收进独立分区 /vod/free，1.0.7 把它作为首个分类暴露，可直接翻页浏览 725 部；卡片与详情按站点 pw-badge-free 角标下发 vip，用户点开前就能区分免费与会员／试看；会员报错文案带上集数——仅第 1 集试看的剧不会再被说成整部废掉；详情剧名不再被标题里的「免费」角标污染）",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.283",
+      "sha256": {
+        "manifest.json": "8b7aca4b7d01b00235007de7f3f966836d2dda7d4fbbff5e529d82a20439325e",
+        "main.js": "e125c9fd329a93ee3670bcbb0985025566929769959f2a5d45c72de80b0c99bc"
+      }
+    },
+    {
+      "id": "hongniu",
+      "name": "红牛",
+      "version": "1.0.2",
+      "description": "红牛 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.88",
+      "sha256": {
+        "manifest.json": "2a664281a4d29f1362c806c428f49db95369491ca7fa4000fefb5108eb403ccc",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "hsck",
+      "name": "黄色仓库",
+      "version": "1.0.3",
+      "description": "黄色仓库 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.188",
+      "sha256": {
+        "manifest.json": "70c97ed4d4a233dec6da5b51442f63471c2ae7b68804d503191530f8d477297c",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "huaguo",
+      "name": "花生",
+      "version": "1.0.7",
+      "description": "花生 · 网页型短剧采集站（1.0.6 适配站方 Xcdn 人机验证：自动解 PoW 并复用 Cookie；播放页补 iframe 内 m3u8 提取）；1.0.7 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.262",
+      "sha256": {
+        "manifest.json": "5521071a8a0b2fd19be142debc5a818a7cb8b9a77619748784258b62ed1903dc",
+        "main.js": "5592edc5070d34c0740e545ef3bcf029d63683d652e9cf808679ab36b2ef68a9"
+      }
+    },
+    {
+      "id": "huangguo-video",
+      "name": "黄果视频",
+      "version": "1.0.7",
+      "description": "视频剧集 · 1.0.7 空地址修复：detail 无直链且分集页无 data-hls 时按剧集 ID 重取详情，仍空则明确报错（原报笼统的「模块未返回播放地址」）",
+      "api": 1,
+      "adult": true,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.273",
+      "sha256": {
+        "manifest.json": "4f2a7190fbc1d93dc42bd4d4de3fa0952e296fbb0a5ea670c509102c734e7d7e",
+        "main.js": "22c37f5b983e632ded517a637753779a863dbb0d858d8467d0162f5de21d431b"
+      }
+    },
+    {
+      "id": "huangguoai",
+      "name": "黄果 AI",
+      "version": "1.0.10",
+      "description": "AI 短剧 · 1.0.9 域名族轮换至 qxeylvrkf.cc（旧族 agdkczeyx.cc 502、其余三族解析失效），基准域切 analyze.qxeylvrkf.cc，实测目录/详情/搜索/榜单/播放全链路可用，旧族后缀保留兜底；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.263",
+      "sha256": {
+        "manifest.json": "cd7eb96748d4d7721562f400faf3fbd73cf753376f2c2e536165a63b805b0bb3",
+        "main.js": "a60380080a17a03cbda8221cb76afbbd5d74081ab5df15722aee50c8dd4ce5a7"
+      }
+    },
+    {
+      "id": "huangju",
+      "name": "剧果",
+      "version": "1.0.8",
+      "description": "热门 · 最新 · 分类短剧 · 播放瞬时重试 · 403 凭证直发诊断（报错自带凭证是否有效的结论）；1.0.7 补声明 catalog/detail/media 主能力——功能早已具备，缺声明触发站源检测误报「已声明：（空）」；1.0.8 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.264",
+      "sha256": {
+        "manifest.json": "50b6e52aa75c7536aee786550ec22fe14f936e57748329acc27c3308d57aead0",
+        "main.js": "4d89dc7f13bedc2f9a4cab2bf620ba7da84a8358f1308b16840b7ec6949bd79d"
+      }
+    },
+    {
+      "id": "jinguoduanju",
+      "name": "禁果短剧",
+      "version": "1.0.2",
+      "description": "推荐 · 分类短剧 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.25",
+      "sha256": {
+        "manifest.json": "c83758061d8b2739c9739be657b4c552f1396a0bace721a306e15050ac2bcf6d",
+        "main.js": "fd8076de2f7ea6d0738ef30a2f4005e0786bb248c14285fccc8c5d68f3198371"
+      }
+    },
+    {
+      "id": "jkun",
+      "name": "jkun",
+      "version": "1.0.3",
+      "description": "jkun · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.189",
+      "sha256": {
+        "manifest.json": "9185f7039a3f69467eb3eac0bc1a60aa6b4603aa854ff693a514de20ba553035",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "lsbzy",
+      "name": "老色逼",
+      "version": "1.0.3",
+      "description": "老色逼 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.191",
+      "sha256": {
+        "manifest.json": "93b38cb74c73dbbc6639cbacd27cde69c4387ecd89a0187f5c6e19cbe9339f32",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "maoguo",
+      "name": "猫果",
+      "version": "1.0.2",
+      "description": "猫果 · 短剧 · 分类搜索 · 直链分集（1.0.2 目录扩容：改用站点 next_id 游标链翻页，旧实现把页码当游标且首页写死 hasMore:false，只能拉到 73 部；现可连翻 30+ 页）",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.281",
+      "sha256": {
+        "manifest.json": "363053c04c25f4ea92dc6f93e329f6f6393122c41a564ca5e31a8541cc12596b",
+        "main.js": "ca96d05c4e72f7575ef0c9e8525ccafcebe9c43f8c5a2532252d183b92d15587"
+      }
+    },
+    {
+      "id": "modu",
+      "name": "魔都",
+      "version": "1.0.2",
+      "description": "魔都 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.93",
+      "sha256": {
+        "manifest.json": "82086b6c683e4265d792bfff8d2d682eaaeff69fb03614c3216cb004ec763ff9",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "niuniuzy",
+      "name": "牛牛",
+      "version": "1.0.2",
+      "description": "牛牛 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.94",
+      "sha256": {
+        "manifest.json": "4c1440ebb7c375d3619861e1dcadbd6082e369397088ec8904367aa330dae3f8",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "senlin",
+      "name": "森林",
+      "version": "1.0.3",
+      "description": "森林 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.194",
+      "sha256": {
+        "manifest.json": "baadb331e5d5410af5c7b231e364d5f23ab2fd23a2642b9bbe15ff13b6d40803",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "shandian",
+      "name": "闪电",
+      "version": "1.0.2",
+      "description": "闪电 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.96",
+      "sha256": {
+        "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "taohua",
+      "name": "桃花",
+      "version": "1.0.3",
+      "description": "桃花 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.197",
+      "sha256": {
+        "manifest.json": "ab9498086b97226317074b086031bd1709949dd68753640ae220f4a89fe3c0a6",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "wangguo",
+      "name": "短剧网站",
+      "version": "1.0.5",
+      "description": "短剧网站 · 网页型短剧采集站 · 播放瞬时重试；1.0.5 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.265",
+      "sha256": {
+        "manifest.json": "d7a4b6b7d090b36ecf25f2f90c2b0a2b03fa1479161b40cebe0afa88fe1f62df",
+        "main.js": "2f48c0b5f53a8bb12f98d9f67c866a207bb3427ad9bf04a546122187a431b00f"
+      }
+    },
+    {
+      "id": "wsyzy",
+      "name": "无水印",
+      "version": "1.0.2",
+      "description": "无水印 · maccms 采集站",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.99",
+      "sha256": {
+        "manifest.json": "1a1a9160852b30826b6a78dc70ecff385ec2da7e35074d39934c36b19e1d3bf7",
+        "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+      }
+    },
+    {
+      "id": "wuguo",
+      "name": "五五",
+      "version": "1.0.9",
+      "description": "五五 · 网页型短剧采集站；1.0.9 修复「内容分类无效」：1.0.8 的分类 id 含 / 被宿主分类校验拒绝，改为纯数字 type id，pagepath 新增分类页模板（categoryTemplate/categoryPageTemplate），空分类回退 defaultCategory 走真实分页。1.0.8 已修复目录剧少：入口从首页（32 部无翻页）改走短剧分类页（type id 1，实测 2653 页约 6.3 万部）。",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.279",
+      "sha256": {
+        "manifest.json": "8b92b904840bc21a39b33633a1040fb63647aab9e246aad375e70167eeec388d",
+        "main.js": "519846c598e6e48cc59c180d0bc6e638c932070158fe296a452bb048954babe0"
+      }
+    },
+    {
+      "id": "xingguo",
+      "name": "星果",
+      "version": "1.0.2",
+      "description": "星果 · 短剧 · 分类搜索（1.0.2 修目录翻页：旧实现用「本页是否满 10 条」判断 hasMore，而该站每页常只回 7~9 条，第 1 页就被判成没有更多，只能拿到 30 部、拿不全 totalCount=44；现改为按 data.page.totalCount 推算，缺失时退回「本页非空」保守继续）",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.282",
+      "sha256": {
+        "manifest.json": "5d382b061536bf8e676c69bc7b957e5a493d6f1ac3d9ae296620bae15ed0963c",
+        "main.js": "7783b16e2d4971e0a796cab1a68a18916edacf6e825a47fbfd5987e704536c44"
+      }
+    },
+    {
+      "id": "yaguo",
+      "name": "芽果",
+      "version": "1.0.3",
+      "description": "短剧 · 分类搜索 · 直链分集（1.0.3 适配站方分类接口改版 data.list[]/da_class 结构；1.0.2 起设备号改为随机生成并落盘复用，修复写死设备号被站方禁用导致的「暂未返回剧集」）",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.246",
+      "sha256": {
+        "manifest.json": "be55e922d9be7218cb12567b9a766c302d5df980122526e81aad3786ff8b0c3f",
+        "main.js": "d75f58c21058dde271f4afd3a52862a8de4a51cea816aed5e60c6e1ae9c08015"
+      }
+    },
+    {
+      "id": "yeguo",
+      "name": "野果",
+      "version": "1.1.5",
+      "description": "分类短剧 · 1.1.5 线路发现修复：站方 12-21 换族到 ahjwvonq.cc / twsqcgml.cc，且把线路地址从 HTML 挪进了 /js/transit-portal.js 的 lineAry/backupLine，只扫 HTML 一个候选都提不到，模块只能退回早已整族失联的硬编码域名（rjwvdocx.cc 等 TCP 通但不回包），每个死域吃满 30s 导致「catalogPage 超时且无法中断，已停用该模块直到重启应用」。本版：扫描中转页引用的同源脚本提取线路、探测请求改用 host.fetch+timeoutMs(8s)、同族域名一旦失联直接跳过、冷启动优先吃中转页实时线路。实测冷启动 135s → 12.7s，即使硬编码域名与 seed 全失效也能自动发现活线；目录 1985 部、详情、取流全通",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.284",
+      "sha256": {
+        "manifest.json": "164bae0e24cc0a2e83e75f3260d7aeebe7c7f6eb26dd3cb9859ef85c259eca3f",
+        "main.js": "7b63fa393dd085e2ceaf8a8ccf7eb78561076daa8f7febcdec2ca68f6b65fd77"
+      },
+      "seedHosts": [
+        "*.ahjwvonq.cc",
+        "*.twsqcgml.cc",
+        "*.rjwvdocx.cc",
+        "*.uhgfpmjw.cc",
+        "*.ldlmkzcq.cc"
+      ]
+    },
+    {
+      "id": "yunzhui",
+      "name": "云追",
+      "version": "1.0.1",
+      "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名）",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.45",
+      "sha256": {
+        "manifest.json": "1ac8e54d684507792b47ebcecbe9c5cf1343ba68773f0c28640d495462667ec3",
+        "main.js": "3ebcd0a71f9017431932995191989d134ab72a911fa5e3d153f59e2d8775b889"
+      }
+    },
+    {
+      "id": "yutu",
+      "name": "玉兔",
+      "version": "1.0.3",
+      "description": "玉兔 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.200",
+      "sha256": {
+        "manifest.json": "db336c076a6f9f532a8e823009f201696a46c32d9e25ce41891c3efc5659c5b1",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "zy155",
+      "name": "155",
+      "version": "1.0.3",
+      "description": "155 · maccms 采集站",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.201",
+      "sha256": {
+        "manifest.json": "ca3bb305f625453e370d0e5e2677d2ec519213e87ce71077d02ccc4599e3340e",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "huangdou",
+      "name": "黄豆",
+      "version": "1.2.0",
+      "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
+      "api": 1,
+      "adult": true,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.157",
+      "sha256": {
+        "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
+        "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
+      }
+    },
+    {
+      "id": "dongpiandi",
+      "name": "真果·鉴",
+      "version": "1.6.50",
+      "description": "懂片帝（1.6.50 4K 分段 403 冷却：高画质线起播前探测首段，分段 403 记 30 分钟冷却并自动换线，不再每集都交付必黑屏的「专享4K-Y」；1.6.49 取流取消不再误报继续生效）",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.272",
+      "sha256": {
+        "manifest.json": "3fe2f4254d186a6dc43085c025dd5e1513398faa9a1b66e2d2be3040bbc23fcc",
+        "main.js": "7f7625480f83efe43e9555c9bebaed224ec7e4c731726ad8ee6d393c824f748a"
+      }
+    },
+    {
+      "id": "hongguo",
+      "name": "红果",
+      "version": "1.0.66",
+      "description": "红果短剧（1.0.66 详情封面修复：series_cover 的带签名 novel-pic HEIC 统一重写为 p3-novel.byteimg.com 的 shrink JPEG，详情页封面不再空白；1.0.65 取流取消不再误报继续生效）",
+      "api": 1,
+      "adult": false,
+      "category": "shortDrama",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.271",
+      "sha256": {
+        "manifest.json": "7fe732b6cca7cbf77ce93810d7d59d83134b851f057bd481b81ef21862ac18fe",
+        "main.js": "5583758d9a1a6fb8fdd210bcc4dd8321ef1b2ff22b372a4f753f1fb1dce785c2"
+      }
+    },
+    {
+      "id": "chaoliu",
+      "name": "潮流AV",
+      "version": "1.0.10",
+      "description": "分类视频 · 在线搜索 · 1080P/720P；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.270",
+      "sha256": {
+        "manifest.json": "4298ee74ffb4babcb4af480233437fdd01e266565695450738ad6eb176e98d0a",
+        "main.js": "43a1ff3a14960508d60ff1010e337371a963288c05e25c5f447bb7b6e8267ff2"
+      }
+    },
+    {
+      "id": "ikanbot",
+      "name": "爱看机器人",
+      "version": "1.0.6",
+      "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
+      "api": 1,
+      "adult": false,
+      "category": "video",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.109",
+      "sha256": {
+        "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
+        "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
+      }
+    },
+    {
+      "id": "souav",
+      "name": "souav",
+      "version": "1.0.4",
+      "description": "souav · maccms 采集站（1.0.4 域名迁移：api.souavzyw.net 已 NXDOMAIN，站方 301 到 souavzy.net）",
+      "api": 1,
+      "adult": true,
+      "category": "adult",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.243",
+      "sha256": {
+        "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
+        "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+      }
+    },
+    {
+      "id": "livetv-pub",
+      "name": "直播聚合",
+      "version": "2.0.0",
+      "description": "电视直播聚合（2026-12-21 全量重测后重建）。当前上游：vbskycn 综合（实测 204/329 可用，央视 14 台、卫视 20 台、地方 175 台）+ Guovin 测速兜底。此前依赖的 ChinaIPTV、iptv-org、YueChan 实测可用率已跌到 0~2%，全部下架；统一改走 jsDelivr，不再用 raw.githubusercontent（实测超时 35s）。按分组归一（央视/卫视/地方/影视/纪录/体育/少儿/音乐/新闻/教育），自动去重、剔除购物、点播伪直播、纯音频流与上游时间戳元数据行。",
+      "api": 2,
+      "adult": false,
+      "category": "live",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.296",
+      "sha256": {
+        "manifest.json": "36c8b3e7396e4eaab71a63cbb8aa0725ec29c47cc034dd4134aa37aed7a8ed4c",
+        "main.js": "d6471402ad3ae17234b2e7a8d3a0809897a1b541e3e2113ff6d744e780cd0462"
+      }
+    },
+    {
+      "id": "lx-qingliang",
+      "name": "轻量音源",
+      "version": "2.1.0",
+      "description": "四平台多源并行取链，QQ/网易/酷狗/酷我多线路并发，谁先通过音频头校验用谁（落雪音源，经核心 goja 兼容层执行）",
+      "api": 2,
+      "adult": false,
+      "category": "music",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.292",
+      "sha256": {
+        "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
+        "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
+      }
+    },
+    {
+      "id": "lx-xingchen",
+      "name": "星尘音乐源",
+      "version": "1.1.0",
+      "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
+      "api": 2,
+      "adult": false,
+      "category": "music",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.293",
+      "sha256": {
+        "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
+        "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
+      }
+    },
+    {
+      "id": "lx-kh",
+      "name": "K×H音源",
+      "version": "1.7.17",
+      "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
+      "api": 2,
+      "adult": false,
+      "category": "music",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.294",
+      "sha256": {
+        "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
+        "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
+      }
+    },
+    {
+      "id": "lx-dialen",
+      "name": "Diale音源",
+      "version": "1.0.11",
+      "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
+      "api": 2,
+      "adult": false,
+      "category": "music",
+      "repo": "guocheng1378/guoapp-modules",
+      "tag": "v2.0.295",
+      "sha256": {
+        "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
+        "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
+      }
+    }
+  ]
 }
