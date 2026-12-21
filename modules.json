@@ -712,7 +712,10 @@
       "sha256": {
         "manifest.json": "19ec63500c943805fff61ebf4935485da02d355fc2975b88dc009e3602f120d9",
         "main.js": "f7e0525600ee5cc88c0bb332ee4da39b91c61b1964b0eafa0c15057a84838ffd"
-      }
+      },
+      "capabilities": [
+        "live"
+      ]
     },
     {
       "id": "lx-qingliang",
@@ -723,56 +726,14 @@
       "adult": false,
       "category": "music",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.292",
+      "tag": "v2.0.297",
       "sha256": {
-        "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
-        "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
-      }
-    },
-    {
-      "id": "lx-xingchen",
-      "name": "星尘音乐源",
-      "version": "1.1.0",
-      "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
-      "api": 2,
-      "adult": false,
-      "category": "music",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.293",
-      "sha256": {
-        "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
-        "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
-      }
-    },
-    {
-      "id": "lx-kh",
-      "name": "K×H音源",
-      "version": "1.7.17",
-      "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
-      "api": 2,
-      "adult": false,
-      "category": "music",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.294",
-      "sha256": {
-        "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
-        "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
-      }
-    },
-    {
-      "id": "lx-dialen",
-      "name": "Diale音源",
-      "version": "1.0.11",
-      "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
-      "api": 2,
-      "adult": false,
-      "category": "music",
-      "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.295",
-      "sha256": {
-        "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
-        "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
-      }
+        "manifest.json": "19ec63500c943805fff61ebf4935485da02d355fc2975b88dc009e3602f120d9",
+        "main.js": "f7e0525600ee5cc88c0bb332ee4da39b91c61b1964b0eafa0c15057a84838ffd"
+      },
+      "capabilities": [
+        "music"
+      ]
     }
   ]
 }
