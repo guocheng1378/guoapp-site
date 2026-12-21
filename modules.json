@@ -698,6 +698,81 @@
     "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
     "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
    }
+  },
+  {
+   "id": "livetv-pub",
+   "name": "直播聚合",
+   "version": "1.1.0",
+   "description": "多源电视直播聚合：内置 ChinaIPTV（每日多次更新）/ Guovin 自动测速 / iptv-org 国际三系共 5 个列表，按分组归一（央视/卫视/地方/港澳台/国际/体育/影视/少儿/纪录/音乐/新闻/教育），自动去重、剔除购物与点播伪直播线路。可作为在线模块直接挂进直播页的列表菜单。",
+   "api": 2,
+   "adult": false,
+   "category": "live",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.286",
+   "sha256": {
+    "manifest.json": "ee72a82e50222a9fce9be94fd5123a1214c5e3e0ad46614ca566481281095437",
+    "main.js": "947927efb069a6be9f6231af6a114020b4cafe60954e70a81400dd22a5be5d35"
+   }
+  },
+  {
+   "id": "lx-qingliang",
+   "name": "轻量音源",
+   "version": "2.1.0",
+   "description": "四平台多源并行取链，QQ/网易/酷狗/酷我多线路并发，谁先通过音频头校验用谁（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.287",
+   "sha256": {
+    "manifest.json": "b3071dfc718f648a2d1c5a3a9f4546ae13ac2c21027422c4721e3166d7ba7f85",
+    "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
+   }
+  },
+  {
+   "id": "lx-xingchen",
+   "name": "星尘音乐源",
+   "version": "1.1.0",
+   "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.288",
+   "sha256": {
+    "manifest.json": "8abf8d74cb71b4962b1df97c53a4e506e0149cc4c93f1c3701723e9367798904",
+    "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
+   }
+  },
+  {
+   "id": "lx-kh",
+   "name": "K×H音源",
+   "version": "1.7.17",
+   "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.289",
+   "sha256": {
+    "manifest.json": "b5c0b8528d397fa81d9f1663194dbfca22b40d99f0d11f16a35ade99dd1d0801",
+    "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
+   }
+  },
+  {
+   "id": "lx-dialen",
+   "name": "Diale音源",
+   "version": "1.0.11",
+   "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.290",
+   "sha256": {
+    "manifest.json": "ce7583c0fe52b824353cfaaed642db191ebd39b5747b9a6d0c7532b68bbae877",
+    "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
+   }
   }
  ]
 }
