@@ -708,10 +708,10 @@
    "adult": false,
    "category": "live",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.286",
+   "tag": "v2.0.291",
    "sha256": {
     "manifest.json": "ee72a82e50222a9fce9be94fd5123a1214c5e3e0ad46614ca566481281095437",
-    "main.js": "947927efb069a6be9f6231af6a114020b4cafe60954e70a81400dd22a5be5d35"
+    "main.js": "ce428ff5a28a5b6c42b27d86f2f7052953b7422591957e6e98a1b2faf0d0c2a9"
    }
   },
   {
@@ -723,9 +723,9 @@
    "adult": false,
    "category": "music",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.287",
+   "tag": "v2.0.292",
    "sha256": {
-    "manifest.json": "b3071dfc718f648a2d1c5a3a9f4546ae13ac2c21027422c4721e3166d7ba7f85",
+    "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
     "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
    }
   },
@@ -738,9 +738,9 @@
    "adult": false,
    "category": "music",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.288",
+   "tag": "v2.0.293",
    "sha256": {
-    "manifest.json": "8abf8d74cb71b4962b1df97c53a4e506e0149cc4c93f1c3701723e9367798904",
+    "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
     "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
    }
   },
@@ -753,9 +753,9 @@
    "adult": false,
    "category": "music",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.289",
+   "tag": "v2.0.294",
    "sha256": {
-    "manifest.json": "b5c0b8528d397fa81d9f1663194dbfca22b40d99f0d11f16a35ade99dd1d0801",
+    "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
     "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
    }
   },
@@ -768,9 +768,9 @@
    "adult": false,
    "category": "music",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.290",
+   "tag": "v2.0.295",
    "sha256": {
-    "manifest.json": "ce7583c0fe52b824353cfaaed642db191ebd39b5747b9a6d0c7532b68bbae877",
+    "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
     "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
    }
   }
