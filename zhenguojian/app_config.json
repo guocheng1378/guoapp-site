@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2462,
-        "version": "0.2.207-2462",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.207-2462/0.2.207-2462-arm64-v8a.apk",
-        "notes": "音源 init 超时放宽、模块公共镜像域名放行、账号快照缓存；随 0.2.206 的体积优化与修复。"
+        "build": 2463,
+        "version": "0.2.208-2463",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.208-2463/0.2.208-2463-arm64-v8a.apk",
+        "notes": "找茬清单 8 条修复（#44-#50）+ 云备份数据安全：\n\n- 云备份冲突重推不再静默覆盖其他设备的档案/设置/模块配置（#47）\n- 观看历史删除墓碑：本地删除不再被云备份启动合并「复活」（#51）\n- 启动同步跳过条件修复，不再每次启动白拉云端（#48）\n- 演员页续扫失败后页脚可重试，不再卡「正在扫描」（#50）\n- 追剧页/云书架/下载合集/听歌播放/相关剧集页错误提示统一友好化（#44 #46 #49）\n- 创作者作品页「加载更多」失败给轻提示并保留重试（#45）\n- 红果预约列表取消改走官方订阅删除接口（配套模块 1.0.67 热更）"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
