@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.66",
+      "version": "1.0.67",
       "description": "红果短剧（1.0.67 预约取消修复：列表页取消改走官方订阅删除接口并回读校验，待上线预约可正常取消；此前取消借用详情页接口传剧集编号，官方返回成功但订阅记录未删；1.0.66 详情封面修复：series_cover 的带签名 novel-pic HEIC 统一重写为 p3-novel.byteimg.com 的 shrink JPEG，详情页封面不再空白）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.271",
+      "tag": "v2.0.308",
       "sha256": {
-        "manifest.json": "7fe732b6cca7cbf77ce93810d7d59d83134b851f057bd481b81ef21862ac18fe",
-        "main.js": "5583758d9a1a6fb8fdd210bcc4dd8321ef1b2ff22b372a4f753f1fb1dce785c2"
+        "manifest.json": "cfd155ecaec8503638d3d72feaa0c04b740745ee85ea67680bd3968af46a8563",
+        "main.js": "a72c9ba2e5dc0080e0fef086aa00758fea5dcbd9613915ffd5339545bbc35e64"
       }
     },
     {
