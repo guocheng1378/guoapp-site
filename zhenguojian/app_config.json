@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2461,
-        "version": "0.2.206-2461",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.206-2461/0.2.206-2461-arm64-v8a.apk",
-        "notes": "体积优化：剔除 quic-go 依赖、清理死代码、归并音乐解析器；修复演员页自动续扫无上限、音乐下载任务无法取消。"
+        "build": 2462,
+        "version": "0.2.207-2462",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.207-2462/0.2.207-2462-arm64-v8a.apk",
+        "notes": "音源 init 超时放宽、模块公共镜像域名放行、账号快照缓存；随 0.2.206 的体积优化与修复。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
