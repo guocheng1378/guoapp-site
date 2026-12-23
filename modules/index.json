@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.83",
-      "description": "红果短剧（1.0.83：修「持久详情缓存完全没生效」—— 宿主 jsLoadState 有 256KB 单文件上限，1.0.79-1.0.82 把全部详情塞进单个 hg.detail.json（31 部 6021 集 = 1.2MB），宿主直接丢弃返回空串，所以缓存写了也读不回来，用户反馈「还是不行」。现在改为分片存储：hg.d.0 / hg.d.1 / …，每片 <= 180KB（宿主上限 256KB），读写遍历全部分片合并；guoapp->真果鉴 同步脚本同步改为写分片。实测：24 部 / 4443 集 → 5 个分片，最大 197KB。保留 1.0.82 取消 browserFingerprint 声明（对齐多多红果 DQ 的传输通道）；1.0.80 详情空包熔断；1.0.79 冷却期内有缓存就用 + 引擎空包重试 + 冷却起始 5 分钟；1.0.78 详情引擎优先、取流 dqmulti 首通道、空包不再烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
+      "version": "1.0.84",
+      "description": "红果短剧（1.0.84：详情改走「全量分集目录」端点 —— 这是「发现页的新剧打不开」的正解。2026-12-24 07:04 实测：官方 video_detail 端点被单独风控（HTTP 200 零字节），但**同一台主机、同一设备号、同一个出口 IP** 的 GET /reading/bookapi/directory/all_items/v?book_id=<seriesId> 正常返回：《灵葫仙缘：凡夫问道》HTTP 200、287154 字节、data.item_data_list = 1000 条分集（item_id 是数字 vid、title 是「第N集」），data.book_info 带剧名。item_id 与 guoapp 播放日志里的 videoId 完全一致，可直接喂给取流通道的 mixed_video_id_map。实测详情 1 个请求 → 1000/820/475 集；目录给的 vid 喂 dqmulti 取流 → 1080p + cencKey 全通。现在详情顺序：目录通道 → 引擎 video_detail → 模块 video_detail（后两者仅兜底）。保留 1.0.83 持久详情缓存分片存储（宿主 jsLoadState 单文件 256KB 上限）；1.0.80 详情空包熔断；1.0.79 冷却期内有缓存就用；1.0.78 取流 dqmulti 首通道、空包不烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.329",
+      "tag": "v2.0.330",
       "sha256": {
-        "manifest.json": "cdc3ccde1f23b504c28ede7f837df66a683ae20941daa70ec2c23d769cab89f7",
-        "main.js": "aa88217e750e4eb85ff45a18a599a7081acce4fd38e391ef16c26151516d723b"
+        "manifest.json": "0984446d3bba27f659a6ba5a5cdfd51edc56307f63c215c3d9629bed3394b361",
+        "main.js": "0d15c50e6f338bbb141de5c82d16f1ef606f4ce44a75d0a15e21ce5dab9f45d3"
       }
     },
     {
