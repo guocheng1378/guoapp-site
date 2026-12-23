@@ -627,16 +627,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.60",
-      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.60 修「面板只能出一个官方线路」：起播只兑 1 张票，线路面板首屏就用起播那句 plan 渲染 = 只有 1 条官方线，后台补兑要十几秒才回来。现起播（resolveMedia）直接兑 4 张官方票（间隔 800→500ms），起播 plan 自带 4 条官方线、面板打开即见；详情页 detail() 仍只兑 1 张不拖慢详情。routes() 面板补兑每次最多 4 张（12s 节流代替 60s），可连续开面板把剩余官方票补齐；撞 429 或连败 3 次仍停手留 pending。承接 1.6.59：去掉 ROUTE_LIMIT=5 截断返回整表、兑票 view=compact、直链签名过期回源）",
+      "version": "1.6.61",
+      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.61 修「4K 打不开/等几十秒才退回 1080」：①分段 403 探针从只看首段扩到前 3 段——专享4K-Y 首段 200、第 2 段起 403（云存储繁忙）旧探针放行，现在当场判死 30 分钟冷却；②4K 线加吞吐探测：清单 BYTERANGE 算所需码率（4K海外-官方C 需 ~421KB/s），512KB Range 实测首段速度，不够（实测 p3.wikjdd.cn 仅 55~120KB/s）或 5s 超时即记 15 分钟慢速冷却；③4K 冷却时 defaultLine 跳过它落回 1080 官方线，起播不再赌 4K 卡 39 秒。承接 1.6.60：起播兑 4 张官方票、面板整表；1.6.59：去掉 5 条截断、view=compact、直链签名过期回源）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.310",
+      "tag": "v2.0.311",
       "sha256": {
-        "manifest.json": "faab5e54950bc679ea59b4ff61704204ac27a1fb89c4d17da64b2f558a680f56",
-        "main.js": "a19f62ea9c2a81c84f90648d0a8d595b287ddd8237d74c2728ff9ee20620b279"
+        "manifest.json": "e75ef15eb0987835c345f3c11ec044f758f0b18f805dcbaaa00a727dafb51c66",
+        "main.js": "ff132fd95b01218bcd6abe00ffc19c87bd6e7ff100e8be407f6c5785c443d9b2"
       }
     },
     {
