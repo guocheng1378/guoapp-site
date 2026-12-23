@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.69",
-      "description": "红果短剧（1.0.69 修「设备号卡死在新生儿号」：1.0.68 只在轮换时想切回共享种子号，但被 rotatePause 冷却挡住、且 applySeedDevice 见 registered=true 就早退——设备持久缓存里 deviceId 已是新注册的新生儿号（官方观察期一律空包），重启也回不来。现在：applySeedDevice 只要 deviceId≠种子号就强制对齐；rotateAfterEmpty 先切种子号再过冷却闸门；注册成功也不再把新生号写进主设备。1.0.68 其余：注册失败/冷却期退回种子号、章节 ID 无效但带 http 直链时用直链、v1_ 识别 trim+放宽）",
+      "version": "1.0.70",
+      "description": "红果短剧（1.0.70 切集卡顿修复：每集 resolve 要 4.5s——取流链路先串行撞 engine 的 4 条 video_model 路由 + simple + player 共 7 个空包 200，最后 video_tab 才返回数据；现在记住最近一次成功的通道并提到最前，1 次请求搞定（真机同网络复测 2.7s→0.28s，手机上约 4.5s→0.5s）。1.0.69 设备号卡死新生儿号修复；1.0.68 章节 ID 兜底）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.314",
+      "tag": "v2.0.315",
       "sha256": {
-        "manifest.json": "11f0ae7e66eb96f58bab0f61b311f520cbc04272f12d436bd7fe33c2a7778e24",
-        "main.js": "1232fa0655f712069820f6889c1750c58eda322d635d0dda3a8791cd712fc094"
+        "manifest.json": "483535696a33cb98c249e1ee8bff707f0801dff22d10e1c5e6f07aca1f0b6bcb",
+        "main.js": "13f360dcbcfcc3330683201c4eddfa4558047f977ec98b776b96200cd5574cfa"
       }
     },
     {
