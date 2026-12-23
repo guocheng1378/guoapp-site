@@ -642,15 +642,15 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.81",
-      "description": "红果短剧（1.0.81：兼容宿主 loadState 两种返回形态（原始 JSON 字符串 / 已解析对象），保证模块自有持久详情缓存（hg.detail，TTL 7 天、LRU 3000 部）一定能读回来。2026-12-24 05:15-05:45 真机实测：官方 video_detail 端点对单个 IP 极敏感——宿主真果鉴跑一次「检测」为 1079 部剧各拉一次详情，直接把端点打进限流窗口（几十个请求即触发）；但取流端点（multi_video_model）很宽松——guoapp 05:33-05:36 连续播 15+ 集红果全部正常。两个 App 共用同一出口 IP（1.196.144.56），guoapp 的详情缓存（多多红果 1.0.18-DQ，24 部/4225 集）与本模块 entry 结构兼容，已由同步脚本灌入本模块持久缓存——从此限流窗口内照样能开剧（零请求命中）。保留 1.0.80：详情空包熔断（30 秒内后续详情零网络请求，一次批量最多 3 个请求）；保留 1.0.79：持久详情缓存、冷却期内有缓存就用、引擎空包重试 1 次、fqnovel 兜底只试 1 次、冷却起始 5 分钟；保留 1.0.78：详情引擎优先、取流 dqmulti 首通道、空包不再烧新设备号。登录仍与本问题无关——多多红果全程匿名出流）",
+      "version": "1.0.82",
+      "description": "红果短剧（1.0.82：对齐多多红果 1.0.18-DQ 的传输通道 —— 取消 browserFingerprint 声明。2026-12-24 06:00-06:20 定案：宿主真果鉴的浏览器指纹通道（Chrome-150 指纹 + 一整套浏览器头）只对「清单里声明了 browserFingerprint 的模块」生效（native/core/network_browser.go: browserTransportModuleHostMatches）；声明了 → hosts 里的 POST 全部走指纹通道，不声明 → 走 Go 原生 TLS。多多红果的 DQ 清单 **没有** browserFingerprint 字段，它的 video_detail 走原生 TLS —— 这正是它能拉成功的关键。我们从 1.0.66 起一直声明 browserFingerprint=true，详情走指纹通道，官方 video_detail 端点对该指纹直接回空包（真机 06:12 抓到：握手 39 字节即被 RST）。取消声明后，video_detail 与取流都回到原生 TLS —— 04:32 在 Linux 侧用 curl（原生 TLS）实测同一端点HTTP 200、647987 字节、1000 集全量，已验证可行。保留 1.0.81：模块自有持久详情缓存（hg.detail.json，TTL 7 天、LRU 3000 部，限流窗口内零请求命中）、冷却期内有缓存就用、详情空包熔断、guoapp→真果鉴 详情缓存自动同步（cron */7）；保留 1.0.78：详情引擎优先、取流 dqmulti 首通道、空包不再烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.326",
+      "tag": "v2.0.327",
       "sha256": {
-        "manifest.json": "53e278a0e15abbdb900a40fc81b608eaa8e27f16e867aed03870d16186b42bcb",
+        "manifest.json": "0b39e8e037a921ca3bd3a6abc29ad26b357c321effabdde0bd81b439912d6baf",
         "main.js": "83f6804469fbf9e8a54af561f9b17b42700690754082667b3b146d273a30bdbc"
       }
     },
