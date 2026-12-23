@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.68",
-      "description": "红果短剧（1.0.68 设备风控修复：App 接口空包/设备注册失败时优先切回清单烧入的共享种子设备（成熟号），不再轮换到新注册的「新生儿号」原地空包（真机 12-23 空包 30+ 次就是它）；已在共享号上仍空包则原地冷却 10 分钟不注册新号；注册失败/注册冷却期退回共享号不判死；章节 ID 解析不出但带 http 直链（网页试看）时直接用直链，不再抛「章节 ID 无效」。1.0.67 预约取消修复；1.0.66 详情封面修复）",
+      "version": "1.0.69",
+      "description": "红果短剧（1.0.69 修「设备号卡死在新生儿号」：1.0.68 只在轮换时想切回共享种子号，但被 rotatePause 冷却挡住、且 applySeedDevice 见 registered=true 就早退——设备持久缓存里 deviceId 已是新注册的新生儿号（官方观察期一律空包），重启也回不来。现在：applySeedDevice 只要 deviceId≠种子号就强制对齐；rotateAfterEmpty 先切种子号再过冷却闸门；注册成功也不再把新生号写进主设备。1.0.68 其余：注册失败/冷却期退回种子号、章节 ID 无效但带 http 直链时用直链、v1_ 识别 trim+放宽）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.313",
+      "tag": "v2.0.314",
       "sha256": {
-        "manifest.json": "6de763442bebf0bd7152aa352e25547f5608c28b8aaa0a5cb3cd117b18e8b391",
-        "main.js": "8c187751db4b933cc8cb1814fe0f9a88cf14219175c4e163033a352f5931b86b"
+        "manifest.json": "11f0ae7e66eb96f58bab0f61b311f520cbc04272f12d436bd7fe33c2a7778e24",
+        "main.js": "1232fa0655f712069820f6889c1750c58eda322d635d0dda3a8791cd712fc094"
       }
     },
     {
