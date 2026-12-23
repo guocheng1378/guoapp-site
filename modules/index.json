@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.67",
-      "description": "红果短剧（1.0.67 预约取消修复：列表页取消改走官方订阅删除接口并回读校验，待上线预约可正常取消；此前取消借用详情页接口传剧集编号，官方返回成功但订阅记录未删；1.0.66 详情封面修复：series_cover 的带签名 novel-pic HEIC 统一重写为 p3-novel.byteimg.com 的 shrink JPEG，详情页封面不再空白）",
+      "version": "1.0.68",
+      "description": "红果短剧（1.0.68 设备风控修复：App 接口空包/设备注册失败时优先切回清单烧入的共享种子设备（成熟号），不再轮换到新注册的「新生儿号」原地空包（真机 12-23 空包 30+ 次就是它）；已在共享号上仍空包则原地冷却 10 分钟不注册新号；注册失败/注册冷却期退回共享号不判死；章节 ID 解析不出但带 http 直链（网页试看）时直接用直链，不再抛「章节 ID 无效」。1.0.67 预约取消修复；1.0.66 详情封面修复）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.308",
+      "tag": "v2.0.313",
       "sha256": {
-        "manifest.json": "cfd155ecaec8503638d3d72feaa0c04b740745ee85ea67680bd3968af46a8563",
-        "main.js": "a72c9ba2e5dc0080e0fef086aa00758fea5dcbd9613915ffd5339545bbc35e64"
+        "manifest.json": "6de763442bebf0bd7152aa352e25547f5608c28b8aaa0a5cb3cd117b18e8b391",
+        "main.js": "8c187751db4b933cc8cb1814fe0f9a88cf14219175c4e163033a352f5931b86b"
       }
     },
     {
