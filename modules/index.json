@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.71",
-      "description": "红果短剧（1.0.71 取流限流保护：红果取流接口有很紧的频率限制，打狠了网关会回 HTTP200 空包，十几分钟才恢复（真机 01:25–01:40 CST 实测，空包期间详情接口仍正常）。现在：播放端点全回空包即判限流、写 2 分钟取流冷却并给出可读文案（不再连环重试/换设备狂打）；冷却期内零请求直接失败；视频端点自限 15 次/分钟。1.0.70 取流通道记忆（切集 0.3s）；1.0.69 设备号回共享种子号）",
+      "version": "1.0.72",
+      "description": "红果短剧（1.0.72 取流默认走 video_tab：1.0.70 只记住成功通道，冷启动/App 重启后的首次（常常正是预载器解析下一集）仍要先空撞 engine 4 条 video_model 路由+simple+player 共 7 个 HTTP200 空包才轮到video_tab——取流端点有限流，这批白打的请求就是加压源。现默认顺序 tab→engine→simple→player，一次 resolve 最多 1 个请求；成功通道继续记住；tab 回空包立刻判限流进 2 分钟冷却（1.0.71））",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.316",
+      "tag": "v2.0.317",
       "sha256": {
-        "manifest.json": "90548e209f00c3644b0c19638f201f89fda89f45dfdeda3b676587238f624ad0",
-        "main.js": "d53500bf8273e1e45aa476771ed16a03fd3acaab9d6a314c260959b627684627"
+        "manifest.json": "bde0b06bfd62aee3ad1dcf5662f2c70d9e3ac0a53211b043100523cf99b9fce8",
+        "main.js": "8873d4604bf3513bc649f6f4aacce8e5992117289ff4e2e0aa9092f206b90305"
       }
     },
     {
