@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.82",
-      "description": "红果短剧（1.0.82：对齐多多红果 1.0.18-DQ 的传输通道 —— 取消 browserFingerprint 声明。2026-12-24 06:00-06:20 定案：宿主真果鉴的浏览器指纹通道（Chrome-150 指纹 + 一整套浏览器头）只对「清单里声明了 browserFingerprint 的模块」生效（native/core/network_browser.go: browserTransportModuleHostMatches）；声明了 → hosts 里的 POST 全部走指纹通道，不声明 → 走 Go 原生 TLS。多多红果的 DQ 清单 **没有** browserFingerprint 字段，它的 video_detail 走原生 TLS —— 这正是它能拉成功的关键。我们从 1.0.66 起一直声明 browserFingerprint=true，详情走指纹通道，官方 video_detail 端点对该指纹直接回空包（真机 06:12 抓到：握手 39 字节即被 RST）。取消声明后，video_detail 与取流都回到原生 TLS —— 04:32 在 Linux 侧用 curl（原生 TLS）实测同一端点HTTP 200、647987 字节、1000 集全量，已验证可行。保留 1.0.81：模块自有持久详情缓存（hg.detail.json，TTL 7 天、LRU 3000 部，限流窗口内零请求命中）、冷却期内有缓存就用、详情空包熔断、guoapp→真果鉴 详情缓存自动同步（cron */7）；保留 1.0.78：详情引擎优先、取流 dqmulti 首通道、空包不再烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
+      "version": "1.0.83",
+      "description": "红果短剧（1.0.83：修「持久详情缓存完全没生效」—— 宿主 jsLoadState 有 256KB 单文件上限，1.0.79-1.0.82 把全部详情塞进单个 hg.detail.json（31 部 6021 集 = 1.2MB），宿主直接丢弃返回空串，所以缓存写了也读不回来，用户反馈「还是不行」。现在改为分片存储：hg.d.0 / hg.d.1 / …，每片 <= 180KB（宿主上限 256KB），读写遍历全部分片合并；guoapp->真果鉴 同步脚本同步改为写分片。实测：24 部 / 4443 集 → 5 个分片，最大 197KB。保留 1.0.82 取消 browserFingerprint 声明（对齐多多红果 DQ 的传输通道）；1.0.80 详情空包熔断；1.0.79 冷却期内有缓存就用 + 引擎空包重试 + 冷却起始 5 分钟；1.0.78 详情引擎优先、取流 dqmulti 首通道、空包不再烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.328",
+      "tag": "v2.0.329",
       "sha256": {
-        "manifest.json": "0b39e8e037a921ca3bd3a6abc29ad26b357c321effabdde0bd81b439912d6baf",
-        "main.js": "0138070d7a43f451da31e38e0185bbf35be40093f7f0e41b90eb3f40692510a8"
+        "manifest.json": "cdc3ccde1f23b504c28ede7f837df66a683ae20941daa70ec2c23d769cab89f7",
+        "main.js": "aa88217e750e4eb85ff45a18a599a7081acce4fd38e391ef16c26151516d723b"
       }
     },
     {
