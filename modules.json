@@ -643,7 +643,7 @@
       "id": "hongguo",
       "name": "红果",
       "version": "1.0.72",
-      "description": "红果短剧（1.0.72 取流默认走 video_tab：1.0.70 只记住成功通道，冷启动/App 重启后的首次（常常正是预载器解析下一集）仍要先空撞 engine 4 条 video_model 路由+simple+player 共 7 个 HTTP200 空包才轮到video_tab——取流端点有限流，这批白打的请求就是加压源。现默认顺序 tab→engine→simple→player，一次 resolve 最多 1 个请求；成功通道继续记住；tab 回空包立刻判限流进 2 分钟冷却（1.0.71））",
+      "description": "红果短剧（1.0.73 限流退避加深：1.0.72 取流已经只剩 1 个请求，但空包时 appRequest 仍按 retries 重试 3 轮（实测一次失败 11.6s、多发 3 个包），而且 2 分钟冷却太短——冷却一过用户再点又打一发，把限流窗口续上（真机 01:25 起 40 分钟没恢复）。现在：取流端点回空包首包即停不再重试/换设备；连续空包冷却递增 2→5→10→20→30 分钟（成功一次即清零）；提示带具体分钟数）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
