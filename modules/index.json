@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.72",
+      "version": "1.0.73",
       "description": "红果短剧（1.0.73 限流退避加深：1.0.72 取流已经只剩 1 个请求，但空包时 appRequest 仍按 retries 重试 3 轮（实测一次失败 11.6s、多发 3 个包），而且 2 分钟冷却太短——冷却一过用户再点又打一发，把限流窗口续上（真机 01:25 起 40 分钟没恢复）。现在：取流端点回空包首包即停不再重试/换设备；连续空包冷却递增 2→5→10→20→30 分钟（成功一次即清零）；提示带具体分钟数）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.317",
+      "tag": "v2.0.318",
       "sha256": {
-        "manifest.json": "bde0b06bfd62aee3ad1dcf5662f2c70d9e3ac0a53211b043100523cf99b9fce8",
-        "main.js": "8873d4604bf3513bc649f6f4aacce8e5992117289ff4e2e0aa9092f206b90305"
+        "manifest.json": "9b9f332f5b500ccdf020e3a4307833abfe60a8a7443d2ddc68e4866a20f8c1ed",
+        "main.js": "f53797a5518798b5ce8162f0753215e278c14ba2ddfb1f8acfbd92eb62bc4cc9"
       }
     },
     {
