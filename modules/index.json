@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.74",
+      "version": "1.0.75",
       "description": "红果短剧（1.0.75：详情回落网页时也拦「只拿到试看集」——网页 vid_list 只有 accessible_episode_cnt 集（实测 5 集 vs episode_cnt 84），App 详情接口非空失败（如 110001 风控）时旧逻辑会把 5 集当完整详情写进缓存。现网页兜底若 vid 数 < episode_cnt 同样按限流处理：记详情冷却（2→5→10→20→30 递增）、报可读错误、不写 5 集；episode_cnt 真等于集数时才落网页兜底。1.0.74 video_detail 空包首包即停+详情冷却；1.0.73 取流冷却递增；1.0.72 video_tab 默认第一）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.319",
+      "tag": "v2.0.320",
       "sha256": {
-        "manifest.json": "467043e7a96d83629515b7ac535f9805d6690588b4981dd13ec3ace973e9a488",
-        "main.js": "1a418c0cc50b5bdd4207f42fe7b329f0c293767e5782a3af637a48110544ed6d"
+        "manifest.json": "6ccdaef7e429175eb06aabe0e721bf369cf48db3cd343be6bf23438df45f4869",
+        "main.js": "ac9c46b7c5a75e3aadbcadf6334bc1f0e19503545bc90421a3af92e3c6d1e6e2"
       }
     },
     {
