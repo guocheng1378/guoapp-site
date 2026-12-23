@@ -627,16 +627,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.59",
-      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.59 对齐官方 web 客户端：①线路表不再按 5 条截断，事故现场「线路面板只有 5 条 1080」就是 routes() 的 slice(0,5) 与补兑 officials<5 闸门——现返回整表（官方线路 N 条 + 第三方线路全量，按官方同样顺序：官方 1080 优先/权重降序）；②补兑改为把 pending 里的官方票全部补完（连败 3 次或撞 429 立刻停手，余票留待下次），兑票请求对齐官方 view=compact；③详情首集改用 start 口径（只兑 1 张，避免打开详情 9 连兑撞限流）；④官方直链签名过期（Expires/x-expires 已过，实测爱奇艺链只活十几秒）时缓存判过期回源重 resolve，不再拿过期链起播落到三方）",
+      "version": "1.6.60",
+      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.60 修「面板只能出一个官方线路」：起播只兑 1 张票，线路面板首屏就用起播那句 plan 渲染 = 只有 1 条官方线，后台补兑要十几秒才回来。现起播（resolveMedia）直接兑 4 张官方票（间隔 800→500ms），起播 plan 自带 4 条官方线、面板打开即见；详情页 detail() 仍只兑 1 张不拖慢详情。routes() 面板补兑每次最多 4 张（12s 节流代替 60s），可连续开面板把剩余官方票补齐；撞 429 或连败 3 次仍停手留 pending。承接 1.6.59：去掉 ROUTE_LIMIT=5 截断返回整表、兑票 view=compact、直链签名过期回源）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.309",
+      "tag": "v2.0.310",
       "sha256": {
-        "manifest.json": "cac6cfd8f65c552edc43ca656889c5246a41475fba9ccd6e4ce782727a81d8f3",
-        "main.js": "3aeaded59e5ecd6f6fc8d2c9a72aaec26ace6922a784963dcf4984ac666d7e96"
+        "manifest.json": "faab5e54950bc679ea59b4ff61704204ac27a1fb89c4d17da64b2f558a680f56",
+        "main.js": "a19f62ea9c2a81c84f90648d0a8d595b287ddd8237d74c2728ff9ee20620b279"
       }
     },
     {
