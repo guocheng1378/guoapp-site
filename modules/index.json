@@ -627,16 +627,16 @@
     {
       "id": "dongpiandi",
       "name": "真果·鉴",
-      "version": "1.6.58",
-      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.58 修「面板只有 1 条官方线」：起播只兑 1 张票后直接 break，其余官方票据没进 pending 被整批丢掉；面板 routes() 见 pending 为空就不补兑，只剩起播那条 4K海外-官方C。现改为预算用尽时把余票全部挂 pending，面板打开即补兑出 1080P 专享/官方S/Z 等官方线。1.6.57 修「看不到 4K 线路」：失效会话静默降级成游客，探针不再受退避阻挡 + 会话降级主动重登；1.6.56 起播兑票预算降到 1 张）",
+      "version": "1.6.59",
+      "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.59 对齐官方 web 客户端：①线路表不再按 5 条截断，事故现场「线路面板只有 5 条 1080」就是 routes() 的 slice(0,5) 与补兑 officials<5 闸门——现返回整表（官方线路 N 条 + 第三方线路全量，按官方同样顺序：官方 1080 优先/权重降序）；②补兑改为把 pending 里的官方票全部补完（连败 3 次或撞 429 立刻停手，余票留待下次），兑票请求对齐官方 view=compact；③详情首集改用 start 口径（只兑 1 张，避免打开详情 9 连兑撞限流）；④官方直链签名过期（Expires/x-expires 已过，实测爱奇艺链只活十几秒）时缓存判过期回源重 resolve，不再拿过期链起播落到三方）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.307",
+      "tag": "v2.0.309",
       "sha256": {
-        "manifest.json": "3b20bd601c198030849cd16dc14cb1b169318e156d73f40e87fee615836e4e23",
-        "main.js": "b5941122cc2f08ed76a1c8b1be23a680a7165cbb39ce744b01322c8d17ccbfb6"
+        "manifest.json": "cac6cfd8f65c552edc43ca656889c5246a41475fba9ccd6e4ce782727a81d8f3",
+        "main.js": "3aeaded59e5ecd6f6fc8d2c9a72aaec26ace6922a784963dcf4984ac666d7e96"
       }
     },
     {
