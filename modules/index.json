@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.76",
-      "description": "红果短剧（1.0.76：设备策略改为「新注册号」模式，对齐可用的多多红果 1.0.18-DQ——不再钉死已被风控的共享种子号 3797027467306471；清单去掉 config.sharedDevice、加 config.deviceMode=fresh74532，启动时一次性清空旧设备/冷却并改走 log.snssdk.com 明文注册（74532 档案）；空包立即换新注册设备重试（最多 3 次，同 DQ），详情先走模块自有 video_detail（fqnovel 主机，74532 签名）再回落引擎；其余 1.0.75 的防 5 集试看/冷却逻辑保留）",
+      "version": "1.0.77",
+      "description": "红果短剧（1.0.77：取流新增「dqmulti」通道放第一位，逐字节对齐多多红果 1.0.18-DQ 实测可用的 sinfonline-multi 路线——POST api5-normal-sinfonlineb.fqnovel.com/novel/player/multi_video_model/v1/，74532 档案 query（cdid/pv_player/rom_version…）+ public 档 V5 签名（X-Khronos/X-Helios/X-Medusa/X-Argus/X-Ladon/X-Gorgon）；guoapp 2.4.1 日志 03:04/03:39 实测 video_model 回空包而这条 multi 路线回 19–24KB 成功。其余保留 1.0.76：新注册号模式（无共享种子号）、空包换新设备重试、详情 video_detail→引擎兜底、防 5 集试看与冷却递增）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.321",
+      "tag": "v2.0.322",
       "sha256": {
-        "manifest.json": "bb98b832b4cb1294bcec6767716d8af57dab132b7d83b037edabd4d53f8fa043",
-        "main.js": "fbb725a1bbe2b0db496f0cf840cc5c61146dea4d84f7a122c14f13dd0dd05454"
+        "manifest.json": "b2ed1fb4fce8f1ce172caec39bdd335890503ab75dcd02bc7020b476a125b472",
+        "main.js": "040e7f7f33ab8ff58ccf1331e78915df77807f61d111b20114ebfade816f1b8c"
       }
     },
     {
