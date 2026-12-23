@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.77",
+      "version": "1.0.78",
       "description": "红果短剧（1.0.78：修 1.0.76/1.0.77 引入的「详情只有几集 / 取流失败」回归。2026-12-24 04:20-04:50 真机实测：①模块自有 video_detail（fqnovel 主机 + 74532 签名）恒 HTTP 403/空包，换 3 个新注册号、升 UA/版本全无效；②引擎通道（reading.snssdk.com + 73932 档案 + 明文注册设备）实测 HTTP 200、647987 字节、video_list=1000 集全量列表，网页兜底只有 accessible_episode_cnt=3 集试看；③官方对新注册设备号有观察期（video_detail/multi_video_model 恒回空包），成熟号正常。据此三处修正：详情改回「引擎优先 → 模块 video_detail 兜底」（1.0.76 改成模块优先且空包即 throw，等于废掉唯一能出全集的引擎通道）；取流链 video_tab 空包不再提前终止，继续试 engine/simple/player（实测同时刻 video_tab 仍能出 1080p+cencKey）；空包不再立刻注册新设备号（复用当前号，达阈值才轮换且只回退成熟种子号），并改用共享成熟设备号清单；换种子号时一并清掉旧的详情/取流冷却标记。登录与本问题无关——多多红果全程匿名出流）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.322",
+      "tag": "v2.0.323",
       "sha256": {
-        "manifest.json": "b2ed1fb4fce8f1ce172caec39bdd335890503ab75dcd02bc7020b476a125b472",
-        "main.js": "040e7f7f33ab8ff58ccf1331e78915df77807f61d111b20114ebfade816f1b8c"
+        "manifest.json": "680f8e0e049de3417a83e084ed611a4dfadddb882fae6293deef2b86eb273538",
+        "main.js": "f441ec6256783f91e18b33f30db2d60c859a08f68229a371ee567d35aa2e8446"
       }
     },
     {
