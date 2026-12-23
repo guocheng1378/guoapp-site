@@ -648,10 +648,10 @@
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.327",
+      "tag": "v2.0.328",
       "sha256": {
         "manifest.json": "0b39e8e037a921ca3bd3a6abc29ad26b357c321effabdde0bd81b439912d6baf",
-        "main.js": "83f6804469fbf9e8a54af561f9b17b42700690754082667b3b146d273a30bdbc"
+        "main.js": "0138070d7a43f451da31e38e0185bbf35be40093f7f0e41b90eb3f40692510a8"
       }
     },
     {
