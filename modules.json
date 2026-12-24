@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.106",
-      "description": "红果短剧（1.0.106：弹幕改用 guoapp 方法 —— Ht 签名 + 74332 协议版本 + 多 host 轮换）：1.0.95 起弹幕走的是旧 signComment 通道（X-Gorgon 8404 注释），服务端回 110001「未知异常」→ 弹幕不显示。现按 guoapp（hongguo.js fetchAppDanmakuRaw / lo）实现：Ht 签名 POST /novel/commentapi/comment/list/<vid>/v1/，协议版本 74332（7.4.3.32）+ UA com.phoenix.read/74332；4 个 host 轮换（sinfonlineb/sinfonlinea/api5-normal.fqnovel/reading.snssdk）；设备取好号/detailPool；有账号登录态时带 Cookie；同窗口按 cursor 连拉最多 4 页合并，30 秒窗口兜底 next。实测万妖图录第1集：0-30s 17 条（0.65s，2 次请求）；0-109s 39 条。保留 1.0.105 账号/多季/演员 与全链路 App 接口。",
+      "version": "1.0.107",
+      "description": "红果短剧（1.0.107：剧评也改走 guoapp 的 Ht 方式 —— 1.0.16 的 signComment 通道回 110001）：把 1.0.106 弹幕用的 Ht 评论请求抽成 hgCommentHtPost（Ht 签名 + 74332 + 4 host 轮换 + 设备池 + 登录 Cookie），剧评 reviews() 改用它（comment_source 1/server_channel 34/group_type 1/comment_type 2，lc 101），游标分页与解析不变。实测万妖图录：第1页 21 条 total 3829 hasMore true；第2页 20 条；一念善良 4 条 total 4。弹幕 1.0.106 仍正常。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.355",
+      "tag": "v2.0.356",
       "sha256": {
-        "manifest.json": "fb97acb1facf0328cbc18feb81faea1c545d88314af0779f3241a020c2fc157f",
-        "main.js": "b6c8ea903fe04279111db79eb61efe100ac5604e2db019ffbc9ac8e03062023f"
+        "manifest.json": "63e6915ae889d7725d3218ada753122a06fe9fca11d57569d2d76dab7910feac",
+        "main.js": "3a7dfe822a1db46f4da08471b0c10e8fd633cdfcb04a4088cf56df93b810eb0e"
       }
     },
     {
