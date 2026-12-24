@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.102",
-      "description": "红果短剧（1.0.102：整条内容链路改走官方 App 接口，不再走网页 HTML —— 之前慢是因为多个环节回退 hongguoduanju.com 网页）：1) Ht 签名统一用 App 73932 协议版本，landpage 分类/题材、search/tab、plan/v 榜单、推荐、seriesPack 都回真数据；2) 详情 video_detail 主设备号被风控回 110001 时自动切辅助设备号（并记好号优先），拿全量 numeric 分集；3) 搜索联想/名称改 App search/suggest/v（原走网页 /incent_resource/suggestion）；4) 分类页移除「网页优先」捷径，正常走 App landpage；5) extraMetadata / seasonDrama 不再抓网页 /detail 取上线日期，改 seriesPack 的 publish_time；onlineDate 兜底 detail create_time；6) 榜单 32 个榜全部 plan/v 走 App（0 次网页请求），分页 cell/change 正常；7) 并入 1.0.101：详情 App 链路失败时直接抛明确错误，不再返回网页试看分集（失败不缓存，避免宿主把错分集缓存 24h）。网页抓取仅保留 App 彻底失败时的最后兜底。保留 1.0.100 分类分组、1.0.99 好号回退、1.0.98 最高画质档、1.0.97 Ht 详情）",
+      "version": "1.0.103",
+      "description": "红果短剧（1.0.103：设备状态跨模块升级持久化 + 整条链路走官方 App 接口）：宿主升级模块会清空 module-cache（设备号也在其中），导致每次更新都重新注册新号、新号 video_detail 处于 110001 观察期、详情失败；现把设备状态写到模块 state/ 目录的 hg.device.json（宿主保留 state/），升级后自动恢复原设备号与最近成功的好号（详情直接走好号，不再每次吃 110001）。同时 1.0.102 的全链路 App 化保留：Ht 签名统一 73932 协议版本（分类/题材/搜索/榜单/推荐/seriesPack 全部 App 数据）；详情主号 110001 自动切辅助号并记好号；搜索联想改 App search/suggest/v；分类页去掉网页优先；extraMetadata/seasonDrama 改 seriesPack publish_time；榜单 32 榜 0 网页请求；并入 1.0.101 停用网页试看详情兜底。网页抓取仅保留 App 彻底失败时的最后兜底。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.351",
+      "tag": "v2.0.352",
       "sha256": {
-        "manifest.json": "82119cc294e189020e6d08f43623191c2bd39c2091de3eff54636a5ace4468f0",
-        "main.js": "8b805ac04d9ab7f9f12f9c23927eb9d93be4fb9e604e1aac8b34e37d216e205f"
+        "manifest.json": "68f460195def8c614c7e50990a425b2ad80874f4b6fb17f27bd6a375d3cb56b6",
+        "main.js": "f7f22f38f5e84dbbad7f629326a0ec0d77caaeca6886e99bd764d584330abff5"
       }
     },
     {
