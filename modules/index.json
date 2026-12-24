@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.109",
-      "description": "红果短剧（1.0.109：按用户要求恢复「只留最高画质档」2 条线路）：1.0.108 曾撤回 1.0.98 的 keepTopQualityTier 裁剪（返回 10 条：5 档×2 CDN），用户反馈「改成清晰度吗，两条就行」→ resolveVideoMedia 恢复 keepTopQualityTier(appMedia(videoId), downloadQuality)：自动/播放只保留最高清晰度档（1080P）的 2 条 CDN 线路，下载指定清晰度时仍保留全档。保留 1.0.107 剧评/弹幕 Ht、1.0.105 账号/多季/演员、1.0.104 全链路 App 接口。",
+      "version": "1.0.110",
+      "description": "红果短剧（1.0.110：全档线路回归 + 清晰度标签）：1.0.109 只留最高档导致清晰度菜单只剩 1080P 一个选项；现恢复返回全部 5 档（1080/720/540/480/360，每档 2 条 CDN = 10 条），清晰度菜单 5 个选项都在（宿主按偏好自动择优，0=最高清）；每条线路带 label 清晰度标签（「1080P」「1080P·线路2」…），播放源面板显示清晰度而不是「线路 N」。保留 1.0.107 剧评/弹幕 Ht、1.0.105 账号/多季/演员、1.0.104 全链路 App 接口。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.358",
+      "tag": "v2.0.359",
       "sha256": {
-        "manifest.json": "a9fa55cfb72682629b8860ddaf0c37204d0c2f36791ec0cb44be052c8ad5e96f",
-        "main.js": "3b6a6086705a18371a4fdccebe29d2bf8f5d2f9bfc94c868e6708a39f1f88997"
+        "manifest.json": "6a997323abd7355f8cb67838af6217ed7ffd3924639e721b2d529ed9629a0c24",
+        "main.js": "23cadfce63025e9f2c426f6f550f8e83486987701428724df85715b1f1c138e6"
       }
     },
     {
