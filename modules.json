@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.105",
-      "description": "红果短剧（1.0.105：恢复 1.0.94 的站源账号协议 + 多季选择器 + 演员/头像）：1.0.95 换签名库基座时把 account(person) 协议丢了，导致宿主 account('info') 失败 → 登录状态/登录入口、关注的主创（头像）、多季（seriesSeasons）全部不可用。现按 1.0.94 的宿主协议恢复：account 支持 info/logout/smscode/login/qr/poll + seriesSeasons（plan/v single_col_same_ip_series，含待上线季）/reservations/reserve/subscribeDelete/favorites/history/followingCreators（含主创头像）/creatorWorks/favoriteUpdate 等数据动作，登录态落 state/hg.acct.json（跨模块升级保留）；详情补 drama.actors（App 详情 celebrities，真人剧有）并导出 person(id)（名人 homepage/works 接口，演员页参演作品）；另加详情设备池 detailPool（video_detail 110001 轮换时复用最近成功设备），保留 1.0.104 全链路 App 接口能力。",
+      "version": "1.0.106",
+      "description": "红果短剧（1.0.106：弹幕改用 guoapp 方法 —— Ht 签名 + 74332 协议版本 + 多 host 轮换）：1.0.95 起弹幕走的是旧 signComment 通道（X-Gorgon 8404 注释），服务端回 110001「未知异常」→ 弹幕不显示。现按 guoapp（hongguo.js fetchAppDanmakuRaw / lo）实现：Ht 签名 POST /novel/commentapi/comment/list/<vid>/v1/，协议版本 74332（7.4.3.32）+ UA com.phoenix.read/74332；4 个 host 轮换（sinfonlineb/sinfonlinea/api5-normal.fqnovel/reading.snssdk）；设备取好号/detailPool；有账号登录态时带 Cookie；同窗口按 cursor 连拉最多 4 页合并，30 秒窗口兜底 next。实测万妖图录第1集：0-30s 17 条（0.65s，2 次请求）；0-109s 39 条。保留 1.0.105 账号/多季/演员 与全链路 App 接口。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.354",
+      "tag": "v2.0.355",
       "sha256": {
-        "manifest.json": "0e372131b92cbec7466b47ed003c18f779f1a457485ad5fad0436f366bcfb1eb",
-        "main.js": "029e75ae0f06e8de9c5bb390cf7a61feb7535c56e4fa5eb58b128fbc8e9af9b5"
+        "manifest.json": "fb97acb1facf0328cbc18feb81faea1c545d88314af0779f3241a020c2fc157f",
+        "main.js": "b6c8ea903fe04279111db79eb61efe100ac5604e2db019ffbc9ac8e03062023f"
       }
     },
     {
