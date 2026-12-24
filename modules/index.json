@@ -260,15 +260,15 @@
     {
       "id": "hsck",
       "name": "黄色仓库",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": "黄色仓库 · maccms 采集站",
       "api": 1,
       "adult": true,
       "category": "adult",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.188",
+      "tag": "v2.0.334",
       "sha256": {
-        "manifest.json": "70c97ed4d4a233dec6da5b51442f63471c2ae7b68804d503191530f8d477297c",
+        "manifest.json": "5bf6959069549ffbe556b02eeadb0593ef59f9c77fa8c5c5008873ba1c4925dd",
         "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
       }
     },
