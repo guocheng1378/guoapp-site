@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.91",
-      "description": "红果短剧（1.0.91：网页直链兜底 —— 修「App 取流失败就不走网页」导致整集播不了。根因是宿主 Go 原生 TLS 的 DNS 解析失败（真机 /etc/resolv.conf 缺失，纯 Go resolver 只能查 ::1:53，Android netd 不监听 UDP 53），所有 POST 取流/设备注册都发不出去，报错文案却与真限流一模一样，1.0.71 起的「限流文案直接抛出」把网页兜底整条废掉。三处改动：① App 取流失败不再因限流文案跳过网页；② webMedia 用官方数字 vid 请求 /player/<series>/<vid>，而站点网页分集发的是 v1_ 哈希串，数字 vid 必然被拒 —— 改用 网页详情 /detail?series_id= 的 vid_list 按集序号取 /video/public/<v1_>/360p.mp4 直链（无需凭证可播，真机实测 HTTP 206 + video/mp4 + H.264）；③ 保留 1.0.90 的逐通道诊断。宿主侧根本修复（DNS 失败一律走 DoH 重连）已提交 zhenguojian-private 51f0437427，待发版）",
+      "version": "1.0.92",
+      "description": "红果短剧（1.0.92：修网页解析器失效 —— 网页兜底直链终于能用了。三个真 bug：①parseRouterData 的正则强制要求 `_ROUTER_DATA = /…/` 斜杠形态，而站点现在发的是 `= {\"loaderData\":…}` 对象字面量 → 恒不匹配、返回 null，网页详情/演员/兜底全部失效；改用模块里早就有的 parseJsonFromHtml（按括号配平截取 + safeJsonParse，15 位以上大整数转字符串避免剧集 ID 精度丢失）；②parseJsonFromHtml 与 safeJsonParse 原本定义在 __thlFetch 内部（局部函数），外层用不到 → 提到模块顶层；③parseInteger 只接受字符串，宿主传的 currentEpisode 是 number → parseInteger(1)=NaN，网页兜底按集序号取直链恒为 null，改为也接受数字。桩测试（真机真实详情页 HTML）验证：1.0.91 报「网页取流失败」、1.0.92 返回 https://hongguoduanju.com/video/public/<v1_>/360p.mp4 直链。配合 1.0.91 的网页兜底，红果在宿主 DNS 故障期间也能播（360p 试看集）。宿主侧根本修复（DNS 失败一律走 DoH 重连）已提交 zhenguojian-private，待发版）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.340",
+      "tag": "v2.0.341",
       "sha256": {
-        "manifest.json": "6d6c9008f225fe3094a1da5d7f9fd6dd75be23ed7ce5988822da04ce944d4483",
-        "main.js": "68294b2243b78cd3cbca97e7ab8b71665f21a696b16230cd6a6d37bc08dc0422"
+        "manifest.json": "0f2f17e42cc9ae1aa435406d9c504fe8bc0e1f4bfd66c2174bc0389699219229",
+        "main.js": "c9af789f969081cb70eb03f27dbb1aea17bb40bb378860808a65f907210fdd1e"
       }
     },
     {
