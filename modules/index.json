@@ -551,10 +551,10 @@
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.332",
+      "tag": "v2.0.333",
       "sha256": {
-        "manifest.json": "8c9030f40bb79659c1a3758c4798146e0af0140be269fab121834937d35f8a5a",
-        "main.js": "03d3ab47ef2c0eb26834f1bd3e346e1d9b64d944771d73a9be632d53341d20d2"
+        "manifest.json": "980cb00f484271be3d104b885be1d11ec6b6ca172b21b77441969cf866b26968",
+        "main.js": "83c59f47178512928ce844c35385079477f16152b3c12584e551bba6382ec7af"
       },
       "seedHosts": [
         "*.ahjwvonq.cc",
