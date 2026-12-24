@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.96",
-      "description": "红果短剧（1.0.96：详情页全量分集 —— 对齐 guoapp detail 的 episode_cnt 补齐。官方 App/网页只下发试看集（前 3~5 集 v1_ 哈希串），总集数看 episode_cnt；1.0.16 的 parseAppDetail 在 total > chapters.length 时直接 throw「未返回完整分集」，webChapters 也只取 vid_list —— 详情页就只剩 5 集。现在两个入口都按 episode_cnt 用占位章节补到总集数（前 N 集真链保留，其余占位 <seriesId>_<序号>，上限 500），详情页显示 398 集这样的全量分集。同时：parseRouterData 兼容对象形态 _ROUTER_DATA = {...}（原正则要求斜杠形态，现网网页恒解析失败）；resolveVideoMedia 支持 v1_ 哈希串 —— 走网页端 POST /api/video/protected/fallback-play-info 拿 qznovelvod 完整 mp4（不是 /video/public 的 10 秒试看片），占位集给清晰提示）",
+      "version": "1.0.97",
+      "description": "红果短剧（1.0.97：详情改走 guoapp 的 Ht 签名 —— 全量 398 集 numeric vid，全部可播。1.0.96 的详情回退到网页只有前 5 集试看（v1_ 哈希串），其余 393 集占位播不了；根因是 1.0.16 自带的 signPlayer 旧签名被服务端 200 空包，而 guoapp 用的 Ht 签名（71332 档案 + x-argus/x-ladon/x-helios/x-medusa）能拿全量 video_detail。本版内嵌 guoapp js_sources/hongguo.js 的 THL_PORTABLE_APP 段（Ht 签名库），appDetail 先走 Ht 签名 video_detail（398 条 numeric vid）→ 直接走 App 取流（1080p 完整流）。失败再回落旧 appRequest/网页详情与 360p 兜底。保留 1.0.96 的 episode_cnt 补齐与对象形态解析）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.345",
+      "tag": "v2.0.346",
       "sha256": {
-        "manifest.json": "185847c643fd9c935d4f52135b162d0ddecf5dafc288555c3a9acfc9396fb76a",
-        "main.js": "8bd50076555846be988e1fbb30e3341f9fa4c521b4393d2bcd97a2eda2226dd6"
+        "manifest.json": "f1ce8e0484e391b4a2df020cac8fc10727e339d710b2fd9f8879f4e904cdbe92",
+        "main.js": "40e14b71f3061e6d81f2caefb24ec724bcd15a23bff72979296d95d37467534a"
       }
     },
     {
