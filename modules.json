@@ -545,16 +545,16 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.1.5",
+      "version": "1.1.6",
       "description": "分类短剧 · 1.1.5 线路发现修复：站方 12-21 换族到 ahjwvonq.cc / twsqcgml.cc，且把线路地址从 HTML 挪进了 /js/transit-portal.js 的 lineAry/backupLine，只扫 HTML 一个候选都提不到，模块只能退回早已整族失联的硬编码域名（rjwvdocx.cc 等 TCP 通但不回包），每个死域吃满 30s 导致「catalogPage 超时且无法中断，已停用该模块直到重启应用」。本版：扫描中转页引用的同源脚本提取线路、探测请求改用 host.fetch+timeoutMs(8s)、同族域名一旦失联直接跳过、冷启动优先吃中转页实时线路。实测冷启动 135s → 12.7s，即使硬编码域名与 seed 全失效也能自动发现活线；目录 1985 部、详情、取流全通",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.284",
+      "tag": "v2.0.332",
       "sha256": {
-        "manifest.json": "164bae0e24cc0a2e83e75f3260d7aeebe7c7f6eb26dd3cb9859ef85c259eca3f",
-        "main.js": "7b63fa393dd085e2ceaf8a8ccf7eb78561076daa8f7febcdec2ca68f6b65fd77"
+        "manifest.json": "8c9030f40bb79659c1a3758c4798146e0af0140be269fab121834937d35f8a5a",
+        "main.js": "03d3ab47ef2c0eb26834f1bd3e346e1d9b64d944771d73a9be632d53341d20d2"
       },
       "seedHosts": [
         "*.ahjwvonq.cc",
