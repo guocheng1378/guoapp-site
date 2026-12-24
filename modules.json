@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.104",
-      "description": "红果短剧（1.0.104：补全宿主内置红果榜单品 id + 设备状态持久化 + 全链路 App 接口）：宿主内置静态榜单还有 hongguo-followed / hongguo-hot-search / hongguo-must-watch / hongguo-new / hongguo-prestige 五个 id，1.0.102 未映射 → 榜单页反复报「未知的红果榜单」；现已全部映射到官方 plan/v 对应榜（收藏/热搜/必看/新剧/臻果）。另含 1.0.103 设备状态持久化：写到模块 state/ 目录 hg.device.json（宿主保留 state/），升级清缓存后自动恢复原设备号与好号，详情不再因新号观察期 110001 失败；以及 1.0.102 全链路 App 化（Ht 73932 版本、详情主号失败切辅助号、搜索联想 App search/suggest/v、分类页去网页优先、extraMetadata/seasonDrama 走 seriesPack、榜单 32 榜 0 网页请求）与 1.0.101 停用网页试看详情兜底。",
+      "version": "1.0.105",
+      "description": "红果短剧（1.0.105：恢复 1.0.94 的站源账号协议 + 多季选择器 + 演员/头像）：1.0.95 换签名库基座时把 account(person) 协议丢了，导致宿主 account('info') 失败 → 登录状态/登录入口、关注的主创（头像）、多季（seriesSeasons）全部不可用。现按 1.0.94 的宿主协议恢复：account 支持 info/logout/smscode/login/qr/poll + seriesSeasons（plan/v single_col_same_ip_series，含待上线季）/reservations/reserve/subscribeDelete/favorites/history/followingCreators（含主创头像）/creatorWorks/favoriteUpdate 等数据动作，登录态落 state/hg.acct.json（跨模块升级保留）；详情补 drama.actors（App 详情 celebrities，真人剧有）并导出 person(id)（名人 homepage/works 接口，演员页参演作品）；另加详情设备池 detailPool（video_detail 110001 轮换时复用最近成功设备），保留 1.0.104 全链路 App 接口能力。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.353",
+      "tag": "v2.0.354",
       "sha256": {
-        "manifest.json": "895a54e6f03e80156b0ba4daa1e0b51ec243082bea483643e8af8c9a0e59866a",
-        "main.js": "f7f2943dd0fbfc0b48bb5204feae6a40eb90b7e26f6ba344d3ab2ac448c7f9d7"
+        "manifest.json": "0e372131b92cbec7466b47ed003c18f779f1a457485ad5fad0436f366bcfb1eb",
+        "main.js": "029e75ae0f06e8de9c5bb390cf7a61feb7535c56e4fa5eb58b128fbc8e9af9b5"
       }
     },
     {
