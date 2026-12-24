@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.99",
-      "description": "红果短剧（1.0.99：修详情页偶发回退网页端 —— 1.0.16 空包轮换设备号会换成刚注册的新号，新号在官方「观察期」内取 video_detail 恒回 110001「未知异常」→ Ht 详情失败 → 回退网页端只给 5 集试看。改动：① appRequest 空包不再轮换设备号（不再 device_register 新号）；② 记住「Ht 详情成功用过的好号」（state.goodDeviceId/goodInstallId），当前号 110001 时自动切回好号并重试一次；③ 其它错误重试一次。保留 1.0.98 的自动清晰度最高档裁剪、1.0.97 的 Ht 签名 398 集全量详情）",
+      "version": "1.0.100",
+      "description": "红果短剧（1.0.100：分类分组修两处 —— ①去掉「听书/小说」两个非短剧分组（小说是文字书条目 book-*，不是短剧）；②修「AI剧/漫剧分组加载不出来」：App 分类接口 landpage 现在恒回 200 空包（旧 signPlayer 签名被拒，同 1.0.97 修 video_detail 前的症状），而网页兜底只对真人剧做了 real-drama → 漫剧/AI剧直接抛「接口未返回有效数据」。现把网页分类页兜底扩到全部剧种（/category/real-drama|comic-drama|ai-drama），并记住成功分类 10 分钟直接走网页、不再每次白打空包请求、成功时也不再把空包错误当 warning 弹给界面。保留 1.0.99 的 goodDevice 回退、1.0.98 最高画质档、1.0.97 Ht 签名 398 集详情）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.348",
+      "tag": "v2.0.349",
       "sha256": {
-        "manifest.json": "18cb080ad5eb79076fe1ee2b43fb77221388525662abc0d8600f535048a49bd8",
-        "main.js": "7befd6b90238648bbb14f7296d093173079f28955ad8808d203526545a1ee7dd"
+        "manifest.json": "4a4ea2331b83d35822b8595af047e5a0dd7efba30466c364ec1741e7f9bb216a",
+        "main.js": "c1df631a5e3363b9daf830554d9691ba80ae012b2015beb65a6037597ebab58d"
       }
     },
     {
