@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.85",
-      "description": "红果短剧（1.0.85：详情缓存缺演员时补网页兜底取 celebrities 修演员行消失；保留 1.0.84 全量分集目录端点、1.0.83 缓存分片、1.0.82 原生 TLS）",
+      "version": "1.0.87",
+      "description": "红果短剧（1.0.87：修「解析视频变慢」——网页演员兜底只在已有详情缓存路径抓取，首开零网页往返、二开补演员回写持久缓存；保留 1.0.86 凭证重置等既有修复）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.331",
+      "tag": "v2.0.336",
       "sha256": {
-        "manifest.json": "611f6fdef720742dc4693093a947bdf3c2b0026ffe810989185c003a421a5f05",
-        "main.js": "02b1317ce303debb62504f940b744d1176cde10917ea0fccb5f3e232b9de9876"
+        "manifest.json": "27b53cf5b4d530e682403f3800616500aec8bb0759f93aa9368a997eb5404d4d",
+        "main.js": "ac4cf87acb4edf799a8d93211b5d6a70c62389053841b8eeaf568a6db74d36c2"
       }
     },
     {
