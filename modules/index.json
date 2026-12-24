@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.98",
-      "description": "红果短剧（1.0.98：修「别人高清我只有 360p」—— 宿主「自动清晰度」选档 bug 的模块侧绕过。真机个性化分类覆盖 shortDrama.quality=0（自动·优先高清）使宿主请求 quality=0，宿主 Rust PortNativePlaybackChoices 以 |q-0| 最小取推荐线，反选到最低档 360p。根因已在宿主修复（0.2.219+2478：quality<=0 取最高清）；本版让播放取流只返回最高画质档（同档多 CDN 保留），宿主未更新前也能起播 1080p；下载指定清晰度时不裁剪。保留 1.0.97 的 Ht 签名全量详情 398 集与 1.0.96 的 episode_cnt 补齐）",
+      "version": "1.0.99",
+      "description": "红果短剧（1.0.99：修详情页偶发回退网页端 —— 1.0.16 空包轮换设备号会换成刚注册的新号，新号在官方「观察期」内取 video_detail 恒回 110001「未知异常」→ Ht 详情失败 → 回退网页端只给 5 集试看。改动：① appRequest 空包不再轮换设备号（不再 device_register 新号）；② 记住「Ht 详情成功用过的好号」（state.goodDeviceId/goodInstallId），当前号 110001 时自动切回好号并重试一次；③ 其它错误重试一次。保留 1.0.98 的自动清晰度最高档裁剪、1.0.97 的 Ht 签名 398 集全量详情）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.347",
+      "tag": "v2.0.348",
       "sha256": {
-        "manifest.json": "80a2c9eca98687ceb830c6af9b647421ce648198cea13ebe7db931803c9af111",
-        "main.js": "f4644e422635fdf19c0e030dfe7705577917f39964d799d9d775317f60be6df0"
+        "manifest.json": "18cb080ad5eb79076fe1ee2b43fb77221388525662abc0d8600f535048a49bd8",
+        "main.js": "7befd6b90238648bbb14f7296d093173079f28955ad8808d203526545a1ee7dd"
       }
     },
     {
