@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.93",
-      "description": "红果短剧（1.0.93：修 rotateErrorText 未声明 —— 换号失败时报「rotateErrorText is not defined」，把真正的失败原因整个盖掉。1.0.90 引入逐通道诊断时只在 catch 里赋值却忘了声明，真机 22:02 那次换号失败就只看到这行无意义的 ReferenceError，看不到宿主侧真正的报错（DoH 兜底失败导致注册发不出去）。本版补上声明，此后报错会完整带出换号失败原因。保留 1.0.92 的网页解析修复（parseRouterData 改用 parseJsonFromHtml、parseJsonFromHtml/safeJsonParse 提到顶层、parseInteger 接受数字）与 1.0.91 的网页直链兜底（网页兜底 360p 试看集；宿主 0.2.218+2477 起 App 取流恢复即回高清））",
+      "version": "1.0.94",
+      "description": "红果短剧（1.0.94：修发现页封面标签消失 —— landpage 404 后目录改走引擎信息流聚合，条目映射只挑基础字段，评分/热度/播放量/连载状态整批被裁，封面「8.1分」等角标随之消失；本版原样透传这些字段，评分实测恢复，热度信息流为空、连载状态推导不出时自然少渲染。榜单条目同步补评分与连载状态。保留 1.0.93 的换号报错修复与 1.0.91/1.0.92 的网页直链与解析修复）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.342",
+      "tag": "v2.0.343",
       "sha256": {
-        "manifest.json": "c4347ddbe266f10d012cd690ce59b309786d063bd6260647fbaa0aeb78e1fee4",
-        "main.js": "d360201d147057a7f5f20fec9f375726233e82fd29b651fe19c082575ea8a838"
+        "manifest.json": "97905a8e7cba034c018d9abb05857b347e31267098d10711bb22315c3f138a86",
+        "main.js": "1b4ae3bcfa76d12787282330099c2eec4cb8abf64b082547d72d5495aa451afa"
       }
     },
     {
