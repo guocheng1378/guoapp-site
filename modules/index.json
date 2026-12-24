@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.88",
-      "description": "红果短剧（1.0.88：播放空包先换号再冷却——空包当场换新注册辅助号重试（一次最多 3 个），换满才进冷却阶梯、首档 2 分钟；共享号保留给目录/搜索）",
+      "version": "1.0.89",
+      "description": "红果短剧（1.0.89：修 1.0.88「空包换号」上线即失效 —— 模块加载时清掉上一版遗留的取流冷却。1.0.87 的冷却阶梯（5/10/20/30 分钟）与 1.0.88 起的「空包先换号再冷却」是两种互斥的止血思路：1.0.87 留下的 playbackPause 会被 appMedia 顶部的冷却检查先抛掉，1.0.88 的 emptyRotateAndRetry 永远执行不到 —— 真机 2026-12-24 20:11 起报错行号停在冷却分支而非换号分支，就是被上一版的冷却挡住。模块版本升级 = 止血策略变了，旧标记必须失效。零网络桩测试复现：1.0.88 带残留冷却 → 注册 0 次、换号未发生；1.0.89 → 注册 3 次、换号成功。保留 1.0.88 换号策略与 1.0.87 网页演员等既有修复）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.337",
+      "tag": "v2.0.338",
       "sha256": {
-        "manifest.json": "622d0c78a35fffef3485fa1a6736cc76028ecedb9ddd4c8b9a4621a7d64554fc",
-        "main.js": "7bc4a5df2a96abc6a983e265052391f75f71fd1352134417c2cff01dccbe668e"
+        "manifest.json": "ddb179981d5e1cb1fd2ee73b46bb3dcdfbe7331752d99d16fea77678b24a8c84",
+        "main.js": "e525d83a772bb18b4c726fb51983dc81ed6d4b6e60dc2252acc1d85b2da5f25b"
       }
     },
     {
