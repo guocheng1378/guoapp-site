@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.92",
-      "description": "红果短剧（1.0.92：修网页解析器失效 —— 网页兜底直链终于能用了。三个真 bug：①parseRouterData 的正则强制要求 `_ROUTER_DATA = /…/` 斜杠形态，而站点现在发的是 `= {\"loaderData\":…}` 对象字面量 → 恒不匹配、返回 null，网页详情/演员/兜底全部失效；改用模块里早就有的 parseJsonFromHtml（按括号配平截取 + safeJsonParse，15 位以上大整数转字符串避免剧集 ID 精度丢失）；②parseJsonFromHtml 与 safeJsonParse 原本定义在 __thlFetch 内部（局部函数），外层用不到 → 提到模块顶层；③parseInteger 只接受字符串，宿主传的 currentEpisode 是 number → parseInteger(1)=NaN，网页兜底按集序号取直链恒为 null，改为也接受数字。桩测试（真机真实详情页 HTML）验证：1.0.91 报「网页取流失败」、1.0.92 返回 https://hongguoduanju.com/video/public/<v1_>/360p.mp4 直链。配合 1.0.91 的网页兜底，红果在宿主 DNS 故障期间也能播（360p 试看集）。宿主侧根本修复（DNS 失败一律走 DoH 重连）已提交 zhenguojian-private，待发版）",
+      "version": "1.0.93",
+      "description": "红果短剧（1.0.93：修 rotateErrorText 未声明 —— 换号失败时报「rotateErrorText is not defined」，把真正的失败原因整个盖掉。1.0.90 引入逐通道诊断时只在 catch 里赋值却忘了声明，真机 22:02 那次换号失败就只看到这行无意义的 ReferenceError，看不到宿主侧真正的报错（DoH 兜底失败导致注册发不出去）。本版补上声明，此后报错会完整带出换号失败原因。保留 1.0.92 的网页解析修复（parseRouterData 改用 parseJsonFromHtml、parseJsonFromHtml/safeJsonParse 提到顶层、parseInteger 接受数字）与 1.0.91 的网页直链兜底（网页兜底 360p 试看集；宿主 0.2.218+2477 起 App 取流恢复即回高清））",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.341",
+      "tag": "v2.0.342",
       "sha256": {
-        "manifest.json": "0f2f17e42cc9ae1aa435406d9c504fe8bc0e1f4bfd66c2174bc0389699219229",
-        "main.js": "c9af789f969081cb70eb03f27dbb1aea17bb40bb378860808a65f907210fdd1e"
+        "manifest.json": "c4347ddbe266f10d012cd690ce59b309786d063bd6260647fbaa0aeb78e1fee4",
+        "main.js": "d360201d147057a7f5f20fec9f375726233e82fd29b651fe19c082575ea8a838"
       }
     },
     {
