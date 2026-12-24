@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.97",
-      "description": "红果短剧（1.0.97：详情改走 guoapp 的 Ht 签名 —— 全量 398 集 numeric vid，全部可播。1.0.96 的详情回退到网页只有前 5 集试看（v1_ 哈希串），其余 393 集占位播不了；根因是 1.0.16 自带的 signPlayer 旧签名被服务端 200 空包，而 guoapp 用的 Ht 签名（71332 档案 + x-argus/x-ladon/x-helios/x-medusa）能拿全量 video_detail。本版内嵌 guoapp js_sources/hongguo.js 的 THL_PORTABLE_APP 段（Ht 签名库），appDetail 先走 Ht 签名 video_detail（398 条 numeric vid）→ 直接走 App 取流（1080p 完整流）。失败再回落旧 appRequest/网页详情与 360p 兜底。保留 1.0.96 的 episode_cnt 补齐与对象形态解析）",
+      "version": "1.0.98",
+      "description": "红果短剧（1.0.98：修「别人高清我只有 360p」—— 宿主「自动清晰度」选档 bug 的模块侧绕过。真机个性化分类覆盖 shortDrama.quality=0（自动·优先高清）使宿主请求 quality=0，宿主 Rust PortNativePlaybackChoices 以 |q-0| 最小取推荐线，反选到最低档 360p。根因已在宿主修复（0.2.219+2478：quality<=0 取最高清）；本版让播放取流只返回最高画质档（同档多 CDN 保留），宿主未更新前也能起播 1080p；下载指定清晰度时不裁剪。保留 1.0.97 的 Ht 签名全量详情 398 集与 1.0.96 的 episode_cnt 补齐）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.346",
+      "tag": "v2.0.347",
       "sha256": {
-        "manifest.json": "f1ce8e0484e391b4a2df020cac8fc10727e339d710b2fd9f8879f4e904cdbe92",
-        "main.js": "40e14b71f3061e6d81f2caefb24ec724bcd15a23bff72979296d95d37467534a"
+        "manifest.json": "80a2c9eca98687ceb830c6af9b647421ce648198cea13ebe7db931803c9af111",
+        "main.js": "f4644e422635fdf19c0e030dfe7705577917f39964d799d9d775317f60be6df0"
       }
     },
     {
