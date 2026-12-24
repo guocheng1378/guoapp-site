@@ -642,16 +642,16 @@
     {
       "id": "hongguo",
       "name": "红果",
-      "version": "1.0.107",
-      "description": "红果短剧（1.0.107：剧评也改走 guoapp 的 Ht 方式 —— 1.0.16 的 signComment 通道回 110001）：把 1.0.106 弹幕用的 Ht 评论请求抽成 hgCommentHtPost（Ht 签名 + 74332 + 4 host 轮换 + 设备池 + 登录 Cookie），剧评 reviews() 改用它（comment_source 1/server_channel 34/group_type 1/comment_type 2，lc 101），游标分页与解析不变。实测万妖图录：第1页 21 条 total 3829 hasMore true；第2页 20 条；一念善良 4 条 total 4。弹幕 1.0.106 仍正常。",
+      "version": "1.0.109",
+      "description": "红果短剧（1.0.109：按用户要求恢复「只留最高画质档」2 条线路）：1.0.108 曾撤回 1.0.98 的 keepTopQualityTier 裁剪（返回 10 条：5 档×2 CDN），用户反馈「改成清晰度吗，两条就行」→ resolveVideoMedia 恢复 keepTopQualityTier(appMedia(videoId), downloadQuality)：自动/播放只保留最高清晰度档（1080P）的 2 条 CDN 线路，下载指定清晰度时仍保留全档。保留 1.0.107 剧评/弹幕 Ht、1.0.105 账号/多季/演员、1.0.104 全链路 App 接口。",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.356",
+      "tag": "v2.0.358",
       "sha256": {
-        "manifest.json": "63e6915ae889d7725d3218ada753122a06fe9fca11d57569d2d76dab7910feac",
-        "main.js": "3a7dfe822a1db46f4da08471b0c10e8fd633cdfcb04a4088cf56df93b810eb0e"
+        "manifest.json": "a9fa55cfb72682629b8860ddaf0c37204d0c2f36791ec0cb44be052c8ad5e96f",
+        "main.js": "3b6a6086705a18371a4fdccebe29d2bf8f5d2f9bfc94c868e6708a39f1f88997"
       }
     },
     {
