@@ -643,7 +643,7 @@
       "id": "hongguo",
       "name": "红果",
       "version": "1.0.84",
-      "description": "红果短剧（1.0.84：详情改走「全量分集目录」端点 —— 这是「发现页的新剧打不开」的正解。2026-12-24 07:04 实测：官方 video_detail 端点被单独风控（HTTP 200 零字节），但**同一台主机、同一设备号、同一个出口 IP** 的 GET /reading/bookapi/directory/all_items/v?book_id=<seriesId> 正常返回：《灵葫仙缘：凡夫问道》HTTP 200、287154 字节、data.item_data_list = 1000 条分集（item_id 是数字 vid、title 是「第N集」），data.book_info 带剧名。item_id 与 guoapp 播放日志里的 videoId 完全一致，可直接喂给取流通道的 mixed_video_id_map。实测详情 1 个请求 → 1000/820/475 集；目录给的 vid 喂 dqmulti 取流 → 1080p + cencKey 全通。现在详情顺序：目录通道 → 引擎 video_detail → 模块 video_detail（后两者仅兜底）。保留 1.0.83 持久详情缓存分片存储（宿主 jsLoadState 单文件 256KB 上限）；1.0.80 详情空包熔断；1.0.79 冷却期内有缓存就用；1.0.78 取流 dqmulti 首通道、空包不烧新设备号。登录与本问题无关——多多红果全程匿名出流）",
+      "description": "红果短剧（1.0.85：详情缓存缺演员时补网页兜底取 celebrities 修演员行消失；保留 1.0.84 全量分集目录端点、1.0.83 缓存分片、1.0.82 原生 TLS）",
       "api": 1,
       "adult": false,
       "category": "shortDrama",
