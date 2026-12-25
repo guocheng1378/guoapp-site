@@ -648,7 +648,7 @@
       "adult": false,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "hongguo-v1.0.112",
+      "tag": "v1.0.112",
       "sha256": {
         "manifest.json": "52e0060a4921d23cd9f77b11edf2c7d285f78bb964aee67560a5529db74cfbde",
         "main.js": "3b32360ec5d965aeaf1a6e3513cbc63f43526089e4faa21ecbd212b79f958193"
