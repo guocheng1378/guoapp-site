@@ -305,16 +305,16 @@
     {
       "id": "huangguoai",
       "name": "黄果 AI",
-      "version": "1.0.10",
-      "description": "AI 短剧 · 1.0.9 域名族轮换至 qxeylvrkf.cc（旧族 agdkczeyx.cc 502、其余三族解析失效），基准域切 analyze.qxeylvrkf.cc，实测目录/详情/搜索/榜单/播放全链路可用，旧族后缀保留兜底；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+      "version": "1.0.11",
+      "description": "AI 短剧 · 1.0.11 域名现场：qxeylvrkf.cc 家族 DNS 污染/超时（analyze 解析 103.252.115.169 连不上、www 返 13.32.x.x、thu/26373 返 104.244.x/31.13.x 假 IP），huangguoai.com 也不通，只剩 huangguodrama.io（5 个 A 记录 4 个可用）稳定；基准域切 huangguodrama.io，镜像只留 huangguodrama.io + thu/26373.qxeylvrkf.cc 兜底（去掉死域省掉每次 8s 超时）。实测目录/详情(神瞳觉醒 第一季 21 集)/搜索/榜单/播放(playback 200, m3u8 200)全通",
       "api": 1,
       "adult": true,
       "category": "shortDrama",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.263",
+      "tag": "v2.0.361",
       "sha256": {
-        "manifest.json": "cd7eb96748d4d7721562f400faf3fbd73cf753376f2c2e536165a63b805b0bb3",
-        "main.js": "a60380080a17a03cbda8221cb76afbbd5d74081ab5df15722aee50c8dd4ce5a7"
+        "manifest.json": "c262d2800cdbe1ed7d9da329346332158b80fd967df810bcdb6ff8c1faa8a2a7",
+        "main.js": "ce2f450d6b399ca0ca7abbfa3743907206345f23b0d0c07ce45f38e792658a35"
       }
     },
     {
