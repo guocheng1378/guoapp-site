@@ -10,10 +10,10 @@
     },
     "update": {
         "enabled": true,
-        "build": 2488,
-        "version": "0.2.229-2488",
-        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.229-2488/zhenguojian-0.2.229%2B2488-arm64-v8a.apk",
-        "notes": "修复：搜索框收起后弹回与返回键退不回浏览；键盘弹出/收起卡顿；模块弹幕表情显示为文字。"
+        "build": 2489,
+        "version": "0.2.230-2489",
+        "url": "https://hk.gh-proxy.com/https://github.com/guocheng1378/guoapp/releases/download/v0.2.230-2489/zhenguojian-0.2.230%2B2489-arm64-v8a.apk",
+        "notes": "新增：应用内切换/添加模块仓库（在线仓库页签内管理，生效顺序：远程热更→自用仓库→内置链）。修复：本机源搜索结果按返回键误触退出；搜索历史手机与电视不同步；清词后内容不刷新；切分类搜索残留；换源搜索串旧建议；键盘弹出一半被收回；起播/切集加载动画与视频抢渲染导致卡顿。"
     },
     "sourceConfig": {
         "huangguoAIMirrors": [
