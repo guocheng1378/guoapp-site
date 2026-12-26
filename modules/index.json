@@ -140,16 +140,16 @@
     {
       "id": "faguo",
       "name": "影探4k",
-      "version": "1.0.15",
-      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.15 取流失败文案按原因分类，不再一律说「站方解析接口未下发地址」：实测《流浪地球3上》只有 1 条 qq 线路、站方给的源是腾讯封面页（该片未上映无正片），外部解析器明确回 code=100「请先检查链接是否能够正常访问或播放」，旧文案会让用户误以为临时故障反复重试。现区分三种：解析方有明确回复→引它的话；站方只回 parserId 不给地址→「站方未给这一集提供可用源（多为预告/花絮或尚未上线）」；多线路混合失败→保留可重试措辞。另核对《云初令》11 条线路 8 条取流成功，模块对正常剧无问题）",
+      "version": "1.0.16",
+      "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.16 封面域纠错：咕噜 vodPic 里混着已退役图床域名，真机 12-26 日志 cover_failed 全来自它们（每张白等 8 秒超时）。实测 p.bfp261112.com / p.bfvp26.com 同路径在 p.bfp261211.com 200 可读 → 重写 host 保路径；cos.hxx2023.cc / tu.hxx2023.cc / pub2.bfzy.tv 全站不可达且无镜像（cms.meilinvps.com/img.php 代理也超时）→ 置空封面让宿主直接显示占位，不再占并发槽）。1.0.15 内容保留：取流失败文案按原因分类",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.285",
+      "tag": "v2.0.362",
       "sha256": {
-        "manifest.json": "c71fc53138fc9d799cc4ec8a46f4abf4885e9ffc1943165adeab6c5808ba51be",
-        "main.js": "44cdce9c4a161da5a2856a521081e65a2c5db74c01089522087cd08e01dd400b"
+        "manifest.json": "9ea4b5e8700940d1059e74c8a7bf9e3aca1d3e2818e6127f0cafc06ad7ae9280",
+        "main.js": "0fc885da37a3adc33d764ee7babf60810a30938afec8022084db133e5c14a782"
       }
     },
     {
