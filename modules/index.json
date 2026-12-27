@@ -918,16 +918,16 @@
   {
    "id": "guolive",
    "name": "果鉴直播",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "果鉴直播：央卫视 CCTV 全 18 路 + 15 个主要卫视，每频道 2-4 条实测线路自动切换，节目单 15 分钟自动换新（复用上游节目单源，每天更新）。",
    "api": 3,
    "adult": false,
    "category": "live",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.365",
+   "tag": "v2.0.366",
    "sha256": {
-    "manifest.json": "d8383db5b8c1ab89156da291c63ad75aaa87db8bcb4ee7691f8bb69d51b74c2f",
-    "main.js": "222468e19dd37d0fcd4e56433f90e793e4fb1a2427ccc9f7f4d4c2dddeaa8eb6"
+    "manifest.json": "4b5035a8b17eeee4e62f4a26d7badd3ef1c82f70dbde5134753ee3f73148299d",
+    "main.js": "7ee168dd015dfa5a3b6fee5699974a67b4c0851ddca9ff1bd939dc84f8fa1801"
    }
   }
  ]
