@@ -1,0 +1,22 @@
+{
+  "id": "guolive",
+  "name": "果鉴直播",
+  "version": "1.0.0",
+  "description": "果鉴直播：央卫视 CCTV 全 18 路 + 15 个主要卫视，每频道双线路以上自动切换，节目单 15 分钟自动换新并跳过过期数据。",
+  "runtime": "js",
+  "api": 3,
+  "adult": false,
+  "hosts": [
+    "raw.githubusercontent.com",
+    "cdn.jsdelivr.net",
+    "fastly.jsdelivr.net",
+    "testingcf.jsdelivr.net",
+    "gcore.jsdelivr.net",
+    "ghfast.top"
+  ],
+  "baseUrl": "https://github.com/guocheng1378/guoapp-modules",
+  "capabilities": [
+    "search",
+    "live"
+  ]
+}
