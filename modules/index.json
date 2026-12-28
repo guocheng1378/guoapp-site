@@ -566,16 +566,16 @@
     {
       "id": "yunzhui",
       "name": "云追",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "云追视频 · 影视聚合 · 频道目录 · 搜索 · 多线路取流（AES-CBC 响应 + MD5 签名 + 滑块验证门禁）",
       "api": 1,
       "adult": false,
       "category": "video",
       "repo": "guocheng1378/guoapp-modules",
-      "tag": "v2.0.368",
+      "tag": "v2.0.369",
       "sha256": {
-        "manifest.json": "3695caf205469e8be0bcb12c63a41380ee789634380f43d85504bb1558510591",
-        "main.js": "d85545e814ceb23c7ec66fe722f0b7c12f7c2a7daeedfb95b3391ffad400ce25"
+        "manifest.json": "6c900663fb46856da207109f3cc545305fa88060e3f7221cabca9bd9615114ef",
+        "main.js": "bcd26b482d95396067f2d939881c6d1b0b760e871d64593f6b1f61c56c795fb7"
       }
     },
     {
