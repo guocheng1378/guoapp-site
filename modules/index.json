@@ -18,6 +18,24 @@
    }
   },
   {
+   "id": "5x5x",
+   "name": "5x5x影院",
+   "version": "1.0.1",
+   "description": "5x5x影院(y08wem.vip)：大陆/日韩/欧美/动画/三级 5 个视频频道、44 个标签筛选、相关推荐、视频搜索分页与 39 个分类的图文小说（帖子）；视频为单集 HLS 主清单 + MP4 备用流，无需登录与 Cookie。上游无 novel 搜索与全局小说列表分页，故 search(kind=post) 返回空、posts 仅首页最新列表。",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "capabilities": [
+    "search"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.371",
+   "sha256": {
+    "manifest.json": "5c58c6a725356eb092233b4bbef38d89fd44257feb21a84319357902a5bab210",
+    "main.js": "f2bcc167a4297f64ed881c8d4573109f414fa5f0c4a3784c87ab2aa2642dadd3"
+   }
+  },
+  {
    "id": "aosika",
    "name": "奥斯卡",
    "version": "1.0.3",
@@ -45,6 +63,21 @@
    "sha256": {
     "manifest.json": "ee85f40a89ac27457aa4fa857983dcc9adb4789d074b2f9a79815f6ac0cf2f5f",
     "main.js": "59b5b5f1cc3c842526978f1949f0352e4dcfb5e323a25cea537048b545dd013d"
+   }
+  },
+  {
+   "id": "chaoliu",
+   "name": "潮流AV",
+   "version": "1.0.10",
+   "description": "分类视频 · 在线搜索 · 1080P/720P；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.270",
+   "sha256": {
+    "manifest.json": "4298ee74ffb4babcb4af480233437fdd01e266565695450738ad6eb176e98d0a",
+    "main.js": "43a1ff3a14960508d60ff1010e337371a963288c05e25c5f447bb7b6e8267ff2"
    }
   },
   {
@@ -78,6 +111,28 @@
    }
   },
   {
+   "id": "czzy",
+   "name": "廠長資源",
+   "version": "1.0.415",
+   "description": "廠長資源（www.4kcz.com）：最新電影／豆瓣Top250／高分影視／華語／歐美／日本／韓國／印度／俄羅斯／加拿大電影／國產劇／美劇／韓劇／日劇／番劇／劇場版分類、關鍵字搜尋與 1080P MP4 直連播放",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "capabilities": [
+    "search",
+    "suggestions",
+    "recommendations",
+    "cover",
+    "metadata"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.374",
+   "sha256": {
+    "manifest.json": "0c1e6a07e04eecb8e271b5a73b11bb456753a2eb6f58da42774b55e917463da8",
+    "main.js": "14c3893bf586d2de7d05b340007b1e83bf0ddb71f654e35e92060da32655e2c0"
+   }
+  },
+  {
    "id": "danaizi",
    "name": "大奶子",
    "version": "1.0.3",
@@ -105,6 +160,21 @@
    "sha256": {
     "manifest.json": "911bc3a144cfc8ea52748880e8a88e172619008e011f68e3a65acc04cf9efd63",
     "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+   }
+  },
+  {
+   "id": "dongpiandi",
+   "name": "真果·鉴",
+   "version": "1.6.63",
+   "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.63 起播提速：起播兑票预算 4→2（默认线 + 1 条官方兜底），少 2 次兑票 POST 与 1.5s 间隔，实测单集 resolve 6.6s→2.5~3s；且此前一轮兑 4 张把滑动窗口打满，下一集第一张票直接 429（真机 12.7s/14.1s 那几条即 429 退避）；无「专享」线的剧（动漫/老剧）每集都误判会话降级→重登+重取，现重登后仍无专享记 30 分钟免重登窗口；线路清单拉取超时/失败也进冷却表，默认官方线 CDN 卡死不再每集白等 4s）。1.6.62：4K 探针先测首段 512KB 再补看 2/3 段 1KB；1.6.61：分段 403 探针扩前 3 段 + 吞吐探测记冷却；1.6.60：起播兑 4 张；1.6.59：整表线路 view=compact",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.363",
+   "sha256": {
+    "manifest.json": "81b01f8a5b1862baf27e80a81921565e91b84cdb288d1f42e77f07bfb0ce3a83",
+    "main.js": "b41a36b68d9338ee97408310fd2887de661801dd8fe475ec31b483458c672acf"
    }
   },
   {
@@ -183,6 +253,21 @@
    }
   },
   {
+   "id": "guolive",
+   "name": "果鉴直播",
+   "version": "1.0.2",
+   "description": "果鉴直播：央卫视 CCTV 全 18 路 + 15 个主要卫视，每频道 2-4 条实测线路自动切换，节目单 15 分钟自动换新（复用上游节目单源，每天更新）。",
+   "api": 3,
+   "adult": false,
+   "category": "live",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.366",
+   "sha256": {
+    "manifest.json": "4b5035a8b17eeee4e62f4a26d7badd3ef1c82f70dbde5134753ee3f73148299d",
+    "main.js": "7ee168dd015dfa5a3b6fee5699974a67b4c0851ddca9ff1bd939dc84f8fa1801"
+   }
+  },
+  {
    "id": "hanxiaoquan",
    "name": "韩小圈",
    "version": "1.0.5",
@@ -243,6 +328,21 @@
    }
   },
   {
+   "id": "hongguo",
+   "name": "红果",
+   "version": "1.0.112",
+   "description": "红果短剧（1.0.112）：全链路升 75132 档治本详情 110001（注册/签名/UA/弹幕统一新档），保留 1.0.111 换号自救与全档线路。",
+   "api": 1,
+   "adult": false,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v1.0.112",
+   "sha256": {
+    "manifest.json": "52e0060a4921d23cd9f77b11edf2c7d285f78bb964aee67560a5529db74cfbde",
+    "main.js": "3b32360ec5d965aeaf1a6e3513cbc63f43526089e4faa21ecbd212b79f958193"
+   }
+  },
+  {
    "id": "hongniu",
    "name": "红牛",
    "version": "1.0.2",
@@ -285,6 +385,21 @@
    "sha256": {
     "manifest.json": "5521071a8a0b2fd19be142debc5a818a7cb8b9a77619748784258b62ed1903dc",
     "main.js": "5592edc5070d34c0740e545ef3bcf029d63683d652e9cf808679ab36b2ef68a9"
+   }
+  },
+  {
+   "id": "huangdou",
+   "name": "黄豆",
+   "version": "1.2.0",
+   "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.157",
+   "sha256": {
+    "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
+    "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
    }
   },
   {
@@ -333,6 +448,39 @@
    }
   },
   {
+   "id": "idj-6789ysw",
+   "name": "6789影视",
+   "version": "1.0.463",
+   "description": "6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。适配：filters()（排序＋地区＋类型＋年份，走 /show/ 结构）、详情 drama.cast/actors（主演栏站内连结，slug 即演员名）、badges（卡片 pic-text 如“更新至10集”）、tags（面包屑子类型）、集数纯数字、封面全竖图 coverAspect portrait。由内置 py 蜘蛛改写。1.0.459：多线路集数去重（同一集只列一次、其余线路作备用播放地址）、resolveMedia 逐条线路试播并验证播放列表。1.0.463：站方缺海報時回空封面（app 顯示預設圖），唔再將首頁 URL 當封面。",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "capabilities": [
+    "search"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.372",
+   "sha256": {
+    "manifest.json": "cbcd7e985ac4ca5dc29ff3afe7c85b78d7d9114bb87324b5883a7b02e343e672",
+    "main.js": "57a73c124760d6405805506e5be979588dfbbb337d111389f7cd365485ce5289"
+   }
+  },
+  {
+   "id": "ikanbot",
+   "name": "爱看机器人",
+   "version": "1.0.6",
+   "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
+   "api": 1,
+   "adult": false,
+   "category": "video",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.109",
+   "sha256": {
+    "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
+    "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
+   }
+  },
+  {
    "id": "jinguoduanju",
    "name": "禁果短剧",
    "version": "1.0.2",
@@ -363,6 +511,24 @@
    }
   },
   {
+   "id": "livetv-pub",
+   "name": "直播聚合",
+   "version": "2.2.0",
+   "description": "电视直播聚合（2026-12-22 更新）。默认源 best-fan/iptv-sources（实测 243/385=63%，央视 CCTV1~17 全通、卫视 34 全通）；备选 vbskycn（204/329=62%，地方台 175）与新增 akiralereal 海外直播（34/41=83%）；Guovin 作兜底。统一走 jsDelivr（raw.githubusercontent 实测超时 35s）。同频道多线路按 https 优先、带 key/token 次之、裸 IP 最后，择优保留 6 条。纯音频的电台/电视伴音请用独立的「电台广播」模块（radiopub）。",
+   "api": 2,
+   "adult": false,
+   "category": "live",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.298",
+   "sha256": {
+    "manifest.json": "4342ead76b3b7016a8c324dca556e35a8c5441e368c6824afcb2ea2f039e6ddb",
+    "main.js": "d5979f80e21d7a2e66cd41e9590dd6d0a70f37f8d38e765b0e51db051889f570"
+   },
+   "capabilities": [
+    "live"
+   ]
+  },
+  {
    "id": "lsbzy",
    "name": "老色逼",
    "version": "1.0.3",
@@ -375,6 +541,186 @@
    "sha256": {
     "manifest.json": "93b38cb74c73dbbc6639cbacd27cde69c4387ecd89a0187f5c6e19cbe9339f32",
     "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
+   }
+  },
+  {
+   "id": "lx-dialen",
+   "name": "Diale音源",
+   "version": "1.0.11",
+   "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.295",
+   "sha256": {
+    "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
+    "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
+   },
+   "capabilities": [
+    "music"
+   ]
+  },
+  {
+   "id": "lx-doubao",
+   "name": "豆包聚合音源",
+   "version": "11.11.0",
+   "description": "豆包定制聚合音源 v11.11 接口满编版。五平台（网易/QQ/酷我/酷狗/咪咕），酷我 128k 五路兜底、多链路自动回退；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.300",
+   "sha256": {
+    "manifest.json": "042597cc304c5b079db936bcdfb2942282ef67e3cadb2ac4f9be2f18864bfc3a",
+    "main.js": "bf7123e9ae65bce8a84bd88ed047fa8c28faf23bcb67c6e8b09c21860fd24478"
+   }
+  },
+  {
+   "id": "lx-fish",
+   "name": "fish音乐源",
+   "version": "1.10.0",
+   "description": "fish_music 1.10.0。五平台（酷我/网易/酷狗/QQ/咪咕）聚合；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.305",
+   "sha256": {
+    "manifest.json": "d88a52e443e38955267d261c0ba4ae037729f6d9e6e0ad99a2a136fafd77b7a7",
+    "main.js": "a19025edb15385328518fe16f7471a6820592cb019be10a7bcb3088657777c6c"
+   }
+  },
+  {
+   "id": "lx-jiexiang",
+   "name": "杰翔聚合音源",
+   "version": "2.4.8",
+   "description": "杰翔聚合音源 2.4.8。全平台支持 flac，wy/qq/kg 支持母带；kw 仅保留官方后端（最高 320k mp3）；kw/wy 直链自动 https 并带后端熔断。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.303",
+   "sha256": {
+    "manifest.json": "37242540a52aa63354f58733b5597e0b4875940a06dc01b54ca6bdcee6fdd758",
+    "main.js": "2230f658fe55fe2dada996151707531927b3264f5bd79800ff7107ced68bd45e"
+   }
+  },
+  {
+   "id": "lx-kh",
+   "name": "K×H音源",
+   "version": "1.7.17",
+   "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.294",
+   "sha256": {
+    "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
+    "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
+   },
+   "capabilities": [
+    "music"
+   ]
+  },
+  {
+   "id": "lx-qdy",
+   "name": "全豆要聚合音源",
+   "version": "9.7.0",
+   "description": "全豆要聚合音源 9.7。聚合星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.304",
+   "sha256": {
+    "manifest.json": "5534581116763c39c8e24dc9b1483e998fec7095934bf87c9d764c233b5ca6ac",
+    "main.js": "e6afeda64d9457929a526cfac610afc93fce105a099dd8cb94ae9fa62067839b"
+   }
+  },
+  {
+   "id": "lx-qingliang",
+   "name": "轻量音源",
+   "version": "2.1.0",
+   "description": "四平台多源并行取链，QQ/网易/酷狗/酷我多线路并发，谁先通过音频头校验用谁（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.292",
+   "sha256": {
+    "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
+    "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
+   },
+   "capabilities": [
+    "music"
+   ]
+  },
+  {
+   "id": "lx-xingchen",
+   "name": "星尘音乐源",
+   "version": "1.1.0",
+   "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.293",
+   "sha256": {
+    "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
+    "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
+   },
+   "capabilities": [
+    "music"
+   ]
+  },
+  {
+   "id": "lx-xinghai",
+   "name": "星海音乐源",
+   "version": "3.2.23",
+   "description": "星海音乐源 v3.2.23。六平台（网易/QQ/酷狗/酷我/咪咕/汽水），全平台支持 24bit FLAC；实测酷我 flac 可播。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.301",
+   "sha256": {
+    "manifest.json": "7d4be2c508f6e811695be38ae0c830dcd6af70abbf4c029f49d730d756166f27",
+    "main.js": "35f886fe9dc792b4a1b081767699d18286aa77f9dd96ddf70ba7e54e00bac211"
+   }
+  },
+  {
+   "id": "lx-xinglan",
+   "name": "星澜聚合音源",
+   "version": "4.0.2",
+   "description": "星澜聚合音源（StellarWave）v4.0.2，与墨澜融合版：落月 QQ 主线路 + 云记/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐。",
+   "api": 2,
+   "adult": false,
+   "category": "music",
+   "capabilities": [
+    "music"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.302",
+   "sha256": {
+    "manifest.json": "0a789d141324d0f4ef6bb6006002b1c1b114c25efbae7d1cd47f002f4ebc3188",
+    "main.js": "f60058575a9d0aab675a69dd4cdd5426c6e30dc771131d6681454a5ac61316c5"
    }
   },
   {
@@ -423,6 +769,24 @@
    }
   },
   {
+   "id": "radiopub",
+   "name": "电台广播",
+   "version": "1.0.0",
+   "description": "电台广播聚合（非 IPTV）：中文电台（fanmingming 301 台，实测综合广播 61% / 音乐广播 56% 可用）+ 电视伴音（CCTV 与卫视伴音 59 台，实测 100% 可用）+ 国际电台（deroverda 470 台，抽测 85% 可用）。纯音频 HLS 流，与电视直播模块 livetv-pub 分开——那边会剔除纯音频流。统一走 jsDelivr 镜像（gh-proxy 兜底）。",
+   "api": 2,
+   "adult": false,
+   "category": "live",
+   "capabilities": [
+    "live"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.299",
+   "sha256": {
+    "manifest.json": "482653964615b3b818e8aabe43d89fd3cb9bf218a56403afc587fc3e4eef2239",
+    "main.js": "48d7ad8c52d2d21e3bed318f21da5dca0c345564fbf2fa9848b1039b6a5f9fd7"
+   }
+  },
+  {
    "id": "senlin",
    "name": "森林",
    "version": "1.0.3",
@@ -450,6 +814,21 @@
    "sha256": {
     "manifest.json": "3ce4a32e7bb4b8850800408e301a96e4e1515de475090f1920be00fb7993fa97",
     "main.js": "f8a77a57bfcb8542963bea1e03d3ae6eb626afa936bedfd2cd8d5ef517694a5a"
+   }
+  },
+  {
+   "id": "souav",
+   "name": "souav",
+   "version": "1.0.4",
+   "description": "souav · maccms 采集站（1.0.4 域名迁移：api.souavzyw.net 已 NXDOMAIN，站方 301 到 souavzy.net）",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.243",
+   "sha256": {
+    "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
+    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
    }
   },
   {
@@ -510,6 +889,24 @@
    "sha256": {
     "manifest.json": "8b92b904840bc21a39b33633a1040fb63647aab9e246aad375e70167eeec388d",
     "main.js": "519846c598e6e48cc59c180d0bc6e638c932070158fe296a452bb048954babe0"
+   }
+  },
+  {
+   "id": "xingbazy",
+   "name": "杏吧资源",
+   "version": "1.0.444",
+   "description": "杏吧资源（xingba111.com）。MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面，播放为详情直给的 m3u8 主清单、play 内预解析到子清单。",
+   "api": 1,
+   "adult": true,
+   "category": "adult",
+   "capabilities": [
+    "search"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.373",
+   "sha256": {
+    "manifest.json": "04530e7df14a498c6253f611b96f1e3f183bbdf2232ce1d927b48f3c5a69dd1f",
+    "main.js": "34661eeca200f700cd4f948f8ee321c71f4fc6a48b82578ced3b4af3cb957424"
    }
   },
   {
@@ -606,381 +1003,6 @@
    "sha256": {
     "manifest.json": "ca3bb305f625453e370d0e5e2677d2ec519213e87ce71077d02ccc4599e3340e",
     "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "huangdou",
-   "name": "黄豆",
-   "version": "1.2.0",
-   "description": "热门 · 分类 · 搜索 · 多线路（H5 站，自带域名回退；二进制直连 + 老版中转兜底）",
-   "api": 1,
-   "adult": true,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.157",
-   "sha256": {
-    "manifest.json": "754a16d9e90ff127c96806d1a7b2129fa8f82dd82e857d9af034c081b04a8746",
-    "main.js": "9ec3e315970994a731e6a973a0f7b9d4ad2190e8ec044c40e1dd30839a23e33b"
-   }
-  },
-  {
-   "id": "dongpiandi",
-   "name": "真果·鉴",
-   "version": "1.6.63",
-   "description": "懂片帝 · 真果·鉴官方线路 · 4K 专享（1.6.63 起播提速：起播兑票预算 4→2（默认线 + 1 条官方兜底），少 2 次兑票 POST 与 1.5s 间隔，实测单集 resolve 6.6s→2.5~3s；且此前一轮兑 4 张把滑动窗口打满，下一集第一张票直接 429（真机 12.7s/14.1s 那几条即 429 退避）；无「专享」线的剧（动漫/老剧）每集都误判会话降级→重登+重取，现重登后仍无专享记 30 分钟免重登窗口；线路清单拉取超时/失败也进冷却表，默认官方线 CDN 卡死不再每集白等 4s）。1.6.62：4K 探针先测首段 512KB 再补看 2/3 段 1KB；1.6.61：分段 403 探针扩前 3 段 + 吞吐探测记冷却；1.6.60：起播兑 4 张；1.6.59：整表线路 view=compact",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.363",
-   "sha256": {
-    "manifest.json": "81b01f8a5b1862baf27e80a81921565e91b84cdb288d1f42e77f07bfb0ce3a83",
-    "main.js": "b41a36b68d9338ee97408310fd2887de661801dd8fe475ec31b483458c672acf"
-   }
-  },
-  {
-   "id": "hongguo",
-   "name": "红果",
-   "version": "1.0.112",
-   "description": "红果短剧（1.0.112）：全链路升 75132 档治本详情 110001（注册/签名/UA/弹幕统一新档），保留 1.0.111 换号自救与全档线路。",
-   "api": 1,
-   "adult": false,
-   "category": "shortDrama",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v1.0.112",
-   "sha256": {
-    "manifest.json": "52e0060a4921d23cd9f77b11edf2c7d285f78bb964aee67560a5529db74cfbde",
-    "main.js": "3b32360ec5d965aeaf1a6e3513cbc63f43526089e4faa21ecbd212b79f958193"
-   }
-  },
-  {
-   "id": "chaoliu",
-   "name": "潮流AV",
-   "version": "1.0.10",
-   "description": "分类视频 · 在线搜索 · 1080P/720P；1.0.10 预加载被上层取消（切集/暂停撤销 context）时不再当成「取流失败／线路暂不可用」重试，立即上抛「取流已取消（上层取消，非站点故障）」",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.270",
-   "sha256": {
-    "manifest.json": "4298ee74ffb4babcb4af480233437fdd01e266565695450738ad6eb176e98d0a",
-    "main.js": "43a1ff3a14960508d60ff1010e337371a963288c05e25c5f447bb7b6e8267ff2"
-   }
-  },
-  {
-   "id": "ikanbot",
-   "name": "爱看机器人",
-   "version": "1.0.6",
-   "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
-   "api": 1,
-   "adult": false,
-   "category": "video",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.109",
-   "sha256": {
-    "manifest.json": "df885d5d97764403faec992270a7425dd30d5c2bf3c065f9200cedf3e1f7c3d6",
-    "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
-   }
-  },
-  {
-   "id": "souav",
-   "name": "souav",
-   "version": "1.0.4",
-   "description": "souav · maccms 采集站（1.0.4 域名迁移：api.souavzyw.net 已 NXDOMAIN，站方 301 到 souavzy.net）",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.243",
-   "sha256": {
-    "manifest.json": "8f384a8c907495f45ffd9d24822c2f3a8f122acd0aab033f15104f1edbf0dc7c",
-    "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
-   }
-  },
-  {
-   "id": "livetv-pub",
-   "name": "直播聚合",
-   "version": "2.2.0",
-   "description": "电视直播聚合（2026-12-22 更新）。默认源 best-fan/iptv-sources（实测 243/385=63%，央视 CCTV1~17 全通、卫视 34 全通）；备选 vbskycn（204/329=62%，地方台 175）与新增 akiralereal 海外直播（34/41=83%）；Guovin 作兜底。统一走 jsDelivr（raw.githubusercontent 实测超时 35s）。同频道多线路按 https 优先、带 key/token 次之、裸 IP 最后，择优保留 6 条。纯音频的电台/电视伴音请用独立的「电台广播」模块（radiopub）。",
-   "api": 2,
-   "adult": false,
-   "category": "live",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.298",
-   "sha256": {
-    "manifest.json": "4342ead76b3b7016a8c324dca556e35a8c5441e368c6824afcb2ea2f039e6ddb",
-    "main.js": "d5979f80e21d7a2e66cd41e9590dd6d0a70f37f8d38e765b0e51db051889f570"
-   },
-   "capabilities": [
-    "live"
-   ]
-  },
-  {
-   "id": "lx-qingliang",
-   "name": "轻量音源",
-   "version": "2.1.0",
-   "description": "四平台多源并行取链，QQ/网易/酷狗/酷我多线路并发，谁先通过音频头校验用谁（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.292",
-   "sha256": {
-    "manifest.json": "7906bd9192e77dae29b3a31d0e1efa34441a039e1898da883124ce264a1aaae5",
-    "main.js": "e3770abb0f02721204372b8564e5b384eca8c3edb1408c924ebdb48f04bca504"
-   },
-   "capabilities": [
-    "music"
-   ]
-  },
-  {
-   "id": "lx-xingchen",
-   "name": "星尘音乐源",
-   "version": "1.1.0",
-   "description": "全平台多源音源，星尘自研调度内核，多接口竞速 / 校验 / 缓存 / 打分（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.293",
-   "sha256": {
-    "manifest.json": "96c5722e26980b8cda6724969d6b0ef31b0e1587408e764b4cf6b4d6c6352599",
-    "main.js": "d04c9dbeb48bd7bc6b4591f15c5eb3dc9557ce091901556dfaf54db3bda7424e"
-   },
-   "capabilities": [
-    "music"
-   ]
-  },
-  {
-   "id": "lx-kh",
-   "name": "K×H音源",
-   "version": "1.7.17",
-   "description": "五平台音源，多 API 通道聚合（酷我 / 网易 / QQ / 酷狗 / 咪咕），含加密通道与降级（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.294",
-   "sha256": {
-    "manifest.json": "05d08633ffa2bebd7d4c9cd02576fd79cbe67289e142c50428f7a774baee7310",
-    "main.js": "03e12d7941b8aa017c7679587f36de6b75a3d9b2fcdfb9239e03156e594fca86"
-   },
-   "capabilities": [
-    "music"
-   ]
-  },
-  {
-   "id": "lx-dialen",
-   "name": "Diale音源",
-   "version": "1.0.11",
-   "description": "多平台音源，轻量取链实现（落雪音源，经核心 goja 兼容层执行）",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.295",
-   "sha256": {
-    "manifest.json": "70854acdd7f7500f6008809c47fe3180c9a7df2d050bdf2f68158023160da654",
-    "main.js": "1d9539f2fd9de2092bd1af07cb8508ccbcea0cc8d2a36d89d86a445c87e8083a"
-   },
-   "capabilities": [
-    "music"
-   ]
-  },
-  {
-   "id": "radiopub",
-   "name": "电台广播",
-   "version": "1.0.0",
-   "description": "电台广播聚合（非 IPTV）：中文电台（fanmingming 301 台，实测综合广播 61% / 音乐广播 56% 可用）+ 电视伴音（CCTV 与卫视伴音 59 台，实测 100% 可用）+ 国际电台（deroverda 470 台，抽测 85% 可用）。纯音频 HLS 流，与电视直播模块 livetv-pub 分开——那边会剔除纯音频流。统一走 jsDelivr 镜像（gh-proxy 兜底）。",
-   "api": 2,
-   "adult": false,
-   "category": "live",
-   "capabilities": [
-    "live"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.299",
-   "sha256": {
-    "manifest.json": "482653964615b3b818e8aabe43d89fd3cb9bf218a56403afc587fc3e4eef2239",
-    "main.js": "48d7ad8c52d2d21e3bed318f21da5dca0c345564fbf2fa9848b1039b6a5f9fd7"
-   }
-  },
-  {
-   "id": "lx-doubao",
-   "name": "豆包聚合音源",
-   "version": "11.11.0",
-   "description": "豆包定制聚合音源 v11.11 接口满编版。五平台（网易/QQ/酷我/酷狗/咪咕），酷我 128k 五路兜底、多链路自动回退；实测酷我 flac 可播。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.300",
-   "sha256": {
-    "manifest.json": "042597cc304c5b079db936bcdfb2942282ef67e3cadb2ac4f9be2f18864bfc3a",
-    "main.js": "bf7123e9ae65bce8a84bd88ed047fa8c28faf23bcb67c6e8b09c21860fd24478"
-   }
-  },
-  {
-   "id": "lx-xinghai",
-   "name": "星海音乐源",
-   "version": "3.2.23",
-   "description": "星海音乐源 v3.2.23。六平台（网易/QQ/酷狗/酷我/咪咕/汽水），全平台支持 24bit FLAC；实测酷我 flac 可播。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.301",
-   "sha256": {
-    "manifest.json": "7d4be2c508f6e811695be38ae0c830dcd6af70abbf4c029f49d730d756166f27",
-    "main.js": "35f886fe9dc792b4a1b081767699d18286aa77f9dd96ddf70ba7e54e00bac211"
-   }
-  },
-  {
-   "id": "lx-xinglan",
-   "name": "星澜聚合音源",
-   "version": "4.0.2",
-   "description": "星澜聚合音源（StellarWave）v4.0.2，与墨澜融合版：落月 QQ 主线路 + 云记/HYWmusic/星海/念心等备用后端，支持母带/全景声/汽水音乐。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.302",
-   "sha256": {
-    "manifest.json": "0a789d141324d0f4ef6bb6006002b1c1b114c25efbae7d1cd47f002f4ebc3188",
-    "main.js": "f60058575a9d0aab675a69dd4cdd5426c6e30dc771131d6681454a5ac61316c5"
-   }
-  },
-  {
-   "id": "lx-jiexiang",
-   "name": "杰翔聚合音源",
-   "version": "2.4.8",
-   "description": "杰翔聚合音源 2.4.8。全平台支持 flac，wy/qq/kg 支持母带；kw 仅保留官方后端（最高 320k mp3）；kw/wy 直链自动 https 并带后端熔断。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.303",
-   "sha256": {
-    "manifest.json": "37242540a52aa63354f58733b5597e0b4875940a06dc01b54ca6bdcee6fdd758",
-    "main.js": "2230f658fe55fe2dada996151707531927b3264f5bd79800ff7107ced68bd45e"
-   }
-  },
-  {
-   "id": "lx-qdy",
-   "name": "全豆要聚合音源",
-   "version": "9.7.0",
-   "description": "全豆要聚合音源 9.7。聚合星海/溯音/念心/长青/歌一刀专属汽水音乐，多链路自动回退；实测酷我 flac 可播。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.304",
-   "sha256": {
-    "manifest.json": "5534581116763c39c8e24dc9b1483e998fec7095934bf87c9d764c233b5ca6ac",
-    "main.js": "e6afeda64d9457929a526cfac610afc93fce105a099dd8cb94ae9fa62067839b"
-   }
-  },
-  {
-   "id": "lx-fish",
-   "name": "fish音乐源",
-   "version": "1.10.0",
-   "description": "fish_music 1.10.0。五平台（酷我/网易/酷狗/QQ/咪咕）聚合；实测酷我 flac 可播。",
-   "api": 2,
-   "adult": false,
-   "category": "music",
-   "capabilities": [
-    "music"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.305",
-   "sha256": {
-    "manifest.json": "d88a52e443e38955267d261c0ba4ae037729f6d9e6e0ad99a2a136fafd77b7a7",
-    "main.js": "a19025edb15385328518fe16f7471a6820592cb019be10a7bcb3088657777c6c"
-   }
-  },
-  {
-   "id": "guolive",
-   "name": "果鉴直播",
-   "version": "1.0.2",
-   "description": "果鉴直播：央卫视 CCTV 全 18 路 + 15 个主要卫视，每频道 2-4 条实测线路自动切换，节目单 15 分钟自动换新（复用上游节目单源，每天更新）。",
-   "api": 3,
-   "adult": false,
-   "category": "live",
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.366",
-   "sha256": {
-    "manifest.json": "4b5035a8b17eeee4e62f4a26d7badd3ef1c82f70dbde5134753ee3f73148299d",
-    "main.js": "7ee168dd015dfa5a3b6fee5699974a67b4c0851ddca9ff1bd939dc84f8fa1801"
-   }
-  },
-  {
-   "id": "5x5x",
-   "name": "5x5x影院",
-   "version": "1.0.1",
-   "description": "5x5x影院(y08wem.vip)：大陆/日韩/欧美/动画/三级 5 个视频频道、44 个标签筛选、相关推荐、视频搜索分页与 39 个分类的图文小说（帖子）；视频为单集 HLS 主清单 + MP4 备用流，无需登录与 Cookie。上游无 novel 搜索与全局小说列表分页，故 search(kind=post) 返回空、posts 仅首页最新列表。",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "capabilities": [
-    "search"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.371",
-   "sha256": {
-    "manifest.json": "5c58c6a725356eb092233b4bbef38d89fd44257feb21a84319357902a5bab210",
-    "main.js": "f2bcc167a4297f64ed881c8d4573109f414fa5f0c4a3784c87ab2aa2642dadd3"
-   }
-  },
-  {
-   "id": "idj-6789ysw",
-   "name": "6789影视",
-   "version": "1.0.463",
-   "description": "6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。适配：filters()（排序＋地区＋类型＋年份，走 /show/ 结构）、详情 drama.cast/actors（主演栏站内连结，slug 即演员名）、badges（卡片 pic-text 如“更新至10集”）、tags（面包屑子类型）、集数纯数字、封面全竖图 coverAspect portrait。由内置 py 蜘蛛改写。1.0.459：多线路集数去重（同一集只列一次、其余线路作备用播放地址）、resolveMedia 逐条线路试播并验证播放列表。1.0.463：站方缺海報時回空封面（app 顯示預設圖），唔再將首頁 URL 當封面。",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "capabilities": [
-    "search"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.372",
-   "sha256": {
-    "manifest.json": "cbcd7e985ac4ca5dc29ff3afe7c85b78d7d9114bb87324b5883a7b02e343e672",
-    "main.js": "57a73c124760d6405805506e5be979588dfbbb337d111389f7cd365485ce5289"
-   }
-  },
-  {
-   "id": "xingbazy",
-   "name": "杏吧资源",
-   "version": "1.0.444",
-   "description": "杏吧资源（xingba111.com）。MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面，播放为详情直给的 m3u8 主清单、play 内预解析到子清单。",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "capabilities": [
-    "search"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.373",
-   "sha256": {
-    "manifest.json": "04530e7df14a498c6253f611b96f1e3f183bbdf2232ce1d927b48f3c5a69dd1f",
-    "main.js": "34661eeca200f700cd4f948f8ee321c71f4fc6a48b82578ced3b4af3cb957424"
    }
   }
  ]
