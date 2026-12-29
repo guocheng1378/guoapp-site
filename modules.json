@@ -113,7 +113,7 @@
   {
    "id": "czzy",
    "name": "廠長資源",
-   "version": "1.0.416",
+   "version": "1.0.417",
    "description": "廠長資源（www.4kcz.com）：最新電影／豆瓣Top250／高分影視／華語／歐美／日本／韓國／印度／俄羅斯／加拿大電影／國產劇／美劇／韓劇／日劇／番劇／劇場版分類、關鍵字搜尋與 1080P MP4 直連播放",
    "api": 1,
    "adult": false,
@@ -126,10 +126,10 @@
     "metadata"
    ],
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.375",
+   "tag": "v2.0.376",
    "sha256": {
-    "manifest.json": "6f0d0c39c5542a711ecedca985857c92a3d1ed01304c4a2b4df85decdd7d45ef",
-    "main.js": "a0307e5613d34f6c89ea752b7706eaf22ae2bfcff0b020250edf668ceac23377"
+    "manifest.json": "e59f1a38f7f944cd5036420ee010c8ac734dbab17ba20cbd965afa13d97836d6",
+    "main.js": "9dc4b3160d6d79c73563e4c0181455ff0edbaefb7c0cf802fbd69ac555d61528"
    }
   },
   {
