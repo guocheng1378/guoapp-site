@@ -448,24 +448,6 @@
    }
   },
   {
-   "id": "idj-6789ysw",
-   "name": "6789影视",
-   "version": "1.0.463",
-   "description": "6789影视（www.6789ysw.com）。分类与原 py 1:1 写死 5 个：电视剧(2)、电影(1)、综艺(3)、动漫(4)、短剧(5)。HTML 正则解析列表/详情/搜索，详情按 h3 线路名分组（过滤网盘与合集项，照搬原 py），播放页 player_aaaa 等多路现取 m3u8 直链、主列表预解析到子列表。适配：filters()（排序＋地区＋类型＋年份，走 /show/ 结构）、详情 drama.cast/actors（主演栏站内连结，slug 即演员名）、badges（卡片 pic-text 如“更新至10集”）、tags（面包屑子类型）、集数纯数字、封面全竖图 coverAspect portrait。由内置 py 蜘蛛改写。1.0.459：多线路集数去重（同一集只列一次、其余线路作备用播放地址）、resolveMedia 逐条线路试播并验证播放列表。1.0.463：站方缺海報時回空封面（app 顯示預設圖），唔再將首頁 URL 當封面。",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "capabilities": [
-    "search"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.372",
-   "sha256": {
-    "manifest.json": "cbcd7e985ac4ca5dc29ff3afe7c85b78d7d9114bb87324b5883a7b02e343e672",
-    "main.js": "57a73c124760d6405805506e5be979588dfbbb337d111389f7cd365485ce5289"
-   }
-  },
-  {
    "id": "ikanbot",
    "name": "爱看机器人",
    "version": "1.0.6",
