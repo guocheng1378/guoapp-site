@@ -20,7 +20,7 @@
   {
    "id": "5x5x",
    "name": "5x5x影院",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "5x5x影院(y08wem.vip)：大陆/日韩/欧美/动画/三级 5 个视频频道、44 个标签筛选、相关推荐、视频搜索分页与 39 个分类的图文小说（帖子）；视频为单集 HLS 主清单 + MP4 备用流，无需登录与 Cookie。上游无 novel 搜索与全局小说列表分页，故 search(kind=post) 返回空、posts 仅首页最新列表。",
    "api": 1,
    "adult": true,
@@ -29,10 +29,10 @@
     "search"
    ],
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.371",
+   "tag": "v2.0.379",
    "sha256": {
-    "manifest.json": "5c58c6a725356eb092233b4bbef38d89fd44257feb21a84319357902a5bab210",
-    "main.js": "f2bcc167a4297f64ed881c8d4573109f414fa5f0c4a3784c87ab2aa2642dadd3"
+    "manifest.json": "376096ad341d2a3a97b190d11c75f99310dbe1fad4d809086350a006a9551747",
+    "main.js": "88434ebc48ef1f5edef2e55240a04128528ca545ab6a6082eb8245a6e62f47aa"
    }
   },
   {
@@ -871,24 +871,6 @@
    "sha256": {
     "manifest.json": "8b92b904840bc21a39b33633a1040fb63647aab9e246aad375e70167eeec388d",
     "main.js": "519846c598e6e48cc59c180d0bc6e638c932070158fe296a452bb048954babe0"
-   }
-  },
-  {
-   "id": "xingbazy",
-   "name": "杏吧资源",
-   "version": "1.0.444",
-   "description": "杏吧资源（xingba111.com）。MacCMS 资源接口（JSON 主、XML 备）列表/详情/搜索，列表无封面时经详情补封面，播放为详情直给的 m3u8 主清单、play 内预解析到子清单。",
-   "api": 1,
-   "adult": true,
-   "category": "adult",
-   "capabilities": [
-    "search"
-   ],
-   "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.373",
-   "sha256": {
-    "manifest.json": "04530e7df14a498c6253f611b96f1e3f183bbdf2232ce1d927b48f3c5a69dd1f",
-    "main.js": "34661eeca200f700cd4f948f8ee321c71f4fc6a48b82578ced3b4af3cb957424"
    }
   },
   {
