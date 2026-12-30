@@ -21,7 +21,7 @@
       "id": "5x5x",
       "name": "5x5x影院",
       "version": "1.0.2",
-      "description": "5x5x影院(y08wem.vip)：大陆/日韩/欧美/动画/三级 5 个视频频道、44 个标签筛选、相关推荐、视频搜索分页与 39 个分类的图文小说（帖子）；视频为单集 HLS 主清单 + MP4 备用流，无需登录与 Cookie。上游无 novel 搜索与全局小说列表分页，故 search(kind=post) 返回空、posts 仅首页最新列表。 1.0.2：站方换域名 y08wem.vip → mkamxh.vip（2026-12-29 实测），BASE/manifest/hosts 全量更新。",
+      "description": "5x5x影院(18o1w1.vip)：大陆/日韩/欧美/动画/三级 5 个视频频道、44 个标签筛选、相关推荐、视频搜索分页与 39 个分类的图文小说（帖子）；视频为单集 HLS 主清单 + MP4 备用流，无需登录与 Cookie。上游无 novel 搜索与全局小说列表分页，故 search(kind=post) 返回空、posts 仅首页最新列表。 1.0.3：站方换域名 mkamxh.vip → 18o1w1.vip（2026-12-30 实测 302 全量迁移，新域直连可用），BASE/hosts 更新，版本 1.0.3。",
       "api": 1,
       "adult": true,
       "category": "adult",
