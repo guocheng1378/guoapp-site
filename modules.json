@@ -210,16 +210,16 @@
   {
    "id": "faguo",
    "name": "影探4k",
-   "version": "1.0.16",
-   "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.16 封面域纠错：咕噜 vodPic 里混着已退役图床域名，真机 12-26 日志 cover_failed 全来自它们（每张白等 8 秒超时）。实测 p.bfp261112.com / p.bfvp26.com 同路径在 p.bfp261211.com 200 可读 → 重写 host 保路径；cos.hxx2023.cc / tu.hxx2023.cc / pub2.bfzy.tv 全站不可达且无镜像（cms.meilinvps.com/img.php 代理也超时）→ 置空封面让宿主直接显示占位，不再占并发槽）。1.0.15 内容保留：取流失败文案按原因分类",
+   "version": "1.0.17",
+   "description": "影探4k · 咕噜4K线路 · 客户端协议(ECDH+GCM) · 服务端取流 · 播放器内切换线路（1.0.16 封面域纠错：咕噜 vodPic 里混着已退役图床域名，真机 12-26 日志 cover_failed 全来自它们（每张白等 8 秒超时）。实测 p.bfp261112.com / p.bfvp26.com 同路径在 p.bfp261211.com 200 可读 → 重写 host 保路径；cos.hxx2023.cc / tu.hxx2023.cc / pub2.bfzy.tv 全站不可达且无镜像（cms.meilinvps.com/img.php 代理也超时）→ 置空封面让宿主直接显示占位，不再占并发槽）。1.0.15 内容保留：取流失败文案按原因分类 1.0.17：新增 coverAddress 封面修复导出——重抓详情取当前封面地址。",
    "api": 1,
    "adult": false,
    "category": "video",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.362",
+   "tag": "v2.0.382",
    "sha256": {
-    "manifest.json": "9ea4b5e8700940d1059e74c8a7bf9e3aca1d3e2818e6127f0cafc06ad7ae9280",
-    "main.js": "0fc885da37a3adc33d764ee7babf60810a30938afec8022084db133e5c14a782"
+    "manifest.json": "fbd09f49a11fe70e5a8b98866f2394b48fb2f25f766a6fe204f91ce535f55e57",
+    "main.js": "02c24841d2c60d4d05f37bb5c3250ffb9f6a83bb6a006a022810de4299d93ba6"
    }
   },
   {
@@ -420,16 +420,16 @@
   {
    "id": "huangguoai",
    "name": "黄果 AI",
-   "version": "1.0.11",
-   "description": "AI 短剧 · 1.0.11 域名现场：qxeylvrkf.cc 家族 DNS 污染/超时（analyze 解析 103.252.115.169 连不上、www 返 13.32.x.x、thu/26373 返 104.244.x/31.13.x 假 IP），huangguoai.com 也不通，只剩 huangguodrama.io（5 个 A 记录 4 个可用）稳定；基准域切 huangguodrama.io，镜像只留 huangguodrama.io + thu/26373.qxeylvrkf.cc 兜底（去掉死域省掉每次 8s 超时）。实测目录/详情(神瞳觉醒 第一季 21 集)/搜索/榜单/播放(playback 200, m3u8 200)全通",
+   "version": "1.0.12",
+   "description": "AI 短剧 · 1.0.11 域名现场：qxeylvrkf.cc 家族 DNS 污染/超时（analyze 解析 103.252.115.169 连不上、www 返 13.32.x.x、thu/26373 返 104.244.x/31.13.x 假 IP），huangguoai.com 也不通，只剩 huangguodrama.io（5 个 A 记录 4 个可用）稳定；基准域切 huangguodrama.io，镜像只留 huangguodrama.io + thu/26373.qxeylvrkf.cc 兜底（去掉死域省掉每次 8s 超时）。实测目录/详情(神瞳觉醒 第一季 21 集)/搜索/榜单/播放(playback 200, m3u8 200)全通 1.0.12：新增 coverAddress 封面修复导出——站点图床轮换域名后旧封面 URL 全死，重抓详情接口取当前签名封面地址。",
    "api": 1,
    "adult": true,
    "category": "shortDrama",
    "repo": "guocheng1378/guoapp-modules",
-   "tag": "v2.0.361",
+   "tag": "v2.0.381",
    "sha256": {
-    "manifest.json": "c262d2800cdbe1ed7d9da329346332158b80fd967df810bcdb6ff8c1faa8a2a7",
-    "main.js": "ce2f450d6b399ca0ca7abbfa3743907206345f23b0d0c07ce45f38e792658a35"
+    "manifest.json": "45363ab132dbbd2517f12f8fa814c0072fb2f787dcd49374bef40b3d72cff0c8",
+    "main.js": "dc6d54bb58578469dc3affc2220e2f48a13b82e76c9dd656064f5688a95829f4"
    }
   },
   {
