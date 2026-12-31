@@ -968,6 +968,24 @@
     "manifest.json": "ca3bb305f625453e370d0e5e2677d2ec519213e87ce71077d02ccc4599e3340e",
     "main.js": "2799b6f07ea31eddc99f77c8a594edff2c6c2d98d5bf4470554828ab6e4b94e5"
    }
+  },
+  {
+   "id": "mengying",
+   "name": "夢影資源社",
+   "version": "1.0.436",
+   "description": "成人AI短劇 · 在线搜索（仅成人AI短剧分类）。1.0.436：articleCover 封面抓取 6s 独立超时——修复解析被封面重试拖到 15s 才回退的问题（原第三方 zhao-zg/guoapp-modules 1.0.435 收编）。",
+   "api": 1,
+   "adult": true,
+   "category": "shortDrama",
+   "capabilities": [
+    "search"
+   ],
+   "repo": "guocheng1378/guoapp-modules",
+   "tag": "v2.0.384",
+   "sha256": {
+    "manifest.json": "08699bfbd6556b26d0cb9976c571980ae154c453cefc41ac20503e84bd403dce",
+    "main.js": "3ead3262d6886fa4171e6b1c232e0a67fb4672c1327151ac1fae35e7ab02c463"
+   }
   }
  ]
 }
