@@ -1,1 +1,1 @@
-{"allperiph": {"ok": true, "tag": "v223.44.0"}, "cycle": 1651, "guoapp": {"ok": true, "tag": "v0.2.261-2521"}, "interval": 180, "modules": {"count": 62, "ok": true}, "time": "2027-01-01 17:27:33", "ts": 1798795653}
+{"allperiph": {"ok": true, "tag": "v223.44.0"}, "cycle": 316, "guoapp": {"ok": true, "tag": "v0.2.261-2521"}, "interval": 900, "modules": {"count": 62, "ok": true}, "time": "2027-01-01 17:34:00", "ts": 1798796040}
